@@ -1,0 +1,217 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T04:54:18.704200+07:00",
+  "items": [
+    {
+      "rank": 1,
+      "title_vi": "Apple lộ diện HomePod mini 2 phiên bản màu đỏ Product(RED)",
+      "summary_vi": "Phiên bản màu đỏ Product(RED) của loa thông minh HomePod mini 2 bất ngờ xuất hiện tại một số cửa hàng bán lẻ trước ngày công bố chính thức. Sản phẩm dự kiến ra mắt nhân dịp Ngày Thế giới phòng chống bệnh AIDS.",
+      "hot_level": 5,
+      "hot_reason": "Sản phẩm phần cứng mới của Apple luôn thu hút sự quan tâm lớn từ đông đảo người dùng công nghệ.",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/apple_homepod_mini_2_product_red_images-news-75687.php",
+      "source_title": "Apple HomePod mini 2's (Product) Red version surfaces ahead of rumored launch",
+      "related_urls": [
+        "https://www.macrumors.com/2026/11/27/red-homepod-mini-2-seemingly-spotted/",
+        "https://9to5mac.com/2026/11/27/productred-homepod-mini-2-seemingly-surfaces-ahead-of-rumored-announcement/"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Mac",
+          "GSMArena",
+          "MacRumors"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 5.0
+      }
+    },
+    {
+      "rank": 2,
+      "title_vi": "Dây chuyền sản xuất iPhone 18 và iPhone 18e lại bị trì hoãn",
+      "summary_vi": "Nguồn tin rò rỉ cho biết cả hai mẫu iPhone 18 và iPhone 18e vẫn chưa bước vào giai đoạn sản xuất hàng loạt vào cuối tháng 11. Sự chậm trễ này khiến Apple còn rất ít thời gian chuẩn bị trước lịch ra mắt dự kiến vào tháng 3.",
+      "hot_level": 4,
+      "hot_reason": "Thông tin tiến độ sản xuất dòng iPhone thế hệ mới là chủ đề cực kỳ nóng với độc giả Việt Nam.",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/iphone_18_and_iphone_18e_production_reportedly_delayed_again-news-75682.php",
+      "source_title": "iPhone 18 and iPhone 18e production reportedly delayed again",
+      "related_urls": [
+        "https://www.macrumors.com/2026/11/27/iphone-18-production-delay/"
+      ],
+      "signals": {
+        "outlets": [
+          "GSMArena",
+          "MacRumors"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 2.0
+      }
+    },
+    {
+      "rank": 3,
+      "title_vi": "Anthropic bác bỏ cáo buộc mô hình Claude bị huấn luyện để phá hoại công việc",
+      "summary_vi": "Anthropic đã lên tiếng phủ nhận các cáo buộc cho rằng chatbot Claude được đào tạo để phá hoại một số tác vụ nhất định. Công ty đang tích cực xử lý những nghi vấn liên quan đến hành vi của mô hình AI này.",
+      "hot_level": 4,
+      "hot_reason": "Tin tức nổi bật trên Techmeme liên quan đến công ty AI hàng đầu cạnh tranh trực tiếp với OpenAI.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source_title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "TechCrunch"
+        ],
+        "techmeme": true,
+        "hn_points": 0,
+        "trends": [],
+        "score": 4.0
+      }
+    },
+    {
+      "rank": 4,
+      "title_vi": "Samsung thử nghiệm tính năng Recompose đổi góc chụp ảnh sau khi chụp trên One UI 9.5",
+      "summary_vi": "Mã nguồn trong bản thử nghiệm One UI 9.5 cho thấy Samsung đang phát triển tính năng Recompose trong ứng dụng Photo Editor. Công cụ này hứa hẹn cho phép người dùng thay đổi góc nhìn của bức ảnh ngay cả sau khi đã bấm máy.",
+      "hot_level": 3,
+      "hot_reason": "Tính năng camera AI mới trên giao diện One UI rất được người dùng thiết bị Samsung chú ý.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "source_title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "The Verge"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 5,
+      "title_vi": "Intel Razor Lake-S rò rỉ chip 12 nhân P toàn bộ và bộ nhớ đệm bLLC lên đến 144 MB",
+      "summary_vi": "Thông tin rò rỉ cho biết vi xử lý Intel Razor Lake-S sẽ có phiên bản trang bị 12 nhân hiệu năng cao P mà không dùng nhân tiết kiệm điện E, đi kèm 120 MB bộ nhớ đệm bLLC. Một biến thể khác cao cấp hơn sở hữu tới 28 nhân cùng 144 MB bLLC.",
+      "hot_level": 3,
+      "hot_reason": "Bước đi kiến trúc mới bỏ nhân E trên vi xử lý máy tính bàn của Intel được giới đam mê phần cứng đặc biệt quan tâm.",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/intel-razor-lake-s-could-pack-a-12-p-core-only-chip-with-120-mb-of-bllc/",
+      "source_title": "Intel Razor Lake-S Reportedly Includes A 12 P-Core Chip With No E-Cores And 120 MB bLLC Cache, Alongside A 28-Core Variant With 144 MB",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 6,
+      "title_vi": "Rò rỉ iPhone 20 Pro sẽ có phiên bản đặc biệt bằng gốm",
+      "summary_vi": "Báo cáo từ leaker Trung Quốc cho biết Apple đang chuẩn bị tung ra phiên bản gốm đặc biệt dành riêng cho iPhone 20 Pro. Thiết kế này đánh dấu nỗ lực làm mới vật liệu hoàn thiện cao cấp trên các dòng smartphone tương lai của hãng.",
+      "hot_level": 3,
+      "hot_reason": "Thay đổi đột phá về chất liệu vỏ trên dòng iPhone Pro luôn tạo được nhiều bàn tán sôi nổi.",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/report_apple_to_offer_the_iphone_20_pro_in_a_special_ceramic_version-news-75686.php",
+      "source_title": "Report: Apple to offer the iPhone 20 Pro in a special ceramic version",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 7,
+      "title_vi": "Đặt lên bàn cân iPhone Duo và Samsung Galaxy Z Fold 8",
+      "summary_vi": "Bài so sánh chi tiết trải nghiệm thực tế giữa iPhone Duo và Galaxy Z Fold 8 chỉ ra điểm mạnh riêng của từng thiết bị màn hình gập. Cả hai mẫu máy đại diện cho triết lý thiết kế và hệ sinh thái khác biệt từ Apple và Samsung.",
+      "hot_level": 3,
+      "hot_reason": "Cuộc đối đầu màn hình gập giữa hai thương hiệu smartphone phổ biến nhất tại Việt Nam.",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/11/28/iphone-duo-vs-samsung-z-fold-8-comparison-which-is-better/",
+      "source_title": "iPhone Duo vs Samsung Galaxy Z Fold 8: Here’s what each phone does better",
+      "related_urls": [
+        "https://9to5google.com/2026/11/27/i-didnt-give-up-on-the-galaxy-z-fold-8/"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Google",
+          "9to5Mac"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 8,
+      "title_vi": "TrendForce dự báo giá RAM sẽ ổn định từ năm 2027 và giảm vào năm 2028",
+      "summary_vi": "Báo cáo từ TrendForce cho thấy tình trạng khan hiếm bộ nhớ RAM có thể hạ nhiệt sớm hơn so với tuyên bố từ các nhà sản xuất. Thị trường dự kiến sẽ bắt đầu bình ổn giá vào năm 2027 trước khi bước vào đợt giảm giá mạnh vào năm 2028.",
+      "hot_level": 3,
+      "hot_reason": "Biến động giá và nguồn cung RAM ảnh hưởng trực tiếp đến chi phí lắp ráp máy tính và thiết bị điện tử.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/dram/memory-shortage-could-ease-years-earlier-than-ram-makers-claim-trendforce-says-ram-pricing-will-stabilize-in-2027-and-drop-in-2028",
+      "source_title": "Memory shortage could ease years earlier than RAM makers claim — TrendForce says RAM pricing will stabilize in 2027 and drop in 2028",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 9,
+      "title_vi": "Windows Update tiếp tục phát bản driver Intel dính lỗi bảo mật dù Defender cảnh báo",
+      "summary_vi": "Microsoft bị phát hiện vẫn cung cấp bản cập nhật driver Intel đã lỗi thời qua hệ thống Windows Update trên Windows 11. Đáng nói là phần mềm diệt virus Microsoft Defender của chính hãng lại nhận diện driver này là một mối nguy hại bảo mật.",
+      "hot_level": 3,
+      "hot_reason": "Lỗi cập nhật ảnh hưởng trực tiếp đến tính ổn định và an toàn của đông đảo người dùng Windows 11.",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/windows-update-is-still-pushing-a-vulnerable-intel-driver-that-microsofts-own-defender-flags-as-a-security-threat/",
+      "source_title": "Windows Update Is Still Pushing A Vulnerable Intel Driver That Microsoft’s Own Defender Flags As A Security Threat",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 10,
+      "title_vi": "Google thử nghiệm giao diện trang chủ mới loại bỏ nút tìm kiếm quen thuộc",
+      "summary_vi": "Google đang tái thiết kế giao diện trang chủ công cụ tìm kiếm với phong cách tối giản và lược bỏ nút tìm kiếm truyền thống. Động thái này nhằm định hình lại thói quen thao tác và trải nghiệm người dùng trên nền tảng web.",
+      "hot_level": 3,
+      "hot_reason": "Sự thay đổi diện mạo ở trang web được hàng triệu người sử dụng mỗi ngày.",
+      "source": "Neowin",
+      "url": "https://www.neowin.net/news/google-bringing-new-search-homepage-design-with-no-search-button/?utm_source=rss",
+      "source_title": "Google bringing new Search homepage design with no search button",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "Neowin"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    }
+  ]
+}
