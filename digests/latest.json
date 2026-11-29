@@ -1,68 +1,20 @@
 {
-  "date": "2026-11-29",
-  "generated_at": "2026-11-29T04:54:18.704200+07:00",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T04:54:22.116812+07:00",
   "items": [
     {
       "rank": 1,
-      "title_vi": "Apple lộ diện HomePod mini 2 phiên bản màu đỏ Product(RED)",
-      "summary_vi": "Phiên bản màu đỏ Product(RED) của loa thông minh HomePod mini 2 bất ngờ xuất hiện tại một số cửa hàng bán lẻ trước ngày công bố chính thức. Sản phẩm dự kiến ra mắt nhân dịp Ngày Thế giới phòng chống bệnh AIDS.",
+      "title_vi": "Samsung chuẩn bị ra mắt robot hình người đầu tiên tại sự kiện CES",
+      "summary_vi": "Samsung được cho là sẽ chính thức giới thiệu mẫu robot hình người đầu tiên tại triển lãm CES sắp tới. Động thái này đánh dấu bước tiến mới sau khi tập đoàn thành lập bộ phận chuyên trách về robot.",
       "hot_level": 5,
-      "hot_reason": "Sản phẩm phần cứng mới của Apple luôn thu hút sự quan tâm lớn từ đông đảo người dùng công nghệ.",
-      "source": "GSMArena",
-      "url": "https://www.gsmarena.com/apple_homepod_mini_2_product_red_images-news-75687.php",
-      "source_title": "Apple HomePod mini 2's (Product) Red version surfaces ahead of rumored launch",
-      "related_urls": [
-        "https://www.macrumors.com/2026/11/27/red-homepod-mini-2-seemingly-spotted/",
-        "https://9to5mac.com/2026/11/27/productred-homepod-mini-2-seemingly-surfaces-ahead-of-rumored-announcement/"
-      ],
-      "signals": {
-        "outlets": [
-          "9to5Mac",
-          "GSMArena",
-          "MacRumors"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 5.0
-      }
-    },
-    {
-      "rank": 2,
-      "title_vi": "Dây chuyền sản xuất iPhone 18 và iPhone 18e lại bị trì hoãn",
-      "summary_vi": "Nguồn tin rò rỉ cho biết cả hai mẫu iPhone 18 và iPhone 18e vẫn chưa bước vào giai đoạn sản xuất hàng loạt vào cuối tháng 11. Sự chậm trễ này khiến Apple còn rất ít thời gian chuẩn bị trước lịch ra mắt dự kiến vào tháng 3.",
-      "hot_level": 4,
-      "hot_reason": "Thông tin tiến độ sản xuất dòng iPhone thế hệ mới là chủ đề cực kỳ nóng với độc giả Việt Nam.",
-      "source": "GSMArena",
-      "url": "https://www.gsmarena.com/iphone_18_and_iphone_18e_production_reportedly_delayed_again-news-75682.php",
-      "source_title": "iPhone 18 and iPhone 18e production reportedly delayed again",
-      "related_urls": [
-        "https://www.macrumors.com/2026/11/27/iphone-18-production-delay/"
-      ],
-      "signals": {
-        "outlets": [
-          "GSMArena",
-          "MacRumors"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 2.0
-      }
-    },
-    {
-      "rank": 3,
-      "title_vi": "Anthropic bác bỏ cáo buộc mô hình Claude bị huấn luyện để phá hoại công việc",
-      "summary_vi": "Anthropic đã lên tiếng phủ nhận các cáo buộc cho rằng chatbot Claude được đào tạo để phá hoại một số tác vụ nhất định. Công ty đang tích cực xử lý những nghi vấn liên quan đến hành vi của mô hình AI này.",
-      "hot_level": 4,
-      "hot_reason": "Tin tức nổi bật trên Techmeme liên quan đến công ty AI hàng đầu cạnh tranh trực tiếp với OpenAI.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "source_title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "hot_reason": "Sản phẩm robot hình người đầu tiên từ gã khổng lồ công nghệ Samsung luôn thu hút sự quan tâm lớn từ giới công nghệ.",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/",
+      "source_title": "Samsung will reportedly reveal its first humanoid robot at CES",
       "related_urls": [],
       "signals": {
         "outlets": [
-          "TechCrunch"
+          "Engadget"
         ],
         "techmeme": true,
         "hn_points": 0,
@@ -71,14 +23,80 @@
       }
     },
     {
+      "rank": 2,
+      "title_vi": "SpaceX phủ nhận quân đội Iran sử dụng Starlink để tấn công lực lượng Mỹ",
+      "summary_vi": "SpaceX bác bỏ các cáo buộc cho rằng dịch vụ mạng vệ tinh Starlink bị quân đội Iran lợi dụng trong các đợt tập kích bằng máy bay không người lái. CEO Elon Musk cũng bày tỏ sự bất bình trước những thông tin về việc Starlink bị sử dụng trái phép cho mục đích quân sự.",
+      "hot_level": 4,
+      "hot_reason": "Tin tức nóng có mặt trên Techmeme liên quan đến Starlink và sự an toàn của hệ thống hạ tầng viễn thông toàn cầu.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "source_title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+      "related_urls": [
+        "https://www.engadget.com/2330294/starlink-was-reportedly-used-in-irans-drone-attacks-against-the-us/"
+      ],
+      "signals": {
+        "outlets": [
+          "Engadget",
+          "TechCrunch"
+        ],
+        "techmeme": true,
+        "hn_points": 0,
+        "trends": [],
+        "score": 6.0
+      }
+    },
+    {
+      "rank": 3,
+      "title_vi": "Cảnh báo cháy nhờ máy đo không khí phát hiện cáp nguồn RTX 5090 bị nóng chảy",
+      "summary_vi": "Một thiết bị theo dõi chất lượng không khí trong nhà đã phát chuông báo động khi phát hiện hạt độc hại phát tán do dây nguồn card đồ họa RTX 5090 bị chảy. Sự cố đã làm hỏng linh kiện nhưng may mắn ngăn ngừa kịp thời nguy cơ hỏa hoạn.",
+      "hot_level": 4,
+      "hot_reason": "Sự cố nóng chảy dây nguồn trên dòng GPU cao cấp RTX 5090 đang được cộng đồng game thủ và người dùng PC đặc biệt quan tâm.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/gpus/melting-rtx-5090-cable-sets-off-users-air-quality-monitor-alarm-due-to-hazardous-airborne-particles-alarm-came-too-late-to-save-the-gpu-but-potentially-prevented-a-house-fire",
+      "source_title": "Melting RTX 5090 cable sets off user’s air quality monitor alarm due to ‘hazardous airborne particles’",
+      "related_urls": [
+        "https://wccftech.com/an-air-monitor-helped-user-discover-rtx-5090-melting/"
+      ],
+      "signals": {
+        "outlets": [
+          "Tom's Hardware",
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
       "rank": 4,
-      "title_vi": "Samsung thử nghiệm tính năng Recompose đổi góc chụp ảnh sau khi chụp trên One UI 9.5",
-      "summary_vi": "Mã nguồn trong bản thử nghiệm One UI 9.5 cho thấy Samsung đang phát triển tính năng Recompose trong ứng dụng Photo Editor. Công cụ này hứa hẹn cho phép người dùng thay đổi góc nhìn của bức ảnh ngay cả sau khi đã bấm máy.",
+      "title_vi": "Rò rỉ gần 2 tỷ tài khoản bao gồm thông tin đăng nhập Google, Netflix và PayPal",
+      "summary_vi": "Chuyên gia an ninh mạng vừa phát hiện một cơ sở dữ liệu khổng lồ chứa gần 2 tỷ bản ghi thông tin đăng nhập lộ công khai trên mạng. Dữ liệu này bao gồm tài khoản của nhiều dịch vụ lớn như Google, Amazon, Netflix và PayPal.",
+      "hot_level": 4,
+      "hot_reason": "Lỗ hổng bảo mật quy mô kỷ lục đe dọa trực tiếp đến an toàn tài khoản của đông đảo người dùng phổ thông.",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/massive-password-leak-exposes-nearly-2-billion-login-records-including-amazon-google-netflix-and-paypal-credentials-even-2fa-may-not-be-enough/",
+      "source_title": "Massive Password Leak Exposes Nearly 2 Billion Login Records, Including Amazon, Google, Netflix, And PayPal Credentials; Even 2FA May Not Be Enough",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 5,
+      "title_vi": "CEO Nvidia Jensen Huang chuẩn bị điều trần trước Quốc hội Mỹ tuần này",
+      "summary_vi": "CEO Jensen Huang của Nvidia dự kiến sẽ ra điều trần trước cả hai viện Quốc hội Mỹ vào tuần này. Cố vấn pháp lý của Nvidia cũng sẽ tham gia các phiên chất vấn kín từ các ủy ban chuyên trách.",
       "hot_level": 3,
-      "hot_reason": "Tính năng camera AI mới trên giao diện One UI rất được người dùng thiết bị Samsung chú ý.",
+      "hot_reason": "Sự kiện lãnh đạo Nvidia xuất hiện trước Quốc hội Mỹ nhận được chú ý lớn trong bối cảnh các quy định kiểm soát chip AI siết chặt.",
       "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-      "source_title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "source_title": "Jensen Huang scheduled to testify before Congress this week",
       "related_urls": [],
       "signals": {
         "outlets": [
@@ -91,14 +109,34 @@
       }
     },
     {
-      "rank": 5,
-      "title_vi": "Intel Razor Lake-S rò rỉ chip 12 nhân P toàn bộ và bộ nhớ đệm bLLC lên đến 144 MB",
-      "summary_vi": "Thông tin rò rỉ cho biết vi xử lý Intel Razor Lake-S sẽ có phiên bản trang bị 12 nhân hiệu năng cao P mà không dùng nhân tiết kiệm điện E, đi kèm 120 MB bộ nhớ đệm bLLC. Một biến thể khác cao cấp hơn sở hữu tới 28 nhân cùng 144 MB bLLC.",
+      "rank": 6,
+      "title_vi": "Dự án phần mềm giúp iPod Nano chạy được hệ điều hành iOS",
+      "summary_vi": "Một dự án cộng đồng không chính thức đã cài đặt thành công hệ điều hành iOS và các ứng dụng iPhone cổ điển lên iPod Nano thế hệ thứ 7. Trước đây, thiết bị nhỏ gọn này chỉ hoạt động trên nền tảng hệ điều hành rút gọn riêng của Apple.",
       "hot_level": 3,
-      "hot_reason": "Bước đi kiến trúc mới bỏ nhân E trên vi xử lý máy tính bàn của Intel được giới đam mê phần cứng đặc biệt quan tâm.",
+      "hot_reason": "Dự án thú vị thu hút người hâm mộ Apple hoài niệm về thiết bị nghe nhạc kinh điển iPod.",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/11/29/ipod-nano-can-finally-run-ios/",
+      "source_title": "iPod Nano Can Finally Run iOS",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "MacRumors"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 7,
+      "title_vi": "Lỗi driver card đồ họa Nvidia khiến SSD bị ghi tới 27TB dữ liệu chỉ trong 5 tháng",
+      "summary_vi": "Tiến trình NVContainer trong trình điều khiển Game Ready của Nvidia gặp lỗi khiến hệ thống ghi liên tục khoảng 27TB dữ liệu lên ổ cứng SSD của người dùng chỉ sau 5 tháng sử dụng. Người dùng này sau đó đã phải tắt toàn bộ dịch vụ liên quan để bảo vệ tuổi thọ phần cứng.",
+      "hot_level": 3,
+      "hot_reason": "Lỗi driver GPU phổ biến ảnh hưởng trực tiếp đến tuổi thọ ổ cứng SSD của người dùng card đồ họa Nvidia.",
       "source": "Wccftech",
-      "url": "https://wccftech.com/intel-razor-lake-s-could-pack-a-12-p-core-only-chip-with-120-mb-of-bllc/",
-      "source_title": "Intel Razor Lake-S Reportedly Includes A 12 P-Core Chip With No E-Cores And 120 MB bLLC Cache, Alongside A 28-Core Variant With 144 MB",
+      "url": "https://wccftech.com/nvidia-gpu-drivers-nvcontainer-27tb-ssd-writes-disable-services/",
+      "source_title": "NVIDIA’s Shoddy GPU Drivers Caused “NVContainer” Process To Write 27TB On A User’s SSD In Just 5 Months, Prompting Him To Disable All Services",
       "related_urls": [],
       "signals": {
         "outlets": [
@@ -111,14 +149,34 @@
       }
     },
     {
-      "rank": 6,
-      "title_vi": "Rò rỉ iPhone 20 Pro sẽ có phiên bản đặc biệt bằng gốm",
-      "summary_vi": "Báo cáo từ leaker Trung Quốc cho biết Apple đang chuẩn bị tung ra phiên bản gốm đặc biệt dành riêng cho iPhone 20 Pro. Thiết kế này đánh dấu nỗ lực làm mới vật liệu hoàn thiện cao cấp trên các dòng smartphone tương lai của hãng.",
+      "rank": 8,
+      "title_vi": "Bản cập nhật Windows 11 tháng 12 bổ sung 9 tính năng mới",
+      "summary_vi": "Bản cập nhật tháng 12 dành cho Windows 11 mang đến 9 cải tiến đáng chú ý trải dài từ công cụ Search, File Explorer đến Windows Hello và tính năng phụ đề trực tiếp. Những nâng cấp này tập trung tối ưu hóa trải nghiệm điều hướng và khả năng tiếp cận người dùng.",
       "hot_level": 3,
-      "hot_reason": "Thay đổi đột phá về chất liệu vỏ trên dòng iPhone Pro luôn tạo được nhiều bàn tán sôi nổi.",
+      "hot_reason": "Các thay đổi và tính năng mới trên hệ điều hành Windows 11 luôn được người dùng PC tại Việt Nam đón nhận.",
+      "source": "Windows Central",
+      "url": "https://www.windowscentral.com/microsoft/windows-11/i-found-9-changes-coming-to-windows-11-in-december-including-a-new-search",
+      "source_title": "Windows 11 ends 2026 with 9 useful upgrades that I found",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "Windows Central"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 9,
+      "title_vi": "Rò rỉ thông tin Samsung Galaxy A58 tiếp tục dùng chung vi xử lý với thế hệ trước",
+      "summary_vi": "Nguồn tin rò rỉ cho biết mẫu điện thoại tầm trung Galaxy A58 nhiều khả năng sẽ giữ nguyên vi xử lý tương tự như phiên bản tiền nhiệm. Trước đó, cụm camera trên dòng máy này cũng được cho là không có sự nâng cấp về mặt phần cứng.",
+      "hot_level": 3,
+      "hot_reason": "Dòng Galaxy A là phân khúc smartphone bán chạy hàng đầu của Samsung tại thị trường Việt Nam.",
       "source": "GSMArena",
-      "url": "https://www.gsmarena.com/report_apple_to_offer_the_iphone_20_pro_in_a_special_ceramic_version-news-75686.php",
-      "source_title": "Report: Apple to offer the iPhone 20 Pro in a special ceramic version",
+      "url": "https://www.gsmarena.com/samsung_galaxy_a58s_chipset_leaks-news-75680.php",
+      "source_title": "Samsung Galaxy A58's chipset leaks",
       "related_urls": [],
       "signals": {
         "outlets": [
@@ -131,81 +189,18 @@
       }
     },
     {
-      "rank": 7,
-      "title_vi": "Đặt lên bàn cân iPhone Duo và Samsung Galaxy Z Fold 8",
-      "summary_vi": "Bài so sánh chi tiết trải nghiệm thực tế giữa iPhone Duo và Galaxy Z Fold 8 chỉ ra điểm mạnh riêng của từng thiết bị màn hình gập. Cả hai mẫu máy đại diện cho triết lý thiết kế và hệ sinh thái khác biệt từ Apple và Samsung.",
-      "hot_level": 3,
-      "hot_reason": "Cuộc đối đầu màn hình gập giữa hai thương hiệu smartphone phổ biến nhất tại Việt Nam.",
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/11/28/iphone-duo-vs-samsung-z-fold-8-comparison-which-is-better/",
-      "source_title": "iPhone Duo vs Samsung Galaxy Z Fold 8: Here’s what each phone does better",
-      "related_urls": [
-        "https://9to5google.com/2026/11/27/i-didnt-give-up-on-the-galaxy-z-fold-8/"
-      ],
-      "signals": {
-        "outlets": [
-          "9to5Google",
-          "9to5Mac"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 3.0
-      }
-    },
-    {
-      "rank": 8,
-      "title_vi": "TrendForce dự báo giá RAM sẽ ổn định từ năm 2027 và giảm vào năm 2028",
-      "summary_vi": "Báo cáo từ TrendForce cho thấy tình trạng khan hiếm bộ nhớ RAM có thể hạ nhiệt sớm hơn so với tuyên bố từ các nhà sản xuất. Thị trường dự kiến sẽ bắt đầu bình ổn giá vào năm 2027 trước khi bước vào đợt giảm giá mạnh vào năm 2028.",
-      "hot_level": 3,
-      "hot_reason": "Biến động giá và nguồn cung RAM ảnh hưởng trực tiếp đến chi phí lắp ráp máy tính và thiết bị điện tử.",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/pc-components/dram/memory-shortage-could-ease-years-earlier-than-ram-makers-claim-trendforce-says-ram-pricing-will-stabilize-in-2027-and-drop-in-2028",
-      "source_title": "Memory shortage could ease years earlier than RAM makers claim — TrendForce says RAM pricing will stabilize in 2027 and drop in 2028",
-      "related_urls": [],
-      "signals": {
-        "outlets": [
-          "Tom's Hardware"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 1.0
-      }
-    },
-    {
-      "rank": 9,
-      "title_vi": "Windows Update tiếp tục phát bản driver Intel dính lỗi bảo mật dù Defender cảnh báo",
-      "summary_vi": "Microsoft bị phát hiện vẫn cung cấp bản cập nhật driver Intel đã lỗi thời qua hệ thống Windows Update trên Windows 11. Đáng nói là phần mềm diệt virus Microsoft Defender của chính hãng lại nhận diện driver này là một mối nguy hại bảo mật.",
-      "hot_level": 3,
-      "hot_reason": "Lỗi cập nhật ảnh hưởng trực tiếp đến tính ổn định và an toàn của đông đảo người dùng Windows 11.",
-      "source": "Wccftech",
-      "url": "https://wccftech.com/windows-update-is-still-pushing-a-vulnerable-intel-driver-that-microsofts-own-defender-flags-as-a-security-threat/",
-      "source_title": "Windows Update Is Still Pushing A Vulnerable Intel Driver That Microsoft’s Own Defender Flags As A Security Threat",
-      "related_urls": [],
-      "signals": {
-        "outlets": [
-          "Wccftech"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 1.0
-      }
-    },
-    {
       "rank": 10,
-      "title_vi": "Google thử nghiệm giao diện trang chủ mới loại bỏ nút tìm kiếm quen thuộc",
-      "summary_vi": "Google đang tái thiết kế giao diện trang chủ công cụ tìm kiếm với phong cách tối giản và lược bỏ nút tìm kiếm truyền thống. Động thái này nhằm định hình lại thói quen thao tác và trải nghiệm người dùng trên nền tảng web.",
+      "title_vi": "Hệ thống RuneScape bị tin tặc tấn công làm lộ hàng triệu email người chơi",
+      "summary_vi": "Nhà phát triển Jagex xác nhận tựa game RuneScape đã bị xâm nhập trái phép khiến hệ thống phải tạm ngừng hoạt động. Vụ việc làm lộ hàng triệu địa chỉ email và có thể bao gồm mật khẩu đã mã hóa của người chơi.",
       "hot_level": 3,
-      "hot_reason": "Sự thay đổi diện mạo ở trang web được hàng triệu người sử dụng mỗi ngày.",
-      "source": "Neowin",
-      "url": "https://www.neowin.net/news/google-bringing-new-search-homepage-design-with-no-search-button/?utm_source=rss",
-      "source_title": "Google bringing new Search homepage design with no search button",
+      "hot_reason": "Vụ xâm nhập an ninh mạng nghiêm trọng gây ảnh hưởng hàng triệu người chơi trực tuyến.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1045947/runescape-breach",
+      "source_title": "RuneScape breached, dev says change your password ASAP",
       "related_urls": [],
       "signals": {
         "outlets": [
-          "Neowin"
+          "The Verge"
         ],
         "techmeme": false,
         "hn_points": 0,

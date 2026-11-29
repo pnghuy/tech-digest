@@ -1,0 +1,212 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T04:54:22.116812+07:00",
+  "items": [
+    {
+      "rank": 1,
+      "title_vi": "Samsung chuẩn bị ra mắt robot hình người đầu tiên tại sự kiện CES",
+      "summary_vi": "Samsung được cho là sẽ chính thức giới thiệu mẫu robot hình người đầu tiên tại triển lãm CES sắp tới. Động thái này đánh dấu bước tiến mới sau khi tập đoàn thành lập bộ phận chuyên trách về robot.",
+      "hot_level": 5,
+      "hot_reason": "Sản phẩm robot hình người đầu tiên từ gã khổng lồ công nghệ Samsung luôn thu hút sự quan tâm lớn từ giới công nghệ.",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/",
+      "source_title": "Samsung will reportedly reveal its first humanoid robot at CES",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "Engadget"
+        ],
+        "techmeme": true,
+        "hn_points": 0,
+        "trends": [],
+        "score": 4.0
+      }
+    },
+    {
+      "rank": 2,
+      "title_vi": "SpaceX phủ nhận quân đội Iran sử dụng Starlink để tấn công lực lượng Mỹ",
+      "summary_vi": "SpaceX bác bỏ các cáo buộc cho rằng dịch vụ mạng vệ tinh Starlink bị quân đội Iran lợi dụng trong các đợt tập kích bằng máy bay không người lái. CEO Elon Musk cũng bày tỏ sự bất bình trước những thông tin về việc Starlink bị sử dụng trái phép cho mục đích quân sự.",
+      "hot_level": 4,
+      "hot_reason": "Tin tức nóng có mặt trên Techmeme liên quan đến Starlink và sự an toàn của hệ thống hạ tầng viễn thông toàn cầu.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "source_title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+      "related_urls": [
+        "https://www.engadget.com/2330294/starlink-was-reportedly-used-in-irans-drone-attacks-against-the-us/"
+      ],
+      "signals": {
+        "outlets": [
+          "Engadget",
+          "TechCrunch"
+        ],
+        "techmeme": true,
+        "hn_points": 0,
+        "trends": [],
+        "score": 6.0
+      }
+    },
+    {
+      "rank": 3,
+      "title_vi": "Cảnh báo cháy nhờ máy đo không khí phát hiện cáp nguồn RTX 5090 bị nóng chảy",
+      "summary_vi": "Một thiết bị theo dõi chất lượng không khí trong nhà đã phát chuông báo động khi phát hiện hạt độc hại phát tán do dây nguồn card đồ họa RTX 5090 bị chảy. Sự cố đã làm hỏng linh kiện nhưng may mắn ngăn ngừa kịp thời nguy cơ hỏa hoạn.",
+      "hot_level": 4,
+      "hot_reason": "Sự cố nóng chảy dây nguồn trên dòng GPU cao cấp RTX 5090 đang được cộng đồng game thủ và người dùng PC đặc biệt quan tâm.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/gpus/melting-rtx-5090-cable-sets-off-users-air-quality-monitor-alarm-due-to-hazardous-airborne-particles-alarm-came-too-late-to-save-the-gpu-but-potentially-prevented-a-house-fire",
+      "source_title": "Melting RTX 5090 cable sets off user’s air quality monitor alarm due to ‘hazardous airborne particles’",
+      "related_urls": [
+        "https://wccftech.com/an-air-monitor-helped-user-discover-rtx-5090-melting/"
+      ],
+      "signals": {
+        "outlets": [
+          "Tom's Hardware",
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 4,
+      "title_vi": "Rò rỉ gần 2 tỷ tài khoản bao gồm thông tin đăng nhập Google, Netflix và PayPal",
+      "summary_vi": "Chuyên gia an ninh mạng vừa phát hiện một cơ sở dữ liệu khổng lồ chứa gần 2 tỷ bản ghi thông tin đăng nhập lộ công khai trên mạng. Dữ liệu này bao gồm tài khoản của nhiều dịch vụ lớn như Google, Amazon, Netflix và PayPal.",
+      "hot_level": 4,
+      "hot_reason": "Lỗ hổng bảo mật quy mô kỷ lục đe dọa trực tiếp đến an toàn tài khoản của đông đảo người dùng phổ thông.",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/massive-password-leak-exposes-nearly-2-billion-login-records-including-amazon-google-netflix-and-paypal-credentials-even-2fa-may-not-be-enough/",
+      "source_title": "Massive Password Leak Exposes Nearly 2 Billion Login Records, Including Amazon, Google, Netflix, And PayPal Credentials; Even 2FA May Not Be Enough",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 5,
+      "title_vi": "CEO Nvidia Jensen Huang chuẩn bị điều trần trước Quốc hội Mỹ tuần này",
+      "summary_vi": "CEO Jensen Huang của Nvidia dự kiến sẽ ra điều trần trước cả hai viện Quốc hội Mỹ vào tuần này. Cố vấn pháp lý của Nvidia cũng sẽ tham gia các phiên chất vấn kín từ các ủy ban chuyên trách.",
+      "hot_level": 3,
+      "hot_reason": "Sự kiện lãnh đạo Nvidia xuất hiện trước Quốc hội Mỹ nhận được chú ý lớn trong bối cảnh các quy định kiểm soát chip AI siết chặt.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "source_title": "Jensen Huang scheduled to testify before Congress this week",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "The Verge"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 6,
+      "title_vi": "Dự án phần mềm giúp iPod Nano chạy được hệ điều hành iOS",
+      "summary_vi": "Một dự án cộng đồng không chính thức đã cài đặt thành công hệ điều hành iOS và các ứng dụng iPhone cổ điển lên iPod Nano thế hệ thứ 7. Trước đây, thiết bị nhỏ gọn này chỉ hoạt động trên nền tảng hệ điều hành rút gọn riêng của Apple.",
+      "hot_level": 3,
+      "hot_reason": "Dự án thú vị thu hút người hâm mộ Apple hoài niệm về thiết bị nghe nhạc kinh điển iPod.",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/11/29/ipod-nano-can-finally-run-ios/",
+      "source_title": "iPod Nano Can Finally Run iOS",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "MacRumors"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 7,
+      "title_vi": "Lỗi driver card đồ họa Nvidia khiến SSD bị ghi tới 27TB dữ liệu chỉ trong 5 tháng",
+      "summary_vi": "Tiến trình NVContainer trong trình điều khiển Game Ready của Nvidia gặp lỗi khiến hệ thống ghi liên tục khoảng 27TB dữ liệu lên ổ cứng SSD của người dùng chỉ sau 5 tháng sử dụng. Người dùng này sau đó đã phải tắt toàn bộ dịch vụ liên quan để bảo vệ tuổi thọ phần cứng.",
+      "hot_level": 3,
+      "hot_reason": "Lỗi driver GPU phổ biến ảnh hưởng trực tiếp đến tuổi thọ ổ cứng SSD của người dùng card đồ họa Nvidia.",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/nvidia-gpu-drivers-nvcontainer-27tb-ssd-writes-disable-services/",
+      "source_title": "NVIDIA’s Shoddy GPU Drivers Caused “NVContainer” Process To Write 27TB On A User’s SSD In Just 5 Months, Prompting Him To Disable All Services",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 8,
+      "title_vi": "Bản cập nhật Windows 11 tháng 12 bổ sung 9 tính năng mới",
+      "summary_vi": "Bản cập nhật tháng 12 dành cho Windows 11 mang đến 9 cải tiến đáng chú ý trải dài từ công cụ Search, File Explorer đến Windows Hello và tính năng phụ đề trực tiếp. Những nâng cấp này tập trung tối ưu hóa trải nghiệm điều hướng và khả năng tiếp cận người dùng.",
+      "hot_level": 3,
+      "hot_reason": "Các thay đổi và tính năng mới trên hệ điều hành Windows 11 luôn được người dùng PC tại Việt Nam đón nhận.",
+      "source": "Windows Central",
+      "url": "https://www.windowscentral.com/microsoft/windows-11/i-found-9-changes-coming-to-windows-11-in-december-including-a-new-search",
+      "source_title": "Windows 11 ends 2026 with 9 useful upgrades that I found",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "Windows Central"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 9,
+      "title_vi": "Rò rỉ thông tin Samsung Galaxy A58 tiếp tục dùng chung vi xử lý với thế hệ trước",
+      "summary_vi": "Nguồn tin rò rỉ cho biết mẫu điện thoại tầm trung Galaxy A58 nhiều khả năng sẽ giữ nguyên vi xử lý tương tự như phiên bản tiền nhiệm. Trước đó, cụm camera trên dòng máy này cũng được cho là không có sự nâng cấp về mặt phần cứng.",
+      "hot_level": 3,
+      "hot_reason": "Dòng Galaxy A là phân khúc smartphone bán chạy hàng đầu của Samsung tại thị trường Việt Nam.",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/samsung_galaxy_a58s_chipset_leaks-news-75680.php",
+      "source_title": "Samsung Galaxy A58's chipset leaks",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 10,
+      "title_vi": "Hệ thống RuneScape bị tin tặc tấn công làm lộ hàng triệu email người chơi",
+      "summary_vi": "Nhà phát triển Jagex xác nhận tựa game RuneScape đã bị xâm nhập trái phép khiến hệ thống phải tạm ngừng hoạt động. Vụ việc làm lộ hàng triệu địa chỉ email và có thể bao gồm mật khẩu đã mã hóa của người chơi.",
+      "hot_level": 3,
+      "hot_reason": "Vụ xâm nhập an ninh mạng nghiêm trọng gây ảnh hưởng hàng triệu người chơi trực tuyến.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1045947/runescape-breach",
+      "source_title": "RuneScape breached, dev says change your password ASAP",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "The Verge"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    }
+  ]
+}
