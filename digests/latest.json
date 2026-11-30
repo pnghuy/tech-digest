@@ -1,43 +1,77 @@
 {
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30T04:54:22.116812+07:00",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T04:53:42.629049+07:00",
   "items": [
     {
       "rank": 1,
-      "title_vi": "Samsung chuẩn bị ra mắt robot hình người đầu tiên tại sự kiện CES",
-      "summary_vi": "Samsung được cho là sẽ chính thức giới thiệu mẫu robot hình người đầu tiên tại triển lãm CES sắp tới. Động thái này đánh dấu bước tiến mới sau khi tập đoàn thành lập bộ phận chuyên trách về robot.",
+      "title_vi": "OpenAI kiện ngược Apple, cáo buộc đánh cắp bí mật phần cứng và gây áp lực cho nhà cung cấp",
+      "summary_vi": "OpenAI đã nộp đơn kiện ngược Apple, cáo buộc công ty này đánh cắp bí mật thương mại và gây áp lực lên các nhà cung cấp. Vụ kiện này leo thang cuộc chiến pháp lý giữa hai cựu đối tác AI.",
       "hot_level": 5,
-      "hot_reason": "Sản phẩm robot hình người đầu tiên từ gã khổng lồ công nghệ Samsung luôn thu hút sự quan tâm lớn từ giới công nghệ.",
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/",
-      "source_title": "Samsung will reportedly reveal its first humanoid robot at CES",
-      "related_urls": [],
+      "hot_reason": "Cuộc đối đầu pháp lý giữa hai gã khổng lồ công nghệ Apple và OpenAI với những cáo buộc nghiêm trọng.",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/11/30/openai-apple-counterclaim/",
+      "source_title": "OpenAI Accuses Apple of Stealing Hardware Secrets and Pressuring Suppliers",
+      "related_urls": [
+        "https://www.neowin.net/news/openai-countersues-apple-for-allegedly-stealing-trade-secrets/?utm_source=rss",
+        "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+        "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/"
+      ],
       "signals": {
         "outlets": [
-          "Engadget"
+          "Ars Technica",
+          "MacRumors",
+          "Neowin",
+          "The Verge"
         ],
-        "techmeme": true,
+        "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 4.0
+        "score": 7.0
       }
     },
     {
       "rank": 2,
-      "title_vi": "SpaceX phủ nhận quân đội Iran sử dụng Starlink để tấn công lực lượng Mỹ",
-      "summary_vi": "SpaceX bác bỏ các cáo buộc cho rằng dịch vụ mạng vệ tinh Starlink bị quân đội Iran lợi dụng trong các đợt tập kích bằng máy bay không người lái. CEO Elon Musk cũng bày tỏ sự bất bình trước những thông tin về việc Starlink bị sử dụng trái phép cho mục đích quân sự.",
-      "hot_level": 4,
-      "hot_reason": "Tin tức nóng có mặt trên Techmeme liên quan đến Starlink và sự an toàn của hệ thống hạ tầng viễn thông toàn cầu.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-      "source_title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+      "title_vi": "Apple ra mắt lại dòng sản phẩm (RED) với 5 thiết bị mới, có cả AirPods Max 2",
+      "summary_vi": "Để kỷ niệm Ngày Thế giới phòng chống AIDS và hai thập kỷ hợp tác với (RED), Apple đã giới thiệu 5 sản phẩm mới trong bộ sưu tập (RED). Trong đó đáng chú ý có AirPods Max 2 và AirTag.",
+      "hot_level": 5,
+      "hot_reason": "Apple ra mắt sản phẩm mới luôn thu hút sự quan tâm lớn, đặc biệt là các thiết bị phổ biến như AirPods Max 2.",
+      "source": "Neowin",
+      "url": "https://www.neowin.net/news/apple-brings-back-its-red-collection-with-five-new-products-including-airpods-max-2/?utm_source=rss",
+      "source_title": "Apple brings back its (RED) collection with five new products, including AirPods Max 2",
       "related_urls": [
-        "https://www.engadget.com/2330294/starlink-was-reportedly-used-in-irans-drone-attacks-against-the-us/"
+        "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
+        "https://www.macrumors.com/2026/11/30/apple-announces-five-new-red-products/",
+        "https://9to5mac.com/2026/11/30/here-are-all-the-new-apple-red-products-airtag-apple-watch-homepod-and-more/"
       ],
       "signals": {
         "outlets": [
-          "Engadget",
-          "TechCrunch"
+          "9to5Mac",
+          "Ars Technica",
+          "MacRumors",
+          "Neowin"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 7.0
+      }
+    },
+    {
+      "rank": 3,
+      "title_vi": "Ứng dụng gián điệp bị phát hiện có trên App Store trong sáu tháng",
+      "summary_vi": "Một ứng dụng phần mềm gián điệp có tên UltraMob được cho là đã tồn tại trên App Store suốt sáu tháng. Ứng dụng này có thể truy cập micro, ảnh, video và tin nhắn WhatsApp trên iPhone.",
+      "hot_level": 5,
+      "hot_reason": "Vấn đề bảo mật nghiêm trọng trên nền tảng của Apple, ảnh hưởng trực tiếp đến người dùng iPhone.",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2331602/a-government-spyware-app-was-reportedly-on-the-app-store-for-six-months/",
+      "source_title": "A spyware app was reportedly on the App Store for six months",
+      "related_urls": [
+        "https://9to5mac.com/2026/11/30/report-researchers-uncover-spyware-disguised-as-a-diagnostics-app-on-the-app-store/"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Mac",
+          "Engadget"
         ],
         "techmeme": true,
         "hn_points": 0,
@@ -46,61 +80,43 @@
       }
     },
     {
-      "rank": 3,
-      "title_vi": "Cảnh báo cháy nhờ máy đo không khí phát hiện cáp nguồn RTX 5090 bị nóng chảy",
-      "summary_vi": "Một thiết bị theo dõi chất lượng không khí trong nhà đã phát chuông báo động khi phát hiện hạt độc hại phát tán do dây nguồn card đồ họa RTX 5090 bị chảy. Sự cố đã làm hỏng linh kiện nhưng may mắn ngăn ngừa kịp thời nguy cơ hỏa hoạn.",
+      "rank": 4,
+      "title_vi": "Amazon ra mắt bộ ứng dụng văn phòng tích hợp AI để cạnh tranh với Microsoft và Google",
+      "summary_vi": "Amazon Web Services (AWS) đã giới thiệu Quick Docs, Quick Sheets và Quick Slides, các ứng dụng văn phòng tích hợp AI. Các tác nhân AI bên trong công cụ này có thể đóng vai trò chủ động trong việc tạo và chỉnh sửa nội dung.",
       "hot_level": 4,
-      "hot_reason": "Sự cố nóng chảy dây nguồn trên dòng GPU cao cấp RTX 5090 đang được cộng đồng game thủ và người dùng PC đặc biệt quan tâm.",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/pc-components/gpus/melting-rtx-5090-cable-sets-off-users-air-quality-monitor-alarm-due-to-hazardous-airborne-particles-alarm-came-too-late-to-save-the-gpu-but-potentially-prevented-a-house-fire",
-      "source_title": "Melting RTX 5090 cable sets off user’s air quality monitor alarm due to ‘hazardous airborne particles’",
+      "hot_reason": "Một gã khổng lồ công nghệ mới tham gia vào thị trường phần mềm năng suất, cạnh tranh trực tiếp với các đối thủ lớn như Microsoft và Google.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "source_title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
       "related_urls": [
-        "https://wccftech.com/an-air-monitor-helped-user-discover-rtx-5090-melting/"
+        "https://www.engadget.com/2331109/amazon-ai-workspace-launches-docs-sheets-and-slides-apps/",
+        "https://www.neowin.net/news/amazon-introduces-quick-docs-sheets-and-slides-to-rival-microsoft-and-google/?utm_source=rss"
       ],
       "signals": {
         "outlets": [
-          "Tom's Hardware",
-          "Wccftech"
+          "Engadget",
+          "Neowin",
+          "TechCrunch"
         ],
         "techmeme": false,
-        "hn_points": 0,
+        "hn_points": 48,
         "trends": [],
-        "score": 3.0
-      }
-    },
-    {
-      "rank": 4,
-      "title_vi": "Rò rỉ gần 2 tỷ tài khoản bao gồm thông tin đăng nhập Google, Netflix và PayPal",
-      "summary_vi": "Chuyên gia an ninh mạng vừa phát hiện một cơ sở dữ liệu khổng lồ chứa gần 2 tỷ bản ghi thông tin đăng nhập lộ công khai trên mạng. Dữ liệu này bao gồm tài khoản của nhiều dịch vụ lớn như Google, Amazon, Netflix và PayPal.",
-      "hot_level": 4,
-      "hot_reason": "Lỗ hổng bảo mật quy mô kỷ lục đe dọa trực tiếp đến an toàn tài khoản của đông đảo người dùng phổ thông.",
-      "source": "Wccftech",
-      "url": "https://wccftech.com/massive-password-leak-exposes-nearly-2-billion-login-records-including-amazon-google-netflix-and-paypal-credentials-even-2fa-may-not-be-enough/",
-      "source_title": "Massive Password Leak Exposes Nearly 2 Billion Login Records, Including Amazon, Google, Netflix, And PayPal Credentials; Even 2FA May Not Be Enough",
-      "related_urls": [],
-      "signals": {
-        "outlets": [
-          "Wccftech"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 1.0
+        "score": 5.48
       }
     },
     {
       "rank": 5,
-      "title_vi": "CEO Nvidia Jensen Huang chuẩn bị điều trần trước Quốc hội Mỹ tuần này",
-      "summary_vi": "CEO Jensen Huang của Nvidia dự kiến sẽ ra điều trần trước cả hai viện Quốc hội Mỹ vào tuần này. Cố vấn pháp lý của Nvidia cũng sẽ tham gia các phiên chất vấn kín từ các ủy ban chuyên trách.",
-      "hot_level": 3,
-      "hot_reason": "Sự kiện lãnh đạo Nvidia xuất hiện trước Quốc hội Mỹ nhận được chú ý lớn trong bối cảnh các quy định kiểm soát chip AI siết chặt.",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "source_title": "Jensen Huang scheduled to testify before Congress this week",
+      "title_vi": "Nvidia bị gây áp lực phải công bố bản ghi chép của Trump trước phiên điều trần của Jensen Huang",
+      "summary_vi": "Jensen Huang, CEO Nvidia, đang đối mặt với các nhà lập pháp nghi ngờ ông đã bán đứng lợi ích của Mỹ. Nvidia chịu áp lực phải công bố bản ghi chép có liên quan đến cựu tổng thống Trump.",
+      "hot_level": 4,
+      "hot_reason": "Vụ bê bối liên quan đến CEO của Nvidia và mối quan hệ với chính trị, có thể ảnh hưởng đến một trong những công ty chip lớn nhất thế giới.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+      "source_title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
       "related_urls": [],
       "signals": {
         "outlets": [
-          "The Verge"
+          "Ars Technica"
         ],
         "techmeme": false,
         "hn_points": 0,
@@ -110,97 +126,103 @@
     },
     {
       "rank": 6,
-      "title_vi": "Dự án phần mềm giúp iPod Nano chạy được hệ điều hành iOS",
-      "summary_vi": "Một dự án cộng đồng không chính thức đã cài đặt thành công hệ điều hành iOS và các ứng dụng iPhone cổ điển lên iPod Nano thế hệ thứ 7. Trước đây, thiết bị nhỏ gọn này chỉ hoạt động trên nền tảng hệ điều hành rút gọn riêng của Apple.",
-      "hot_level": 3,
-      "hot_reason": "Dự án thú vị thu hút người hâm mộ Apple hoài niệm về thiết bị nghe nhạc kinh điển iPod.",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/11/29/ipod-nano-can-finally-run-ios/",
-      "source_title": "iPod Nano Can Finally Run iOS",
-      "related_urls": [],
-      "signals": {
-        "outlets": [
-          "MacRumors"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 1.0
-      }
-    },
-    {
-      "rank": 7,
-      "title_vi": "Lỗi driver card đồ họa Nvidia khiến SSD bị ghi tới 27TB dữ liệu chỉ trong 5 tháng",
-      "summary_vi": "Tiến trình NVContainer trong trình điều khiển Game Ready của Nvidia gặp lỗi khiến hệ thống ghi liên tục khoảng 27TB dữ liệu lên ổ cứng SSD của người dùng chỉ sau 5 tháng sử dụng. Người dùng này sau đó đã phải tắt toàn bộ dịch vụ liên quan để bảo vệ tuổi thọ phần cứng.",
-      "hot_level": 3,
-      "hot_reason": "Lỗi driver GPU phổ biến ảnh hưởng trực tiếp đến tuổi thọ ổ cứng SSD của người dùng card đồ họa Nvidia.",
+      "title_vi": "Elon Musk cho rằng Anthropic đã bẻ khóa mã hóa RSA 2048-bit, tiêu đề bài báo sắp tới phủ nhận",
+      "summary_vi": "Elon Musk tiết lộ ông nghe được rằng Anthropic đã bẻ khóa mã hóa RSA 2048-bit, một khả năng có thể gây chấn động toàn cầu. Tuy nhiên, tiêu đề bị rò rỉ của bài báo sắp tới của Anthropic cho thấy điều ngược lại.",
+      "hot_level": 4,
+      "hot_reason": "Tin đồn về một bước đột phá lớn trong AI có thể phá vỡ các tiêu chuẩn bảo mật toàn cầu, gây ra sự chú ý lớn từ cộng đồng công nghệ.",
       "source": "Wccftech",
-      "url": "https://wccftech.com/nvidia-gpu-drivers-nvcontainer-27tb-ssd-writes-disable-services/",
-      "source_title": "NVIDIA’s Shoddy GPU Drivers Caused “NVContainer” Process To Write 27TB On A User’s SSD In Just 5 Months, Prompting Him To Disable All Services",
+      "url": "https://wccftech.com/elon-musk-said-he-heard-anthropic-cracked-2048-bit-rsa-encryption-but-the-upcoming-papers-leaked-title-suggests-otherwise/",
+      "source_title": "Elon Musk Said He ‘Heard’ Anthropic Cracked 2048-Bit RSA Encryption, But The Upcoming Paper’s Leaked Title Suggests Otherwise",
       "related_urls": [],
       "signals": {
         "outlets": [
           "Wccftech"
         ],
         "techmeme": false,
+        "hn_points": 397,
+        "trends": [],
+        "score": 4.97
+      }
+    },
+    {
+      "rank": 7,
+      "title_vi": "Google rút lại chính sách đào tạo AI gây tranh cãi",
+      "summary_vi": "Google đã rút lại chính sách đào tạo AI gây tranh cãi của mình sau những chỉ trích từ các nhà bảo vệ người tiêu dùng. Quyết định này được đưa ra sau cuộc điều tra của một công ty luật về các phương pháp đào tạo AI của Google.",
+      "hot_level": 3,
+      "hot_reason": "Thay đổi chính sách quan trọng của Google liên quan đến quyền riêng tư và dữ liệu người dùng trong bối cảnh AI đang phát triển mạnh mẽ.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "source_title": "Google backtracks on controversial AI training policy",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "TechCrunch"
+        ],
+        "techmeme": true,
         "hn_points": 0,
         "trends": [],
-        "score": 1.0
+        "score": 4.0
       }
     },
     {
       "rank": 8,
-      "title_vi": "Bản cập nhật Windows 11 tháng 12 bổ sung 9 tính năng mới",
-      "summary_vi": "Bản cập nhật tháng 12 dành cho Windows 11 mang đến 9 cải tiến đáng chú ý trải dài từ công cụ Search, File Explorer đến Windows Hello và tính năng phụ đề trực tiếp. Những nâng cấp này tập trung tối ưu hóa trải nghiệm điều hướng và khả năng tiếp cận người dùng.",
+      "title_vi": "Apple nâng cấp AI cho Siri, tích hợp tin tức từ nhiều nhà xuất bản lớn",
+      "summary_vi": "Apple đã đạt thỏa thuận với nhiều nhà xuất bản tin tức để nâng cấp khả năng AI của Siri. Siri sẽ tích hợp thông tin từ các nguồn uy tín như Associated Press, The Atlantic, CNN, The Washington Post và nhiều hãng tin khác.",
       "hot_level": 3,
-      "hot_reason": "Các thay đổi và tính năng mới trên hệ điều hành Windows 11 luôn được người dùng PC tại Việt Nam đón nhận.",
-      "source": "Windows Central",
-      "url": "https://www.windowscentral.com/microsoft/windows-11/i-found-9-changes-coming-to-windows-11-in-december-including-a-new-search",
-      "source_title": "Windows 11 ends 2026 with 9 useful upgrades that I found",
-      "related_urls": [],
+      "hot_reason": "Apple cải thiện đáng kể khả năng AI của Siri, giúp trợ lý ảo này cung cấp thông tin chính xác và phong phú hơn từ các nguồn tin tức uy tín.",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/11/30/apple-announces-siri-ai-upgrade-to-integrate-news-from-many-publishers/",
+      "source_title": "Apple announces Siri AI upgrade to integrate news from many publishers",
+      "related_urls": [
+        "https://www.neowin.net/news/apple-turns-to-news-publishers-to-make-siri-ai-responses-better/?utm_source=rss"
+      ],
       "signals": {
         "outlets": [
-          "Windows Central"
+          "9to5Mac",
+          "Neowin"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 1.0
+        "score": 3.0
       }
     },
     {
       "rank": 9,
-      "title_vi": "Rò rỉ thông tin Samsung Galaxy A58 tiếp tục dùng chung vi xử lý với thế hệ trước",
-      "summary_vi": "Nguồn tin rò rỉ cho biết mẫu điện thoại tầm trung Galaxy A58 nhiều khả năng sẽ giữ nguyên vi xử lý tương tự như phiên bản tiền nhiệm. Trước đó, cụm camera trên dòng máy này cũng được cho là không có sự nâng cấp về mặt phần cứng.",
+      "title_vi": "Samsung ngừng thay thế miễn phí miếng dán màn hình cho điện thoại gập Galaxy Z tại Mỹ",
+      "summary_vi": "Samsung đã lặng lẽ thay đổi chương trình thay thế miễn phí miếng dán màn hình bên trong cho dòng Galaxy Z tại Mỹ. Bắt đầu từ ngày 1 tháng 12, chính sách này sẽ bị loại bỏ và chi phí sẽ tăng gấp đôi.",
       "hot_level": 3,
-      "hot_reason": "Dòng Galaxy A là phân khúc smartphone bán chạy hàng đầu của Samsung tại thị trường Việt Nam.",
+      "hot_reason": "Thay đổi chính sách dịch vụ ảnh hưởng trực tiếp đến người dùng cao cấp của dòng điện thoại gập Samsung.",
       "source": "GSMArena",
-      "url": "https://www.gsmarena.com/samsung_galaxy_a58s_chipset_leaks-news-75680.php",
-      "source_title": "Samsung Galaxy A58's chipset leaks",
-      "related_urls": [],
+      "url": "https://www.gsmarena.com/samsung_drops_free_galaxy_z_screen_protector_replacements_in_us-news-75693.php",
+      "source_title": "Samsung drops free Galaxy Z screen protector replacements in US",
+      "related_urls": [
+        "https://9to5google.com/2026/11/30/samsung-galaxy-free-screen-protector-replacement-ends/"
+      ],
       "signals": {
         "outlets": [
+          "9to5Google",
           "GSMArena"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 1.0
+        "score": 3.0
       }
     },
     {
       "rank": 10,
-      "title_vi": "Hệ thống RuneScape bị tin tặc tấn công làm lộ hàng triệu email người chơi",
-      "summary_vi": "Nhà phát triển Jagex xác nhận tựa game RuneScape đã bị xâm nhập trái phép khiến hệ thống phải tạm ngừng hoạt động. Vụ việc làm lộ hàng triệu địa chỉ email và có thể bao gồm mật khẩu đã mã hóa của người chơi.",
+      "title_vi": "Samsung Galaxy S27 và S27 Plus có thể ra mắt với các màu Đen, Xanh, Hồng nhạt và Trắng",
+      "summary_vi": "Một rò rỉ mới cho thấy các mẫu điện thoại Samsung Galaxy S27 và S27 Plus sắp tới có thể xuất hiện với bảng màu quen thuộc. Các tùy chọn màu sắc dự kiến bao gồm Đen, Xanh lam, Hồng nhạt và Trắng.",
       "hot_level": 3,
-      "hot_reason": "Vụ xâm nhập an ninh mạng nghiêm trọng gây ảnh hưởng hàng triệu người chơi trực tuyến.",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1045947/runescape-breach",
-      "source_title": "RuneScape breached, dev says change your password ASAP",
+      "hot_reason": "Thông tin rò rỉ về dòng flagship Galaxy S luôn thu hút sự quan tâm lớn từ cộng đồng người dùng Android và Samsung tại Việt Nam.",
+      "source": "Android Authority",
+      "url": "https://www.androidauthority.com/samsung-galaxy-s27-s27-plus-colors-leak-3741390/",
+      "source_title": "Samsung Galaxy S27 and S27 Plus could launch in Black, Blue, Light Pink, and White colors",
       "related_urls": [],
       "signals": {
         "outlets": [
-          "The Verge"
+          "Android Authority"
         ],
         "techmeme": false,
         "hn_points": 0,
