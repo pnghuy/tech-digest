@@ -1,54 +1,85 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T04:53:42.629049+07:00",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T00:00:17.514344+07:00",
   "items": [
     {
       "rank": 1,
-      "title_vi": "OpenAI kiện ngược Apple, cáo buộc đánh cắp bí mật phần cứng và gây áp lực cho nhà cung cấp",
-      "summary_vi": "OpenAI đã nộp đơn kiện ngược Apple, cáo buộc công ty này đánh cắp bí mật thương mại và gây áp lực lên các nhà cung cấp. Vụ kiện này leo thang cuộc chiến pháp lý giữa hai cựu đối tác AI.",
+      "title_vi": "Spotify Wrapped 2026 chính thức phát hành với Audio Twin và danh sách nghe nhạc cá nhân hóa",
+      "summary_vi": "Spotify vừa phát hành tổng kết âm nhạc Wrapped 2026 mang đến nhiều tính năng mới như Audio Twin giúp kết nối người dùng với người có gu âm nhạc tương đồng trên toàn cầu. Bản cập nhật này cũng bổ sung thẻ giao dịch nghệ sĩ và tính năng xem lại lịch sử nghe nhạc.",
       "hot_level": 5,
-      "hot_reason": "Cuộc đối đầu pháp lý giữa hai gã khổng lồ công nghệ Apple và OpenAI với những cáo buộc nghiêm trọng.",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/11/30/openai-apple-counterclaim/",
-      "source_title": "OpenAI Accuses Apple of Stealing Hardware Secrets and Pressuring Suppliers",
+      "hot_reason": "Sự kiện tổng kết âm nhạc lớn nhất năm thu hút hàng loạt trang công nghệ lớn cùng đưa tin.",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/02/spotify-wrapped-2026/",
+      "source_title": "Spotify Wrapped 2026 now available: Audio Twin, Listening Receipts, more",
       "related_urls": [
-        "https://www.neowin.net/news/openai-countersues-apple-for-allegedly-stealing-trade-secrets/?utm_source=rss",
-        "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-        "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/"
+        "https://www.macrumors.com/2026/12/02/spotify-wrapped-2026-now-available/",
+        "https://9to5google.com/2026/12/02/spotify-wrapped-2026/",
+        "https://www.theverge.com/entertainment/1048520/spotify-wrapped-2026",
+        "https://www.engadget.com/2333246/spotify-wrapped-2026-will-reveal-an-audio-twin-that-shares-your-musical-tastes/"
       ],
       "signals": {
         "outlets": [
-          "Ars Technica",
+          "9to5Google",
+          "9to5Mac",
+          "Engadget",
           "MacRumors",
-          "Neowin",
           "The Verge"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 7.0
+        "score": 9.0
       }
     },
     {
       "rank": 2,
-      "title_vi": "Apple ra mắt lại dòng sản phẩm (RED) với 5 thiết bị mới, có cả AirPods Max 2",
-      "summary_vi": "Để kỷ niệm Ngày Thế giới phòng chống AIDS và hai thập kỷ hợp tác với (RED), Apple đã giới thiệu 5 sản phẩm mới trong bộ sưu tập (RED). Trong đó đáng chú ý có AirPods Max 2 và AirTag.",
+      "title_vi": "Anthropic ra mắt ứng dụng Claude chính thức cho Apple Watch",
+      "summary_vi": "Anthropic vừa mở rộng trợ lý ảo Claude lên Apple Watch cho mọi gói cước. Người dùng có thể sử dụng câu lệnh giọng nói để bắt đầu hoặc tiếp tục các đoạn hội thoại ngay trên cổ tay.",
       "hot_level": 5,
-      "hot_reason": "Apple ra mắt sản phẩm mới luôn thu hút sự quan tâm lớn, đặc biệt là các thiết bị phổ biến như AirPods Max 2.",
-      "source": "Neowin",
-      "url": "https://www.neowin.net/news/apple-brings-back-its-red-collection-with-five-new-products-including-airpods-max-2/?utm_source=rss",
-      "source_title": "Apple brings back its (RED) collection with five new products, including AirPods Max 2",
+      "hot_reason": "Được đưa tin bởi 5 trang công nghệ lớn với tính ứng dụng cao cho thiết bị đeo.",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/01/claude-app-apple-watch/",
+      "source_title": "Anthropic Launches Claude App for Apple Watch",
       "related_urls": [
-        "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
-        "https://www.macrumors.com/2026/11/30/apple-announces-five-new-red-products/",
-        "https://9to5mac.com/2026/11/30/here-are-all-the-new-apple-red-products-airtag-apple-watch-homepod-and-more/"
+        "https://www.neowin.net/news/claude-is-now-on-apple-watch-for-all-plans-including-free/?utm_source=rss",
+        "https://www.androidauthority.com/claude-apple-watch-3742134/",
+        "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+        "https://9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch/"
       ],
       "signals": {
         "outlets": [
           "9to5Mac",
-          "Ars Technica",
+          "Android Authority",
           "MacRumors",
-          "Neowin"
+          "Neowin",
+          "TechCrunch"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 9.0
+      }
+    },
+    {
+      "rank": 3,
+      "title_vi": "OpenAI đưa trợ lý ảo luôn bật Dots xuống gói ChatGPT Plus với giá 20 USD mỗi tháng",
+      "summary_vi": "OpenAI chính thức mở rộng quyền truy cập trợ lý ảo Dots cho người dùng gói ChatGPT Plus trên toàn cầu với giá 20 USD mỗi tháng. Công ty cũng cập nhật giao diện ứng dụng di động kèm thẻ riêng cho tính năng này.",
+      "hot_level": 5,
+      "hot_reason": "Tin nóng về AI từ OpenAI được nhiều trang uy tín đồng loạt đăng tải.",
+      "source": "Neowin",
+      "url": "https://www.neowin.net/news/openai-brings-its-always-on-dots-ai-agents-to-millions-of-chatgpt-plus-users/?utm_source=rss",
+      "source_title": "OpenAI brings its always-on Dots AI agents to millions of ChatGPT Plus users",
+      "related_urls": [
+        "https://www.androidauthority.com/chatgpt-plus-dots-rollout-3742219/",
+        "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+        "https://www.engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/"
+      ],
+      "signals": {
+        "outlets": [
+          "Android Authority",
+          "Engadget",
+          "Neowin",
+          "TechCrunch"
         ],
         "techmeme": false,
         "hn_points": 0,
@@ -57,21 +88,47 @@
       }
     },
     {
-      "rank": 3,
-      "title_vi": "Ứng dụng gián điệp bị phát hiện có trên App Store trong sáu tháng",
-      "summary_vi": "Một ứng dụng phần mềm gián điệp có tên UltraMob được cho là đã tồn tại trên App Store suốt sáu tháng. Ứng dụng này có thể truy cập micro, ảnh, video và tin nhắn WhatsApp trên iPhone.",
-      "hot_level": 5,
-      "hot_reason": "Vấn đề bảo mật nghiêm trọng trên nền tảng của Apple, ảnh hưởng trực tiếp đến người dùng iPhone.",
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2331602/a-government-spyware-app-was-reportedly-on-the-app-store-for-six-months/",
-      "source_title": "A spyware app was reportedly on the App Store for six months",
+      "rank": 4,
+      "title_vi": "YouTube Recap 2026 bắt đầu phát hành toàn cầu",
+      "summary_vi": "YouTube đã ra mắt tính năng tổng kết năm YouTube Recap 2026 trên ứng dụng và nền tảng web. Người dùng có thể xem lại câu chuyện cá nhân hóa bao gồm góc nhìn đa năm, câu đố và trạng thái fan cứng.",
+      "hot_level": 4,
+      "hot_reason": "Tính năng tổng kết cuối năm được mong đợi từ nền tảng video lớn nhất thế giới.",
+      "source": "9to5Mac",
+      "url": "https://9to5google.com/2026/12/01/youtube-recap-2026/",
+      "source_title": "YouTube Recap 2026 rolling out with your multi-year scrapbook, trivia, and top fan status",
       "related_urls": [
-        "https://9to5mac.com/2026/11/30/report-researchers-uncover-spyware-disguised-as-a-diagnostics-app-on-the-app-store/"
+        "https://www.macrumors.com/2026/12/01/youtube-recap-2026/"
       ],
       "signals": {
         "outlets": [
+          "9to5Google",
           "9to5Mac",
-          "Engadget"
+          "MacRumors"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [
+          "youtube recap 2026 (VN, ~200 lượt tìm)"
+        ],
+        "score": 6.3
+      }
+    },
+    {
+      "rank": 5,
+      "title_vi": "Instagram cấm nội dung AI thực tế không được dán nhãn xuất hiện trong phần đề xuất",
+      "summary_vi": "Meta thắt chặt quy định trên Instagram và Facebook bằng cách chặn các nội dung do AI tạo ra có độ chân thực cao nhưng thiếu nhãn dán rõ ràng khỏi nguồn cấp dữ liệu của người dùng. Chính sách này nhằm giúp người xem tránh nhầm lẫn các hình ảnh giả mạo.",
+      "hot_level": 4,
+      "hot_reason": "Chính sách mới về kiểm soát nội dung AI trên mạng xã hội lớn.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "source_title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "related_urls": [
+        "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+      ],
+      "signals": {
+        "outlets": [
+          "TechCrunch",
+          "The Verge"
         ],
         "techmeme": true,
         "hn_points": 0,
@@ -80,124 +137,66 @@
       }
     },
     {
-      "rank": 4,
-      "title_vi": "Amazon ra mắt bộ ứng dụng văn phòng tích hợp AI để cạnh tranh với Microsoft và Google",
-      "summary_vi": "Amazon Web Services (AWS) đã giới thiệu Quick Docs, Quick Sheets và Quick Slides, các ứng dụng văn phòng tích hợp AI. Các tác nhân AI bên trong công cụ này có thể đóng vai trò chủ động trong việc tạo và chỉnh sửa nội dung.",
+      "rank": 6,
+      "title_vi": "Samsung phát hành bản cập nhật One UI 9.5 Beta thứ hai cho dòng Galaxy S26",
+      "summary_vi": "Samsung đang tung ra bản cập nhật One UI 9.5 Beta 2 cho dòng điện thoại Galaxy S26. Bản cập nhật này tập trung khắc phục nhiều lỗi từ màn hình khóa cho đến kết nối Android Auto.",
       "hot_level": 4,
-      "hot_reason": "Một gã khổng lồ công nghệ mới tham gia vào thị trường phần mềm năng suất, cạnh tranh trực tiếp với các đối thủ lớn như Microsoft và Google.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-      "source_title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "hot_reason": "Bản cập nhật phần mềm quan trọng từ Samsung cho dòng flagship mới nhất.",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/samsung_galaxy_s26_series_one_ui_9_5_beta_2_update-news-75731.php",
+      "source_title": "Samsung Galaxy S26 series receives second One UI 9.5 beta update",
       "related_urls": [
-        "https://www.engadget.com/2331109/amazon-ai-workspace-launches-docs-sheets-and-slides-apps/",
-        "https://www.neowin.net/news/amazon-introduces-quick-docs-sheets-and-slides-to-rival-microsoft-and-google/?utm_source=rss"
+        "https://9to5google.com/2026/12/02/samsungs-second-one-ui-9-5-beta-is-rolling-out-with-these-fixes/",
+        "https://www.androidauthority.com/samsung-galaxy-s26-one-ui-9-5-beta-2-3742096/"
       ],
       "signals": {
         "outlets": [
-          "Engadget",
-          "Neowin",
-          "TechCrunch"
-        ],
-        "techmeme": false,
-        "hn_points": 48,
-        "trends": [],
-        "score": 5.48
-      }
-    },
-    {
-      "rank": 5,
-      "title_vi": "Nvidia bị gây áp lực phải công bố bản ghi chép của Trump trước phiên điều trần của Jensen Huang",
-      "summary_vi": "Jensen Huang, CEO Nvidia, đang đối mặt với các nhà lập pháp nghi ngờ ông đã bán đứng lợi ích của Mỹ. Nvidia chịu áp lực phải công bố bản ghi chép có liên quan đến cựu tổng thống Trump.",
-      "hot_level": 4,
-      "hot_reason": "Vụ bê bối liên quan đến CEO của Nvidia và mối quan hệ với chính trị, có thể ảnh hưởng đến một trong những công ty chip lớn nhất thế giới.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
-      "source_title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
-      "related_urls": [],
-      "signals": {
-        "outlets": [
-          "Ars Technica"
+          "9to5Google",
+          "Android Authority",
+          "GSMArena"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 1.0
-      }
-    },
-    {
-      "rank": 6,
-      "title_vi": "Elon Musk cho rằng Anthropic đã bẻ khóa mã hóa RSA 2048-bit, tiêu đề bài báo sắp tới phủ nhận",
-      "summary_vi": "Elon Musk tiết lộ ông nghe được rằng Anthropic đã bẻ khóa mã hóa RSA 2048-bit, một khả năng có thể gây chấn động toàn cầu. Tuy nhiên, tiêu đề bị rò rỉ của bài báo sắp tới của Anthropic cho thấy điều ngược lại.",
-      "hot_level": 4,
-      "hot_reason": "Tin đồn về một bước đột phá lớn trong AI có thể phá vỡ các tiêu chuẩn bảo mật toàn cầu, gây ra sự chú ý lớn từ cộng đồng công nghệ.",
-      "source": "Wccftech",
-      "url": "https://wccftech.com/elon-musk-said-he-heard-anthropic-cracked-2048-bit-rsa-encryption-but-the-upcoming-papers-leaked-title-suggests-otherwise/",
-      "source_title": "Elon Musk Said He ‘Heard’ Anthropic Cracked 2048-Bit RSA Encryption, But The Upcoming Paper’s Leaked Title Suggests Otherwise",
-      "related_urls": [],
-      "signals": {
-        "outlets": [
-          "Wccftech"
-        ],
-        "techmeme": false,
-        "hn_points": 397,
-        "trends": [],
-        "score": 4.97
+        "score": 5.0
       }
     },
     {
       "rank": 7,
-      "title_vi": "Google rút lại chính sách đào tạo AI gây tranh cãi",
-      "summary_vi": "Google đã rút lại chính sách đào tạo AI gây tranh cãi của mình sau những chỉ trích từ các nhà bảo vệ người tiêu dùng. Quyết định này được đưa ra sau cuộc điều tra của một công ty luật về các phương pháp đào tạo AI của Google.",
-      "hot_level": 3,
-      "hot_reason": "Thay đổi chính sách quan trọng của Google liên quan đến quyền riêng tư và dữ liệu người dùng trong bối cảnh AI đang phát triển mạnh mẽ.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-      "source_title": "Google backtracks on controversial AI training policy",
-      "related_urls": [],
-      "signals": {
-        "outlets": [
-          "TechCrunch"
-        ],
-        "techmeme": true,
-        "hn_points": 0,
-        "trends": [],
-        "score": 4.0
-      }
-    },
-    {
-      "rank": 8,
-      "title_vi": "Apple nâng cấp AI cho Siri, tích hợp tin tức từ nhiều nhà xuất bản lớn",
-      "summary_vi": "Apple đã đạt thỏa thuận với nhiều nhà xuất bản tin tức để nâng cấp khả năng AI của Siri. Siri sẽ tích hợp thông tin từ các nguồn uy tín như Associated Press, The Atlantic, CNN, The Washington Post và nhiều hãng tin khác.",
-      "hot_level": 3,
-      "hot_reason": "Apple cải thiện đáng kể khả năng AI của Siri, giúp trợ lý ảo này cung cấp thông tin chính xác và phong phú hơn từ các nguồn tin tức uy tín.",
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/11/30/apple-announces-siri-ai-upgrade-to-integrate-news-from-many-publishers/",
-      "source_title": "Apple announces Siri AI upgrade to integrate news from many publishers",
+      "title_vi": "Facebook Messenger chính thức hỗ trợ Apple CarPlay",
+      "summary_vi": "Bản cập nhật mới nhất của Facebook Messenger đã bổ sung khả năng tương thích với hệ thống kết nối ô tô Apple CarPlay. Người dùng có thể dễ dàng quản lý thông tin liên lạc trực tiếp trên màn hình xe hơi.",
+      "hot_level": 4,
+      "hot_reason": "Tích hợp dịch vụ nhắn tin lớn lên hệ thống xe hơi phổ biến.",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/02/facebook-messenger-now-works-with-apple-carplay/",
+      "source_title": "Facebook Messenger Now Works With Apple CarPlay",
       "related_urls": [
-        "https://www.neowin.net/news/apple-turns-to-news-publishers-to-make-siri-ai-responses-better/?utm_source=rss"
+        "https://www.engadget.com/2333368/facebook-adds-messenger-support-to-carplay/",
+        "https://9to5mac.com/2026/12/01/apple-carplay-now-supports-metas-facebook-messenger-app/"
       ],
       "signals": {
         "outlets": [
           "9to5Mac",
-          "Neowin"
+          "Engadget",
+          "MacRumors"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 3.0
+        "score": 5.0
       }
     },
     {
-      "rank": 9,
-      "title_vi": "Samsung ngừng thay thế miễn phí miếng dán màn hình cho điện thoại gập Galaxy Z tại Mỹ",
-      "summary_vi": "Samsung đã lặng lẽ thay đổi chương trình thay thế miễn phí miếng dán màn hình bên trong cho dòng Galaxy Z tại Mỹ. Bắt đầu từ ngày 1 tháng 12, chính sách này sẽ bị loại bỏ và chi phí sẽ tăng gấp đôi.",
+      "rank": 8,
+      "title_vi": "Google tung ra bản cập nhật tháng 12 với 7 tính năng mới cho Android",
+      "summary_vi": "Google vừa công bố bản cập nhật Android Drop tháng 12 mang đến bảy tính năng mới cho các thiết bị chạy Android. Bản cập nhật này tiếp nối các tính năng trước đó như Trợ lý chuyển động và Tầm nhìn hướng dẫn.",
       "hot_level": 3,
-      "hot_reason": "Thay đổi chính sách dịch vụ ảnh hưởng trực tiếp đến người dùng cao cấp của dòng điện thoại gập Samsung.",
+      "hot_reason": "Bản cập nhật hệ thống định kỳ quan trọng từ Google.",
       "source": "GSMArena",
-      "url": "https://www.gsmarena.com/samsung_drops_free_galaxy_z_screen_protector_replacements_in_us-news-75693.php",
-      "source_title": "Samsung drops free Galaxy Z screen protector replacements in US",
+      "url": "https://www.gsmarena.com/googles_december_android_drop_introduces_seven_new_features-news-75733.php",
+      "source_title": "Google’s December Android Drop introduces seven new features",
       "related_urls": [
-        "https://9to5google.com/2026/11/30/samsung-galaxy-free-screen-protector-replacement-ends/"
+        "https://9to5google.com/2026/12/01/december-android-drop-2026/"
       ],
       "signals": {
         "outlets": [
@@ -211,23 +210,52 @@
       }
     },
     {
-      "rank": 10,
-      "title_vi": "Samsung Galaxy S27 và S27 Plus có thể ra mắt với các màu Đen, Xanh, Hồng nhạt và Trắng",
-      "summary_vi": "Một rò rỉ mới cho thấy các mẫu điện thoại Samsung Galaxy S27 và S27 Plus sắp tới có thể xuất hiện với bảng màu quen thuộc. Các tùy chọn màu sắc dự kiến bao gồm Đen, Xanh lam, Hồng nhạt và Trắng.",
+      "rank": 9,
+      "title_vi": "Google bổ sung tính năng Thông báo ưu tiên cho HiLight trên Pixel 11 Pro",
+      "summary_vi": "Bản thử nghiệm Android 17 QPR3 Beta 5 mang đến tính năng Thông báo ưu tiên cho HiLight trên dòng điện thoại Pixel 11 Pro. Bản dựng mới cũng bao gồm nhiều bản vá lỗi hệ thống quan trọng.",
       "hot_level": 3,
-      "hot_reason": "Thông tin rò rỉ về dòng flagship Galaxy S luôn thu hút sự quan tâm lớn từ cộng đồng người dùng Android và Samsung tại Việt Nam.",
+      "hot_reason": "Tính năng mới trên dòng điện thoại cao cấp của Google.",
       "source": "Android Authority",
-      "url": "https://www.androidauthority.com/samsung-galaxy-s27-s27-plus-colors-leak-3741390/",
-      "source_title": "Samsung Galaxy S27 and S27 Plus could launch in Black, Blue, Light Pink, and White colors",
-      "related_urls": [],
+      "url": "https://www.androidauthority.com/pixel-11-pro-hilight-priority-notifications-3742025/",
+      "source_title": "Pixel 11 Pro owners get Priority notifications with HiLight support in latest Android 17 beta",
+      "related_urls": [
+        "https://9to5google.com/2026/12/01/pixel-11-hilight-priority-notifications/",
+        "https://9to5google.com/2026/12/01/android-17-qpr3-beta-5-everything-new/",
+        "https://www.androidauthority.com/android-17-qpr3-beta-5-3741956/",
+        "https://9to5google.com/2026/12/01/android-17-qpr3-beta-5-pixel/"
+      ],
       "signals": {
         "outlets": [
+          "9to5Google",
           "Android Authority"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 1.0
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 10,
+      "title_vi": "Báo cáo cho thấy doanh số tuần thứ ba của iPhone màn hình gập vượt trội so với Galaxy Z Fold8",
+      "summary_vi": "Theo dữ liệu từ Counterpoint Research, dòng iPhone màn hình gập đã vượt qua doanh số của các mẫu máy gập cao cấp nhà Samsung trong tuần bán hàng thứ ba. Trước đó, Samsung nắm giữ lợi thế lớn trong hai tuần đầu tiên ra mắt.",
+      "hot_level": 3,
+      "hot_reason": "Thông tin so sánh doanh số giữa hai dòng điện thoại gập hàng đầu thị trường.",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/iphone_duo_outsells_galaxy_z_fold8_series_by_37_in_third_week_says_report-news-75729.php",
+      "source_title": "iPhone Duo outsells Galaxy Z Fold8 series by 37% in third week, says report",
+      "related_urls": [
+        "https://9to5mac.com/2026/12/01/report-iphone-duo-outsold-samsungs-flagship-foldables-by-37-in-its-third-week/"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Mac",
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
       }
     }
   ]
