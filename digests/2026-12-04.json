@@ -1,0 +1,249 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T04:10:27.482024+07:00",
+  "items": [
+    {
+      "rank": 1,
+      "title_vi": "Google ra mắt Gemini 4 Live với phản hồi giọng nói nhanh hơn và dịch trực tiếp",
+      "summary_vi": "Google chính thức công bố Gemini 4 Live và Gemini 4 Live Translate, mang lại khả năng trò chuyện thời gian thực và dịch thuật giọng nói mượt mà hơn với tốc độ vượt trội.",
+      "hot_level": 5,
+      "hot_reason": "Được đưa tin rộng rãi bởi 4 trang công nghệ lớn cùng điểm số thảo luận cao.",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/google_rolls_out_gemini_4_live_with_faster_replies_and_live_translation-news-75747.php",
+      "source_title": "Google rolls out Gemini 4 Live with faster replies and live translation",
+      "related_urls": [
+        "https://www.neowin.net/news/google-launches-gemini-4-live-and-live-translate-with-significantly-faster-voice-responses/?utm_source=rss",
+        "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+        "https://9to5google.com/2026/12/02/gemini-4-live/"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Google",
+          "Ars Technica",
+          "GSMArena",
+          "Neowin"
+        ],
+        "techmeme": false,
+        "hn_points": 131,
+        "trends": [],
+        "score": 7.31
+      }
+    },
+    {
+      "rank": 2,
+      "title_vi": "YouTube TV tiếp tục tăng giá cước gói cơ bản lên 89,99 USD mỗi tháng",
+      "summary_vi": "Nền tảng truyền hình trực tuyến YouTube TV vừa thông báo tăng thêm 7 USD cho gói thuê bao cơ bản, nâng mức phí hàng tháng từ 82,99 USD lên 89,99 USD.",
+      "hot_level": 4,
+      "hot_reason": "Thu hút sự quan tâm lớn từ nhiều trang công nghệ hàng đầu như The Verge và TechCrunch.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/streaming/1049530/youtube-tv-price-increase",
+      "source_title": "YouTube TV’s base plan now costs $89.99 per month after a price hike",
+      "related_urls": [
+        "https://www.neowin.net/news/youtube-tv-raises-prices-again-adding-7-to-its-base-plan/?utm_source=rss",
+        "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
+        "https://www.androidauthority.com/youtube-tv-base-plan-price-hike-3742750/"
+      ],
+      "signals": {
+        "outlets": [
+          "Android Authority",
+          "Neowin",
+          "TechCrunch",
+          "The Verge"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 7.0
+      }
+    },
+    {
+      "rank": 3,
+      "title_vi": "Lộ diện thông tin Samsung Galaxy S27 Ultra sẽ sở hữu công nghệ màn hình riêng tư nâng cấp",
+      "summary_vi": "Các nguồn tin rò rỉ cho biết tính năng màn hình riêng tư thế hệ mới sẽ chỉ xuất hiện độc quyền trên phiên bản Galaxy S27 Ultra thay vì dòng Pro nhỏ hơn.",
+      "hot_level": 4,
+      "hot_reason": "Thông tin rò rỉ quan trọng về dòng flagship Samsung Galaxy S27 thu hút nhiều trang đưa tin.",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/leakster_the_galaxy_s27_pro_and_s27_ultra_will_have_different_versions_of_privacy_display-news-75753.php",
+      "source_title": "Leakster: the Galaxy S27 Pro and S27 Ultra will have different versions of Privacy Display",
+      "related_urls": [
+        "https://9to5google.com/2026/12/03/samsung-galaxy-s27-privacy-display-report/",
+        "https://www.androidauthority.com/samsung-galaxy-s27-ultra-pro-privacy-display-leak-3742553/"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Google",
+          "Android Authority",
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 5.0
+      }
+    },
+    {
+      "rank": 4,
+      "title_vi": "Ảnh render mới nhất hé lộ thiết kế điện thoại gập ngang Motorola Razr Flex",
+      "summary_vi": "Motorola tiếp tục gia nhập xu hướng điện thoại màn hình gập ngang với mẫu Razr Flex, xuất hiện rõ nét trong các hình ảnh render chính thức với các tùy chọn màu sắc mới.",
+      "hot_level": 4,
+      "hot_reason": "Sản phẩm điện thoại gập đáng chú ý từ Motorola nhận được sự quan tâm của nhiều trang lớn.",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/03/motorola-razr-flex-best-renders-leak/",
+      "source_title": "Motorola Razr Flex renders leak, leaving us with our best look yet at the wide foldable",
+      "related_urls": [
+        "https://www.gsmarena.com/motorolas_wide_foldable_appears_in_new_officiallooking_renders-news-75766.php",
+        "https://www.androidauthority.com/motorola-razr-flex-green-and-white-renders-3742675/"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Google",
+          "Android Authority",
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 5.0
+      }
+    },
+    {
+      "rank": 5,
+      "title_vi": "Apple công bố danh sách những ứng dụng đoạt giải App Store Awards năm 2026",
+      "summary_vi": "Apple vừa vinh danh các ứng dụng xuất sắc nhất trong năm 2026, trong đó ứng dụng camera sáng tạo (Not Boring) Camera giành giải Ứng dụng iPhone của năm.",
+      "hot_level": 4,
+      "hot_reason": "Giải thưởng thường niên quan trọng từ Apple được nhiều trang tin Apple đồng loạt đăng tải.",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/03/apple-announces-2026-iphone-app-of-year/",
+      "source_title": "Apple Announces 2026 iPhone App of the Year and More",
+      "related_urls": [
+        "https://9to5mac.com/2026/12/03/daily-december-3-2026/",
+        "https://9to5mac.com/2026/12/03/2026-app-store-awards-winners/",
+        "https://9to5mac.com/2026/12/02/daily-december-2-2026/",
+        "https://www.neowin.net/news/spotify-wrapped-2026-is-here-and-it-might-remind-you-that-youre-single/?utm_source=rss"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Mac",
+          "MacRumors",
+          "Neowin"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 5.0
+      }
+    },
+    {
+      "rank": 6,
+      "title_vi": "Microsoft khắc phục phần lớn nguyên nhân khiến File Explorer trên Windows 11 bị giật lag",
+      "summary_vi": "Tại hội nghị Ignite 2026, Microsoft cho biết hãng đã giải quyết được tới 80% các vấn đề gây đóng băng và làm chậm File Explorer trên hệ điều hành Windows 11.",
+      "hot_level": 3,
+      "hot_reason": "Cải tiến lớn đối với hệ điều hành Windows 11 nhận được sự quan tâm từ cộng đồng người dùng.",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/microsoft-finally-explains-why-windows-11s-file-explorer-was-so-slow-says-it-has-eliminated-80-of-hang-causing-issues/",
+      "source_title": "Microsoft Finally Explains Why Windows 11’s File Explorer Was So Slow, Says It Has Eliminated 80% Of Hang-Causing Issues",
+      "related_urls": [
+        "https://www.neowin.net/news/microsoft-veteran-explains-how-software-can-abuse-windows-explorer-notifications/?utm_source=rss"
+      ],
+      "signals": {
+        "outlets": [
+          "Neowin",
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 7,
+      "title_vi": "Trình duyệt web mới mang tên Dew ra mắt trên macOS để thay thế Arc",
+      "summary_vi": "Khi trình duyệt Arc chuẩn bị đóng cửa vào tháng 12, một lựa chọn thay thế mới trên máy Mac là Dew đã xuất hiện, tích hợp sẵn các trợ lý thông minh và không gian làm việc.",
+      "hot_level": 3,
+      "hot_reason": "Tin tức quan trọng về sự thay thế một trình duyệt phổ biến trên máy Mac.",
+      "source": "Neowin",
+      "url": "https://www.neowin.net/news/arc-is-shutting-down-soon-and-a-new-mac-browser-called-dew-wants-to-take-its-place/?utm_source=rss",
+      "source_title": "Arc is shutting down soon, and a new Mac browser called Dew wants to take its place",
+      "related_urls": [
+        "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/"
+      ],
+      "signals": {
+        "outlets": [
+          "Neowin",
+          "TechCrunch"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 8,
+      "title_vi": "Apple Store đang đối mặt với tình trạng thiếu linh kiện sửa chữa màn hình cho iPhone Duo",
+      "summary_vi": "Theo báo cáo, nhiều cửa hàng bán lẻ của Apple đang gặp khó khăn trong việc đáp ứng nhu cầu thay thế màn hình do thiếu hụt linh kiện sửa chữa cho dòng iPhone Duo.",
+      "hot_level": 3,
+      "hot_reason": "Sự cố phần cứng liên quan đến dòng iPhone mới thu hút sự chú ý của nhiều trang công nghệ.",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/02/iphone-duo-repair-parts-shortage/",
+      "source_title": "Apple Stores Running Short on iPhone Duo Repair Parts",
+      "related_urls": [
+        "https://www.gsmarena.com/apple_faces_iphone_duo_screen_and_repair_parts_shortages_says_gurman-news-75752.php"
+      ],
+      "signals": {
+        "outlets": [
+          "GSMArena",
+          "MacRumors"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 9,
+      "title_vi": "Hãng BOE của Trung Quốc bắt đầu sản xuất màn hình OLED cho iPad Air trước khi có phê duyệt cuối cùng",
+      "summary_vi": "Công ty BOE đã tiến hành sản xuất tấm nền OLED dành cho dòng iPad Air sắp tới mà không cần chờ đợi sự phê duyệt chính thức cuối cùng từ Apple.",
+      "hot_level": 3,
+      "hot_reason": "Thông tin chuỗi cung ứng linh kiện màn hình cho thiết bị Apple thu hút nhiều trang tin.",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/02/chinas-boe-starts-making-oled-ipad-air-displays-without-waiting-for-apples-approval/",
+      "source_title": "China’s BOE starts making OLED iPad Air displays without waiting for Apple’s approval",
+      "related_urls": [
+        "https://www.gsmarena.com/boe_starts_making_oled_ipad_air_panels_before_apples_final_approval-news-75745.php"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Mac",
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 2.0
+      }
+    },
+    {
+      "rank": 10,
+      "title_vi": "Xiaomi hé lộ thiết kế, thông số camera và lịch trình ra mắt của dòng điện thoại Xiaomi 18",
+      "summary_vi": "Sau khi mở đăng ký sớm, Xiaomi chính thức công bố thiết kế, các tính năng camera cũng như thời điểm ra mắt chính thức của mẫu điện thoại Xiaomi 18.",
+      "hot_level": 3,
+      "hot_reason": "Thông tin ra mắt flagship mới từ thương hiệu Xiaomi rất được quan tâm tại thị trường Việt Nam.",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/xiaomi_18_design_camera_specs_and_launch_timeline_revealed-news-75759.php",
+      "source_title": "Xiaomi 18 design, camera specs, and launch timeline revealed",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    }
+  ]
+}

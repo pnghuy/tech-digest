@@ -1,85 +1,54 @@
 {
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03T00:00:17.514344+07:00",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T04:10:27.482024+07:00",
   "items": [
     {
       "rank": 1,
-      "title_vi": "Spotify Wrapped 2026 chính thức phát hành với Audio Twin và danh sách nghe nhạc cá nhân hóa",
-      "summary_vi": "Spotify vừa phát hành tổng kết âm nhạc Wrapped 2026 mang đến nhiều tính năng mới như Audio Twin giúp kết nối người dùng với người có gu âm nhạc tương đồng trên toàn cầu. Bản cập nhật này cũng bổ sung thẻ giao dịch nghệ sĩ và tính năng xem lại lịch sử nghe nhạc.",
+      "title_vi": "Google ra mắt Gemini 4 Live với phản hồi giọng nói nhanh hơn và dịch trực tiếp",
+      "summary_vi": "Google chính thức công bố Gemini 4 Live và Gemini 4 Live Translate, mang lại khả năng trò chuyện thời gian thực và dịch thuật giọng nói mượt mà hơn với tốc độ vượt trội.",
       "hot_level": 5,
-      "hot_reason": "Sự kiện tổng kết âm nhạc lớn nhất năm thu hút hàng loạt trang công nghệ lớn cùng đưa tin.",
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/02/spotify-wrapped-2026/",
-      "source_title": "Spotify Wrapped 2026 now available: Audio Twin, Listening Receipts, more",
+      "hot_reason": "Được đưa tin rộng rãi bởi 4 trang công nghệ lớn cùng điểm số thảo luận cao.",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/google_rolls_out_gemini_4_live_with_faster_replies_and_live_translation-news-75747.php",
+      "source_title": "Google rolls out Gemini 4 Live with faster replies and live translation",
       "related_urls": [
-        "https://www.macrumors.com/2026/12/02/spotify-wrapped-2026-now-available/",
-        "https://9to5google.com/2026/12/02/spotify-wrapped-2026/",
-        "https://www.theverge.com/entertainment/1048520/spotify-wrapped-2026",
-        "https://www.engadget.com/2333246/spotify-wrapped-2026-will-reveal-an-audio-twin-that-shares-your-musical-tastes/"
+        "https://www.neowin.net/news/google-launches-gemini-4-live-and-live-translate-with-significantly-faster-voice-responses/?utm_source=rss",
+        "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+        "https://9to5google.com/2026/12/02/gemini-4-live/"
       ],
       "signals": {
         "outlets": [
           "9to5Google",
-          "9to5Mac",
-          "Engadget",
-          "MacRumors",
-          "The Verge"
+          "Ars Technica",
+          "GSMArena",
+          "Neowin"
         ],
         "techmeme": false,
-        "hn_points": 0,
+        "hn_points": 131,
         "trends": [],
-        "score": 9.0
+        "score": 7.31
       }
     },
     {
       "rank": 2,
-      "title_vi": "Anthropic ra mắt ứng dụng Claude chính thức cho Apple Watch",
-      "summary_vi": "Anthropic vừa mở rộng trợ lý ảo Claude lên Apple Watch cho mọi gói cước. Người dùng có thể sử dụng câu lệnh giọng nói để bắt đầu hoặc tiếp tục các đoạn hội thoại ngay trên cổ tay.",
-      "hot_level": 5,
-      "hot_reason": "Được đưa tin bởi 5 trang công nghệ lớn với tính ứng dụng cao cho thiết bị đeo.",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/12/01/claude-app-apple-watch/",
-      "source_title": "Anthropic Launches Claude App for Apple Watch",
+      "title_vi": "YouTube TV tiếp tục tăng giá cước gói cơ bản lên 89,99 USD mỗi tháng",
+      "summary_vi": "Nền tảng truyền hình trực tuyến YouTube TV vừa thông báo tăng thêm 7 USD cho gói thuê bao cơ bản, nâng mức phí hàng tháng từ 82,99 USD lên 89,99 USD.",
+      "hot_level": 4,
+      "hot_reason": "Thu hút sự quan tâm lớn từ nhiều trang công nghệ hàng đầu như The Verge và TechCrunch.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/streaming/1049530/youtube-tv-price-increase",
+      "source_title": "YouTube TV’s base plan now costs $89.99 per month after a price hike",
       "related_urls": [
-        "https://www.neowin.net/news/claude-is-now-on-apple-watch-for-all-plans-including-free/?utm_source=rss",
-        "https://www.androidauthority.com/claude-apple-watch-3742134/",
-        "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-        "https://9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch/"
-      ],
-      "signals": {
-        "outlets": [
-          "9to5Mac",
-          "Android Authority",
-          "MacRumors",
-          "Neowin",
-          "TechCrunch"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 9.0
-      }
-    },
-    {
-      "rank": 3,
-      "title_vi": "OpenAI đưa trợ lý ảo luôn bật Dots xuống gói ChatGPT Plus với giá 20 USD mỗi tháng",
-      "summary_vi": "OpenAI chính thức mở rộng quyền truy cập trợ lý ảo Dots cho người dùng gói ChatGPT Plus trên toàn cầu với giá 20 USD mỗi tháng. Công ty cũng cập nhật giao diện ứng dụng di động kèm thẻ riêng cho tính năng này.",
-      "hot_level": 5,
-      "hot_reason": "Tin nóng về AI từ OpenAI được nhiều trang uy tín đồng loạt đăng tải.",
-      "source": "Neowin",
-      "url": "https://www.neowin.net/news/openai-brings-its-always-on-dots-ai-agents-to-millions-of-chatgpt-plus-users/?utm_source=rss",
-      "source_title": "OpenAI brings its always-on Dots AI agents to millions of ChatGPT Plus users",
-      "related_urls": [
-        "https://www.androidauthority.com/chatgpt-plus-dots-rollout-3742219/",
-        "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-        "https://www.engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/"
+        "https://www.neowin.net/news/youtube-tv-raises-prices-again-adding-7-to-its-base-plan/?utm_source=rss",
+        "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
+        "https://www.androidauthority.com/youtube-tv-base-plan-price-hike-3742750/"
       ],
       "signals": {
         "outlets": [
           "Android Authority",
-          "Engadget",
           "Neowin",
-          "TechCrunch"
+          "TechCrunch",
+          "The Verge"
         ],
         "techmeme": false,
         "hn_points": 0,
@@ -88,66 +57,17 @@
       }
     },
     {
-      "rank": 4,
-      "title_vi": "YouTube Recap 2026 bắt đầu phát hành toàn cầu",
-      "summary_vi": "YouTube đã ra mắt tính năng tổng kết năm YouTube Recap 2026 trên ứng dụng và nền tảng web. Người dùng có thể xem lại câu chuyện cá nhân hóa bao gồm góc nhìn đa năm, câu đố và trạng thái fan cứng.",
+      "rank": 3,
+      "title_vi": "Lộ diện thông tin Samsung Galaxy S27 Ultra sẽ sở hữu công nghệ màn hình riêng tư nâng cấp",
+      "summary_vi": "Các nguồn tin rò rỉ cho biết tính năng màn hình riêng tư thế hệ mới sẽ chỉ xuất hiện độc quyền trên phiên bản Galaxy S27 Ultra thay vì dòng Pro nhỏ hơn.",
       "hot_level": 4,
-      "hot_reason": "Tính năng tổng kết cuối năm được mong đợi từ nền tảng video lớn nhất thế giới.",
-      "source": "9to5Mac",
-      "url": "https://9to5google.com/2026/12/01/youtube-recap-2026/",
-      "source_title": "YouTube Recap 2026 rolling out with your multi-year scrapbook, trivia, and top fan status",
-      "related_urls": [
-        "https://www.macrumors.com/2026/12/01/youtube-recap-2026/"
-      ],
-      "signals": {
-        "outlets": [
-          "9to5Google",
-          "9to5Mac",
-          "MacRumors"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [
-          "youtube recap 2026 (VN, ~200 lượt tìm)"
-        ],
-        "score": 6.3
-      }
-    },
-    {
-      "rank": 5,
-      "title_vi": "Instagram cấm nội dung AI thực tế không được dán nhãn xuất hiện trong phần đề xuất",
-      "summary_vi": "Meta thắt chặt quy định trên Instagram và Facebook bằng cách chặn các nội dung do AI tạo ra có độ chân thực cao nhưng thiếu nhãn dán rõ ràng khỏi nguồn cấp dữ liệu của người dùng. Chính sách này nhằm giúp người xem tránh nhầm lẫn các hình ảnh giả mạo.",
-      "hot_level": 4,
-      "hot_reason": "Chính sách mới về kiểm soát nội dung AI trên mạng xã hội lớn.",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-      "source_title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-      "related_urls": [
-        "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
-      ],
-      "signals": {
-        "outlets": [
-          "TechCrunch",
-          "The Verge"
-        ],
-        "techmeme": true,
-        "hn_points": 0,
-        "trends": [],
-        "score": 6.0
-      }
-    },
-    {
-      "rank": 6,
-      "title_vi": "Samsung phát hành bản cập nhật One UI 9.5 Beta thứ hai cho dòng Galaxy S26",
-      "summary_vi": "Samsung đang tung ra bản cập nhật One UI 9.5 Beta 2 cho dòng điện thoại Galaxy S26. Bản cập nhật này tập trung khắc phục nhiều lỗi từ màn hình khóa cho đến kết nối Android Auto.",
-      "hot_level": 4,
-      "hot_reason": "Bản cập nhật phần mềm quan trọng từ Samsung cho dòng flagship mới nhất.",
+      "hot_reason": "Thông tin rò rỉ quan trọng về dòng flagship Samsung Galaxy S27 thu hút nhiều trang đưa tin.",
       "source": "GSMArena",
-      "url": "https://www.gsmarena.com/samsung_galaxy_s26_series_one_ui_9_5_beta_2_update-news-75731.php",
-      "source_title": "Samsung Galaxy S26 series receives second One UI 9.5 beta update",
+      "url": "https://www.gsmarena.com/leakster_the_galaxy_s27_pro_and_s27_ultra_will_have_different_versions_of_privacy_display-news-75753.php",
+      "source_title": "Leakster: the Galaxy S27 Pro and S27 Ultra will have different versions of Privacy Display",
       "related_urls": [
-        "https://9to5google.com/2026/12/02/samsungs-second-one-ui-9-5-beta-is-rolling-out-with-these-fixes/",
-        "https://www.androidauthority.com/samsung-galaxy-s26-one-ui-9-5-beta-2-3742096/"
+        "https://9to5google.com/2026/12/03/samsung-galaxy-s27-privacy-display-report/",
+        "https://www.androidauthority.com/samsung-galaxy-s27-ultra-pro-privacy-display-leak-3742553/"
       ],
       "signals": {
         "outlets": [
@@ -162,23 +82,23 @@
       }
     },
     {
-      "rank": 7,
-      "title_vi": "Facebook Messenger chính thức hỗ trợ Apple CarPlay",
-      "summary_vi": "Bản cập nhật mới nhất của Facebook Messenger đã bổ sung khả năng tương thích với hệ thống kết nối ô tô Apple CarPlay. Người dùng có thể dễ dàng quản lý thông tin liên lạc trực tiếp trên màn hình xe hơi.",
+      "rank": 4,
+      "title_vi": "Ảnh render mới nhất hé lộ thiết kế điện thoại gập ngang Motorola Razr Flex",
+      "summary_vi": "Motorola tiếp tục gia nhập xu hướng điện thoại màn hình gập ngang với mẫu Razr Flex, xuất hiện rõ nét trong các hình ảnh render chính thức với các tùy chọn màu sắc mới.",
       "hot_level": 4,
-      "hot_reason": "Tích hợp dịch vụ nhắn tin lớn lên hệ thống xe hơi phổ biến.",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/12/02/facebook-messenger-now-works-with-apple-carplay/",
-      "source_title": "Facebook Messenger Now Works With Apple CarPlay",
+      "hot_reason": "Sản phẩm điện thoại gập đáng chú ý từ Motorola nhận được sự quan tâm của nhiều trang lớn.",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/03/motorola-razr-flex-best-renders-leak/",
+      "source_title": "Motorola Razr Flex renders leak, leaving us with our best look yet at the wide foldable",
       "related_urls": [
-        "https://www.engadget.com/2333368/facebook-adds-messenger-support-to-carplay/",
-        "https://9to5mac.com/2026/12/01/apple-carplay-now-supports-metas-facebook-messenger-app/"
+        "https://www.gsmarena.com/motorolas_wide_foldable_appears_in_new_officiallooking_renders-news-75766.php",
+        "https://www.androidauthority.com/motorola-razr-flex-green-and-white-renders-3742675/"
       ],
       "signals": {
         "outlets": [
-          "9to5Mac",
-          "Engadget",
-          "MacRumors"
+          "9to5Google",
+          "Android Authority",
+          "GSMArena"
         ],
         "techmeme": false,
         "hn_points": 0,
@@ -187,21 +107,94 @@
       }
     },
     {
-      "rank": 8,
-      "title_vi": "Google tung ra bản cập nhật tháng 12 với 7 tính năng mới cho Android",
-      "summary_vi": "Google vừa công bố bản cập nhật Android Drop tháng 12 mang đến bảy tính năng mới cho các thiết bị chạy Android. Bản cập nhật này tiếp nối các tính năng trước đó như Trợ lý chuyển động và Tầm nhìn hướng dẫn.",
-      "hot_level": 3,
-      "hot_reason": "Bản cập nhật hệ thống định kỳ quan trọng từ Google.",
-      "source": "GSMArena",
-      "url": "https://www.gsmarena.com/googles_december_android_drop_introduces_seven_new_features-news-75733.php",
-      "source_title": "Google’s December Android Drop introduces seven new features",
+      "rank": 5,
+      "title_vi": "Apple công bố danh sách những ứng dụng đoạt giải App Store Awards năm 2026",
+      "summary_vi": "Apple vừa vinh danh các ứng dụng xuất sắc nhất trong năm 2026, trong đó ứng dụng camera sáng tạo (Not Boring) Camera giành giải Ứng dụng iPhone của năm.",
+      "hot_level": 4,
+      "hot_reason": "Giải thưởng thường niên quan trọng từ Apple được nhiều trang tin Apple đồng loạt đăng tải.",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/03/apple-announces-2026-iphone-app-of-year/",
+      "source_title": "Apple Announces 2026 iPhone App of the Year and More",
       "related_urls": [
-        "https://9to5google.com/2026/12/01/december-android-drop-2026/"
+        "https://9to5mac.com/2026/12/03/daily-december-3-2026/",
+        "https://9to5mac.com/2026/12/03/2026-app-store-awards-winners/",
+        "https://9to5mac.com/2026/12/02/daily-december-2-2026/",
+        "https://www.neowin.net/news/spotify-wrapped-2026-is-here-and-it-might-remind-you-that-youre-single/?utm_source=rss"
       ],
       "signals": {
         "outlets": [
-          "9to5Google",
-          "GSMArena"
+          "9to5Mac",
+          "MacRumors",
+          "Neowin"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 5.0
+      }
+    },
+    {
+      "rank": 6,
+      "title_vi": "Microsoft khắc phục phần lớn nguyên nhân khiến File Explorer trên Windows 11 bị giật lag",
+      "summary_vi": "Tại hội nghị Ignite 2026, Microsoft cho biết hãng đã giải quyết được tới 80% các vấn đề gây đóng băng và làm chậm File Explorer trên hệ điều hành Windows 11.",
+      "hot_level": 3,
+      "hot_reason": "Cải tiến lớn đối với hệ điều hành Windows 11 nhận được sự quan tâm từ cộng đồng người dùng.",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/microsoft-finally-explains-why-windows-11s-file-explorer-was-so-slow-says-it-has-eliminated-80-of-hang-causing-issues/",
+      "source_title": "Microsoft Finally Explains Why Windows 11’s File Explorer Was So Slow, Says It Has Eliminated 80% Of Hang-Causing Issues",
+      "related_urls": [
+        "https://www.neowin.net/news/microsoft-veteran-explains-how-software-can-abuse-windows-explorer-notifications/?utm_source=rss"
+      ],
+      "signals": {
+        "outlets": [
+          "Neowin",
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 7,
+      "title_vi": "Trình duyệt web mới mang tên Dew ra mắt trên macOS để thay thế Arc",
+      "summary_vi": "Khi trình duyệt Arc chuẩn bị đóng cửa vào tháng 12, một lựa chọn thay thế mới trên máy Mac là Dew đã xuất hiện, tích hợp sẵn các trợ lý thông minh và không gian làm việc.",
+      "hot_level": 3,
+      "hot_reason": "Tin tức quan trọng về sự thay thế một trình duyệt phổ biến trên máy Mac.",
+      "source": "Neowin",
+      "url": "https://www.neowin.net/news/arc-is-shutting-down-soon-and-a-new-mac-browser-called-dew-wants-to-take-its-place/?utm_source=rss",
+      "source_title": "Arc is shutting down soon, and a new Mac browser called Dew wants to take its place",
+      "related_urls": [
+        "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/"
+      ],
+      "signals": {
+        "outlets": [
+          "Neowin",
+          "TechCrunch"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 8,
+      "title_vi": "Apple Store đang đối mặt với tình trạng thiếu linh kiện sửa chữa màn hình cho iPhone Duo",
+      "summary_vi": "Theo báo cáo, nhiều cửa hàng bán lẻ của Apple đang gặp khó khăn trong việc đáp ứng nhu cầu thay thế màn hình do thiếu hụt linh kiện sửa chữa cho dòng iPhone Duo.",
+      "hot_level": 3,
+      "hot_reason": "Sự cố phần cứng liên quan đến dòng iPhone mới thu hút sự chú ý của nhiều trang công nghệ.",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/02/iphone-duo-repair-parts-shortage/",
+      "source_title": "Apple Stores Running Short on iPhone Duo Repair Parts",
+      "related_urls": [
+        "https://www.gsmarena.com/apple_faces_iphone_duo_screen_and_repair_parts_shortages_says_gurman-news-75752.php"
+      ],
+      "signals": {
+        "outlets": [
+          "GSMArena",
+          "MacRumors"
         ],
         "techmeme": false,
         "hn_points": 0,
@@ -211,41 +204,15 @@
     },
     {
       "rank": 9,
-      "title_vi": "Google bổ sung tính năng Thông báo ưu tiên cho HiLight trên Pixel 11 Pro",
-      "summary_vi": "Bản thử nghiệm Android 17 QPR3 Beta 5 mang đến tính năng Thông báo ưu tiên cho HiLight trên dòng điện thoại Pixel 11 Pro. Bản dựng mới cũng bao gồm nhiều bản vá lỗi hệ thống quan trọng.",
+      "title_vi": "Hãng BOE của Trung Quốc bắt đầu sản xuất màn hình OLED cho iPad Air trước khi có phê duyệt cuối cùng",
+      "summary_vi": "Công ty BOE đã tiến hành sản xuất tấm nền OLED dành cho dòng iPad Air sắp tới mà không cần chờ đợi sự phê duyệt chính thức cuối cùng từ Apple.",
       "hot_level": 3,
-      "hot_reason": "Tính năng mới trên dòng điện thoại cao cấp của Google.",
-      "source": "Android Authority",
-      "url": "https://www.androidauthority.com/pixel-11-pro-hilight-priority-notifications-3742025/",
-      "source_title": "Pixel 11 Pro owners get Priority notifications with HiLight support in latest Android 17 beta",
+      "hot_reason": "Thông tin chuỗi cung ứng linh kiện màn hình cho thiết bị Apple thu hút nhiều trang tin.",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/02/chinas-boe-starts-making-oled-ipad-air-displays-without-waiting-for-apples-approval/",
+      "source_title": "China’s BOE starts making OLED iPad Air displays without waiting for Apple’s approval",
       "related_urls": [
-        "https://9to5google.com/2026/12/01/pixel-11-hilight-priority-notifications/",
-        "https://9to5google.com/2026/12/01/android-17-qpr3-beta-5-everything-new/",
-        "https://www.androidauthority.com/android-17-qpr3-beta-5-3741956/",
-        "https://9to5google.com/2026/12/01/android-17-qpr3-beta-5-pixel/"
-      ],
-      "signals": {
-        "outlets": [
-          "9to5Google",
-          "Android Authority"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 3.0
-      }
-    },
-    {
-      "rank": 10,
-      "title_vi": "Báo cáo cho thấy doanh số tuần thứ ba của iPhone màn hình gập vượt trội so với Galaxy Z Fold8",
-      "summary_vi": "Theo dữ liệu từ Counterpoint Research, dòng iPhone màn hình gập đã vượt qua doanh số của các mẫu máy gập cao cấp nhà Samsung trong tuần bán hàng thứ ba. Trước đó, Samsung nắm giữ lợi thế lớn trong hai tuần đầu tiên ra mắt.",
-      "hot_level": 3,
-      "hot_reason": "Thông tin so sánh doanh số giữa hai dòng điện thoại gập hàng đầu thị trường.",
-      "source": "GSMArena",
-      "url": "https://www.gsmarena.com/iphone_duo_outsells_galaxy_z_fold8_series_by_37_in_third_week_says_report-news-75729.php",
-      "source_title": "iPhone Duo outsells Galaxy Z Fold8 series by 37% in third week, says report",
-      "related_urls": [
-        "https://9to5mac.com/2026/12/01/report-iphone-duo-outsold-samsungs-flagship-foldables-by-37-in-its-third-week/"
+        "https://www.gsmarena.com/boe_starts_making_oled_ipad_air_panels_before_apples_final_approval-news-75745.php"
       ],
       "signals": {
         "outlets": [
@@ -255,7 +222,27 @@
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 3.0
+        "score": 2.0
+      }
+    },
+    {
+      "rank": 10,
+      "title_vi": "Xiaomi hé lộ thiết kế, thông số camera và lịch trình ra mắt của dòng điện thoại Xiaomi 18",
+      "summary_vi": "Sau khi mở đăng ký sớm, Xiaomi chính thức công bố thiết kế, các tính năng camera cũng như thời điểm ra mắt chính thức của mẫu điện thoại Xiaomi 18.",
+      "hot_level": 3,
+      "hot_reason": "Thông tin ra mắt flagship mới từ thương hiệu Xiaomi rất được quan tâm tại thị trường Việt Nam.",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/xiaomi_18_design_camera_specs_and_launch_timeline_revealed-news-75759.php",
+      "source_title": "Xiaomi 18 design, camera specs, and launch timeline revealed",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
       }
     }
   ]
