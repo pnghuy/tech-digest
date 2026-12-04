@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T04:54:11.127855+07:00",
+  "items": [
+    {
+      "rank": 1,
+      "title_vi": "Rò rỉ giá bán dòng Samsung Galaxy S27 tại châu Âu",
+      "summary_vi": "Thông tin rò rỉ mới nhất tiết lộ thông số và giá bán dòng Galaxy S27 tại thị trường châu Âu, dự kiến sẽ ra mắt vào tháng 2. Giá phiên bản Ultra và mẫu Pro đều có xu hướng tăng cao hơn thế hệ trước.",
+      "hot_level": 5,
+      "hot_reason": "Dòng flagship của Samsung luôn thu hút sự quan tâm hàng đầu của người dùng công nghệ tại Việt Nam.",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/samsung_galaxy_s27_series_specs_and_pricing_details_leak-news-75764.php",
+      "source_title": "Samsung Galaxy S27 series prices for Europe leak",
+      "related_urls": [
+        "https://9to5google.com/2026/12/04/samsung-galaxy-s27-price-leak/",
+        "https://www.androidauthority.com/galaxy-s27-prices-leak-3742923/"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Google",
+          "Android Authority",
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 5.0
+      }
+    },
+    {
+      "rank": 2,
+      "title_vi": "Google bất ngờ phát hành Android 18 Beta 1 cho dòng máy Pixel",
+      "summary_vi": "Google đã chính thức tung ra bản cập nhật Android 18 Beta 1 sớm hơn dự kiến dành cho người dùng thiết bị Pixel. Bản phát hành mang đến những tính năng mới đầu tiên trước khi ra mắt chính thức vào năm sau.",
+      "hot_level": 4,
+      "hot_reason": "Hệ điều hành Android mới phát hành phiên bản thử nghiệm là tâm điểm chú ý lớn của cộng đồng công nghệ.",
+      "source": "Android Authority",
+      "url": "https://www.androidauthority.com/android-18-beta-1-3743142/",
+      "source_title": "Android 18 Beta 1 makes a surprise early debut for Pixel phones, and here’s what’s new",
+      "related_urls": [
+        "https://9to5google.com/2026/12/04/android-18-beta-1-pixel/"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Google",
+          "Android Authority"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 3,
+      "title_vi": "Ứng dụng YouTube chính thức phát hành trên Android Auto",
+      "summary_vi": "Sau khi công bố tại sự kiện Google I/O, ứng dụng YouTube chính thức đã bắt đầu được triển khai đến người dùng Android Auto. Ứng dụng hiện chưa hỗ trợ tính năng phát âm thanh trong nền.",
+      "hot_level": 4,
+      "hot_reason": "Tính năng tiện ích quan trọng cho người dùng xe hơi sử dụng nền tảng Android Auto.",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/04/youtube-finally-begins-rolling-out-for-android-auto/",
+      "source_title": "YouTube finally starts rolling out for Android Auto",
+      "related_urls": [
+        "https://www.androidauthority.com/android-auto-youtube-app-3743098/"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Google",
+          "Android Authority"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 4,
+      "title_vi": "Cloudflare đẩy nhanh chuyển đổi sang mã hóa hậu lượng tử để đối phó AI",
+      "summary_vi": "Cloudflare thông báo đẩy nhanh tiến trình chuyển đổi toàn diện sang mã hóa hậu lượng tử do lo ngại khả năng phá mã của trí tuệ nhân tạo. Kế hoạch dự kiến thay thế chứng chỉ TLS bằng chứng chỉ Merkle Tree an toàn lượng tử vào năm 2027.",
+      "hot_level": 4,
+      "hot_reason": "Chủ đề an ninh mạng hậu lượng tử và AI được cộng đồng kỹ thuật quan tâm rất lớn.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/cloudflare-accelerates-full-shift-to-post-quantum-encryption-amid-ai-driven-cracking-fears-tls-certificates-to-be-replaced-with-quantum-safe-merkle-tree-certificates-in-2027",
+      "source_title": "Cloudflare accelerates full shift to post-quantum encryption amid AI-driven cracking fears — TLS certificates to be replaced with quantum-safe Merkle Tree Certificates in 2027",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 908,
+        "trends": [],
+        "score": 4.0
+      }
+    },
+    {
+      "rank": 5,
+      "title_vi": "Apple công bố hơn 400.000 ứng dụng đã tối ưu cho iPhone Duo màn hình gập",
+      "summary_vi": "Lãnh đạo tiếp thị của Apple xác nhận hiện có hơn 400.000 ứng dụng được tối ưu hóa cho mẫu iPhone Duo màn hình gập hai màn hình, tăng gấp đôi so với vài tuần trước. Con số này bao gồm các ứng dụng xây dựng trên SDK mới giúp tận dụng tối đa không gian hiển thị.",
+      "hot_level": 4,
+      "hot_reason": "Hệ sinh thái ứng dụng cho thiết bị phần cứng mới của Apple nhận được sự chú ý đặc biệt.",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/03/400k-apps-optimized-for-iphone-duo/",
+      "source_title": "Apple Says More Than 400,000 Apps Now Optimized for iPhone Duo",
+      "related_urls": [
+        "https://www.gsmarena.com/a_fifth_of_all_ios_apps_are_now_optimized_for_the_iphone_duo-news-75772.php",
+        "https://www.macrumors.com/2026/12/04/disney-plus-app-now-optimized-for-iphone-duo/",
+        "https://www.macrumors.com/2026/12/03/iphone-game-of-the-year-not-optimized/"
+      ],
+      "signals": {
+        "outlets": [
+          "GSMArena",
+          "MacRumors"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 6,
+      "title_vi": "Meta cân nhắc sản xuất điện thoại thông minh phục vụ hệ sinh thái Muse",
+      "summary_vi": "Meta đang xem xét kế hoạch phát triển smartphone như một phần trong lộ trình phần cứng xoay quanh trợ lý Muse. Hãng nỗ lực xây dựng nền tảng riêng nhằm giảm bớt sự phụ thuộc vào các đối thủ như Apple và Google.",
+      "hot_level": 3,
+      "hot_reason": "Tham vọng gia nhập thị trường phần cứng di động của tập đoàn Meta luôn là đề tài thu hút thảo luận.",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/meta_is_considering_a_smartphone_as_part_of_its_muse_hardware_plans-news-75767.php",
+      "source_title": "Meta is considering a smartphone as part of its Muse hardware plans",
+      "related_urls": [
+        "https://9to5google.com/2026/12/03/metas-muse-charm-is-so-popular-its-reportedly-reviving-the-companys-smartphone-and-smartwatch-plans/"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Google",
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 2.0
+      }
+    },
+    {
+      "rank": 7,
+      "title_vi": "Google Labs giới thiệu công cụ Pillowfort hỗ trợ tạo game 2D và 3D bằng AI",
+      "summary_vi": "Google Labs vừa ra mắt công cụ thử nghiệm Pillowfort trên nền tảng web, cho phép người dùng tạo các trò chơi 2D và 3D hoàn chỉnh chỉ trong vài phút. Nền tảng này vận hành dựa trên sức mạnh của dòng mô hình trí tuệ nhân tạo Gemini 4.",
+      "hot_level": 3,
+      "hot_reason": "Công cụ AI mới mẻ của Google cho phép tạo nội dung 3D tương tác nhanh chóng.",
+      "source": "Neowin",
+      "url": "https://www.neowin.net/news/google-labs-new-pillowfort-lets-anyone-create-playable-2d-and-3d-games-in-minutes/?utm_source=rss",
+      "source_title": "Google Labs' new Pillowfort lets anyone create playable 2D and 3D games in minutes",
+      "related_urls": [
+        "https://www.androidauthority.com/google-pillowfort-build-3d-games-ai-3742947/"
+      ],
+      "signals": {
+        "outlets": [
+          "Android Authority",
+          "Neowin"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 8,
+      "title_vi": "Backbone ra mắt ứng dụng miễn phí phát trực tiếp game PC lên điện thoại và TV",
+      "summary_vi": "Hãng sản xuất phụ kiện Backbone vừa giới thiệu ứng dụng PC Remote Play hoàn toàn miễn phí, hỗ trợ truyền phát thư viện game máy tính đến điện thoại Android và TV. Người dùng có thể trải nghiệm dịch vụ này mà không bắt buộc phải sở hữu tay cầm của hãng.",
+      "hot_level": 3,
+      "hot_reason": "Giải pháp chơi game PC từ xa tiện lợi cho người dùng thiết bị di động.",
+      "source": "Android Authority",
+      "url": "https://www.androidauthority.com/backbone-pc-remote-play-app-launch-3742773/",
+      "source_title": "Backbone launches free PC Remote Play app to stream games to Android and TVs",
+      "related_urls": [
+        "https://www.pcworld.com/article/3306526/new-free-app-lets-you-stream-pc-games-to-your-mobile.html"
+      ],
+      "signals": {
+        "outlets": [
+          "Android Authority",
+          "PCWorld"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 9,
+      "title_vi": "Bộ vi xử lý Intel Nova Lake vẫn tương thích với tản nhiệt socket LGA 1851",
+      "summary_vi": "Thế hệ vi xử lý Nova Lake sắp tới của Intel sẽ đòi hỏi bo mạch chủ hoàn toàn mới nhưng các hệ thống tản nhiệt chuẩn LGA 1851 hiện tại vẫn tiếp tục được hỗ trợ tương thích. Điều này giúp người dùng tiết kiệm chi phí làm mát khi nâng cấp linh kiện.",
+      "hot_level": 3,
+      "hot_reason": "Thông tin phần cứng PC thế hệ mới của Intel rất thiết thực với người dùng tự ráp máy tính.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support",
+      "source_title": "Intel’s Nova Lake processors will not require new CPU cooler — chips require new motherboard, but existing LGA 1851 hardware gets compatibility support",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 10,
+      "title_vi": "TSMC rút ngắn 6 tháng phát triển tiến trình bán dẫn 1nm tiên tiến",
+      "summary_vi": "TSMC đã tái cấu trúc quy trình phát triển bán dẫn, qua đó giảm thời gian nghiên cứu tiến trình 1nm từ 28 tháng xuống còn 22 tháng. Sự điều chỉnh này giúp hãng đẩy nhanh tiến độ sản xuất chip cao cấp thế hệ tiếp theo.",
+      "hot_level": 3,
+      "hot_reason": "Bước tiến quan trọng trong công nghệ bán dẫn toàn cầu tác động đến các hãng chip lớn.",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/tsmc-reportedly-slashes-advanced-1-nanometer-chip-development-timeline-from-28-months-to-22-months-by-reworking-how-it-develops-advanced-processes/",
+      "source_title": "TSMC Reportedly Slashes Advanced 1-nanometer Chip Development Timeline From 28 Months To 22 Months By Reworking How It Develops Advanced Processes",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    }
+  ]
+}
