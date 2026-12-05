@@ -1,111 +1,126 @@
 {
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T04:54:11.127855+07:00",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T04:54:06.633282+07:00",
   "items": [
     {
       "rank": 1,
-      "title_vi": "Rò rỉ giá bán dòng Samsung Galaxy S27 tại châu Âu",
-      "summary_vi": "Thông tin rò rỉ mới nhất tiết lộ thông số và giá bán dòng Galaxy S27 tại thị trường châu Âu, dự kiến sẽ ra mắt vào tháng 2. Giá phiên bản Ultra và mẫu Pro đều có xu hướng tăng cao hơn thế hệ trước.",
+      "title_vi": "OpenAI và Anthropic phát hiện lỗ hổng mã hóa internet nhưng khẳng định chưa phải mối đe dọa tức thì",
+      "summary_vi": "OpenAI và Anthropic vừa đưa ra tuyên bố chung xác nhận các mô hình AI của họ độc lập tìm ra điểm yếu trong toán học mã hóa nền tảng của internet. Hai hãng trấn an rằng các lỗ hổng này hiện chưa đe dọa trực tiếp đến bảo mật mạng toàn cầu.",
       "hot_level": 5,
-      "hot_reason": "Dòng flagship của Samsung luôn thu hút sự quan tâm hàng đầu của người dùng công nghệ tại Việt Nam.",
-      "source": "GSMArena",
-      "url": "https://www.gsmarena.com/samsung_galaxy_s27_series_specs_and_pricing_details_leak-news-75764.php",
-      "source_title": "Samsung Galaxy S27 series prices for Europe leak",
+      "hot_reason": "Sự kiện bảo mật công nghệ lớn được nhiều báo hàng đầu đăng tải đồng loạt và lên Techmeme.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source_title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
       "related_urls": [
-        "https://9to5google.com/2026/12/04/samsung-galaxy-s27-price-leak/",
-        "https://www.androidauthority.com/galaxy-s27-prices-leak-3742923/"
+        "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+        "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/"
       ],
       "signals": {
         "outlets": [
-          "9to5Google",
-          "Android Authority",
+          "Engadget",
+          "TechCrunch",
+          "The Verge"
+        ],
+        "techmeme": true,
+        "hn_points": 0,
+        "trends": [],
+        "score": 8.0
+      }
+    },
+    {
+      "rank": 2,
+      "title_vi": "TSMC khởi công nhà máy sản xuất chip thứ năm tại Arizona",
+      "summary_vi": "TSMC đã chính thức khởi công nhà máy bán dẫn thứ năm tại bang Arizona với sự tham dự của giới lãnh đạo công nghệ gồm Tim Cook. Sự kiện đánh dấu bước mở rộng sản xuất chip bán dẫn tiên tiến quy mô lớn tại Mỹ.",
+      "hot_level": 4,
+      "hot_reason": "Bước ngoặt trong ngành sản xuất vi xử lý toàn cầu thu hút sự quan tâm của nhiều ông lớn công nghệ.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "source_title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "related_urls": [
+        "https://9to5mac.com/2026/12/04/tim-cook-touts-apples-us-chip-production-as-tsmc-breaks-ground-on-arizona-expansion/"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Mac",
+          "The Verge"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 2.0
+      }
+    },
+    {
+      "rank": 3,
+      "title_vi": "Nikon ra mắt máy ảnh mirrorless Z70 với cảm biến APS-C 41MP chụp liên tiếp 120fps",
+      "summary_vi": "Nikon vừa chính thức công bố máy ảnh mirrorless hybrid Z70 sở hữu cảm biến APS-C 41MP mới. Thiết bị hỗ trợ chụp ảnh tốc độ cao lên tới 120 khung hình/giây cùng khả năng quay video định dạng RAW.",
+      "hot_level": 4,
+      "hot_reason": "Sản phẩm phần cứng máy ảnh mới từ thương hiệu lớn được người yêu công nghệ Việt Nam quan tâm.",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/nikon_releases_z70_apsc_camera_with_41mp_sensor_with_120fps_burst_capture-news-75787.php",
+      "source_title": "Nikon releases Z70 APS-C camera with 41MP sensor with 120fps burst capture",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
           "GSMArena"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 5.0
-      }
-    },
-    {
-      "rank": 2,
-      "title_vi": "Google bất ngờ phát hành Android 18 Beta 1 cho dòng máy Pixel",
-      "summary_vi": "Google đã chính thức tung ra bản cập nhật Android 18 Beta 1 sớm hơn dự kiến dành cho người dùng thiết bị Pixel. Bản phát hành mang đến những tính năng mới đầu tiên trước khi ra mắt chính thức vào năm sau.",
-      "hot_level": 4,
-      "hot_reason": "Hệ điều hành Android mới phát hành phiên bản thử nghiệm là tâm điểm chú ý lớn của cộng đồng công nghệ.",
-      "source": "Android Authority",
-      "url": "https://www.androidauthority.com/android-18-beta-1-3743142/",
-      "source_title": "Android 18 Beta 1 makes a surprise early debut for Pixel phones, and here’s what’s new",
-      "related_urls": [
-        "https://9to5google.com/2026/12/04/android-18-beta-1-pixel/"
-      ],
-      "signals": {
-        "outlets": [
-          "9to5Google",
-          "Android Authority"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 3.0
-      }
-    },
-    {
-      "rank": 3,
-      "title_vi": "Ứng dụng YouTube chính thức phát hành trên Android Auto",
-      "summary_vi": "Sau khi công bố tại sự kiện Google I/O, ứng dụng YouTube chính thức đã bắt đầu được triển khai đến người dùng Android Auto. Ứng dụng hiện chưa hỗ trợ tính năng phát âm thanh trong nền.",
-      "hot_level": 4,
-      "hot_reason": "Tính năng tiện ích quan trọng cho người dùng xe hơi sử dụng nền tảng Android Auto.",
-      "source": "9to5Google",
-      "url": "https://9to5google.com/2026/12/04/youtube-finally-begins-rolling-out-for-android-auto/",
-      "source_title": "YouTube finally starts rolling out for Android Auto",
-      "related_urls": [
-        "https://www.androidauthority.com/android-auto-youtube-app-3743098/"
-      ],
-      "signals": {
-        "outlets": [
-          "9to5Google",
-          "Android Authority"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 3.0
+        "score": 1.0
       }
     },
     {
       "rank": 4,
-      "title_vi": "Cloudflare đẩy nhanh chuyển đổi sang mã hóa hậu lượng tử để đối phó AI",
-      "summary_vi": "Cloudflare thông báo đẩy nhanh tiến trình chuyển đổi toàn diện sang mã hóa hậu lượng tử do lo ngại khả năng phá mã của trí tuệ nhân tạo. Kế hoạch dự kiến thay thế chứng chỉ TLS bằng chứng chỉ Merkle Tree an toàn lượng tử vào năm 2027.",
+      "title_vi": "Intel ghi nhận lỗi siêu phân luồng ảnh hưởng nhiều thế hệ CPU và không có bản vá triệt để",
+      "summary_vi": "Intel vừa công bố lỗi vi xử lý mới ảnh hưởng đến các dòng Core thế hệ 12, 13, 14 và Core Ultra 200U khiến một luồng có thể làm chậm luồng còn lại trên cùng một nhân vật lý. Hãng xếp lỗi này vào diện không thể sửa hoàn toàn nhưng các nhà sản xuất có thể giảm thiểu qua bản cập nhật BIOS.",
       "hot_level": 4,
-      "hot_reason": "Chủ đề an ninh mạng hậu lượng tử và AI được cộng đồng kỹ thuật quan tâm rất lớn.",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/cloudflare-accelerates-full-shift-to-post-quantum-encryption-amid-ai-driven-cracking-fears-tls-certificates-to-be-replaced-with-quantum-safe-merkle-tree-certificates-in-2027",
-      "source_title": "Cloudflare accelerates full shift to post-quantum encryption amid AI-driven cracking fears — TLS certificates to be replaced with quantum-safe Merkle Tree Certificates in 2027",
+      "hot_reason": "Lỗi phần cứng nghiêm trọng ảnh hưởng trực tiếp đến hàng loạt thế hệ CPU phổ biến của người dùng PC.",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/intel-discovers-hyper-threading-bug-that-affected-multiple-cpu-generations/",
+      "source_title": "Intel Lists A Hyper-Threading Bug Hitting 12th, 13th, 14th Gen And Core Ultra 200U CPUs As “No Fix”, But BIOS Mitigation Remains Possible",
       "related_urls": [],
       "signals": {
         "outlets": [
-          "Tom's Hardware"
+          "Wccftech"
         ],
         "techmeme": false,
-        "hn_points": 908,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 5,
+      "title_vi": "Helium ra mắt: Trình duyệt Chromium lược bỏ theo dõi và quảng cáo",
+      "summary_vi": "Helium là trình duyệt mã nguồn mở phát triển trên nền tảng Chromium giúp loại bỏ các thành phần rác, quảng cáo và theo dõi người dùng. Ứng dụng hướng đến trải nghiệm lướt web nhẹ nhàng và bảo mật quyền riêng tư tối đa.",
+      "hot_level": 3,
+      "hot_reason": "Đề tài trình duyệt thay thế Chrome nhận được sự chú ý và thảo luận rất lớn từ cộng đồng kỹ thuật.",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/helium-is-the-google-chrome-alternative-that-strips-away-the-bloat-ads-and-tracking-while-retaining-chromiums-best-features/",
+      "source_title": "Helium Is The Google Chrome Alternative That Strips Away The Bloat, Ads, And Tracking While Retaining Chromium’s Best Features",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 585,
         "trends": [],
         "score": 4.0
       }
     },
     {
-      "rank": 5,
-      "title_vi": "Apple công bố hơn 400.000 ứng dụng đã tối ưu cho iPhone Duo màn hình gập",
-      "summary_vi": "Lãnh đạo tiếp thị của Apple xác nhận hiện có hơn 400.000 ứng dụng được tối ưu hóa cho mẫu iPhone Duo màn hình gập hai màn hình, tăng gấp đôi so với vài tuần trước. Con số này bao gồm các ứng dụng xây dựng trên SDK mới giúp tận dụng tối đa không gian hiển thị.",
-      "hot_level": 4,
-      "hot_reason": "Hệ sinh thái ứng dụng cho thiết bị phần cứng mới của Apple nhận được sự chú ý đặc biệt.",
+      "rank": 6,
+      "title_vi": "WhatsApp cho phép nhắn tin nhóm liên ứng dụng tại châu Âu",
+      "summary_vi": "Người dùng WhatsApp tại khu vực châu Âu hiện đã có thể tham gia vào các nhóm trò chuyện có sự góp mặt của ứng dụng nhắn tin bên thứ ba. Tính năng này được triển khai nhằm tuân thủ Đạo luật Thị trường Kỹ thuật số của EU với Balsio là dịch vụ đầu tiên hỗ trợ.",
+      "hot_level": 3,
+      "hot_reason": "Thay đổi lớn về khả năng tương tác nền tảng của ứng dụng nhắn tin phổ biến nhất thế giới.",
       "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/12/03/400k-apps-optimized-for-iphone-duo/",
-      "source_title": "Apple Says More Than 400,000 Apps Now Optimized for iPhone Duo",
+      "url": "https://www.macrumors.com/2026/12/04/whatsapp-group-chats-balsio-europe/",
+      "source_title": "WhatsApp Group Chats Now Work With Third-Party App in Europe",
       "related_urls": [
-        "https://www.gsmarena.com/a_fifth_of_all_ios_apps_are_now_optimized_for_the_iphone_duo-news-75772.php",
-        "https://www.macrumors.com/2026/12/04/disney-plus-app-now-optimized-for-iphone-duo/",
-        "https://www.macrumors.com/2026/12/03/iphone-game-of-the-year-not-optimized/"
+        "https://www.gsmarena.com/whatsapp_third_party_group_chats_europe-news-75793.php"
       ],
       "signals": {
         "outlets": [
@@ -119,87 +134,58 @@
       }
     },
     {
-      "rank": 6,
-      "title_vi": "Meta cân nhắc sản xuất điện thoại thông minh phục vụ hệ sinh thái Muse",
-      "summary_vi": "Meta đang xem xét kế hoạch phát triển smartphone như một phần trong lộ trình phần cứng xoay quanh trợ lý Muse. Hãng nỗ lực xây dựng nền tảng riêng nhằm giảm bớt sự phụ thuộc vào các đối thủ như Apple và Google.",
+      "rank": 7,
+      "title_vi": "YouTube ngừng chia sẻ doanh thu gói thuê bao cho các bài nhạc tạo hoàn toàn bằng AI",
+      "summary_vi": "YouTube thông báo sẽ cắt nguồn tiền chi trả từ thuê bao đăng ký đối với những bài hát được tạo hoàn toàn bằng trí tuệ nhân tạo. Nền tảng chưa gỡ bỏ hoàn toàn những nội dung này nhưng siết chặt chính sách trả tiền bản quyền.",
       "hot_level": 3,
-      "hot_reason": "Tham vọng gia nhập thị trường phần cứng di động của tập đoàn Meta luôn là đề tài thu hút thảo luận.",
-      "source": "GSMArena",
-      "url": "https://www.gsmarena.com/meta_is_considering_a_smartphone_as_part_of_its_muse_hardware_plans-news-75767.php",
-      "source_title": "Meta is considering a smartphone as part of its Muse hardware plans",
-      "related_urls": [
-        "https://9to5google.com/2026/12/03/metas-muse-charm-is-so-popular-its-reportedly-reviving-the-companys-smartphone-and-smartwatch-plans/"
-      ],
+      "hot_reason": "Quy định bản quyền mới của YouTube tác động mạnh đến làn sóng tạo nội dung âm nhạc bằng AI.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "source_title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "related_urls": [],
       "signals": {
         "outlets": [
-          "9to5Google",
-          "GSMArena"
+          "TechCrunch"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 2.0
+        "score": 1.0
       }
     },
     {
-      "rank": 7,
-      "title_vi": "Google Labs giới thiệu công cụ Pillowfort hỗ trợ tạo game 2D và 3D bằng AI",
-      "summary_vi": "Google Labs vừa ra mắt công cụ thử nghiệm Pillowfort trên nền tảng web, cho phép người dùng tạo các trò chơi 2D và 3D hoàn chỉnh chỉ trong vài phút. Nền tảng này vận hành dựa trên sức mạnh của dòng mô hình trí tuệ nhân tạo Gemini 4.",
+      "rank": 8,
+      "title_vi": "Microsoft tung bản cập nhật OOBE khẩn cấp cho Windows 11",
+      "summary_vi": "Microsoft đã phát hành bản cập nhật thiết lập ban đầu OOBE khẩn cấp mang mã KB5130475 cho người dùng Windows 11. Bản vá này áp dụng trực tiếp cho các phiên bản Windows 11 gồm 26H2, 25H2 và 24H2.",
       "hot_level": 3,
-      "hot_reason": "Công cụ AI mới mẻ của Google cho phép tạo nội dung 3D tương tác nhanh chóng.",
+      "hot_reason": "Bản vá khẩn cấp của Windows tác động đến việc cài đặt và cập nhật hệ điều hành của nhiều người dùng.",
       "source": "Neowin",
-      "url": "https://www.neowin.net/news/google-labs-new-pillowfort-lets-anyone-create-playable-2d-and-3d-games-in-minutes/?utm_source=rss",
-      "source_title": "Google Labs' new Pillowfort lets anyone create playable 2D and 3D games in minutes",
-      "related_urls": [
-        "https://www.androidauthority.com/google-pillowfort-build-3d-games-ai-3742947/"
-      ],
+      "url": "https://www.neowin.net/news/microsoft-released-emergency-windows-11-26h2-kb5130475-oobe-initial-setup-update/?utm_source=rss",
+      "source_title": "Microsoft released emergency Windows 11 26H2 KB5130475 OOBE (initial setup) update",
+      "related_urls": [],
       "signals": {
         "outlets": [
-          "Android Authority",
           "Neowin"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 3.0
-      }
-    },
-    {
-      "rank": 8,
-      "title_vi": "Backbone ra mắt ứng dụng miễn phí phát trực tiếp game PC lên điện thoại và TV",
-      "summary_vi": "Hãng sản xuất phụ kiện Backbone vừa giới thiệu ứng dụng PC Remote Play hoàn toàn miễn phí, hỗ trợ truyền phát thư viện game máy tính đến điện thoại Android và TV. Người dùng có thể trải nghiệm dịch vụ này mà không bắt buộc phải sở hữu tay cầm của hãng.",
-      "hot_level": 3,
-      "hot_reason": "Giải pháp chơi game PC từ xa tiện lợi cho người dùng thiết bị di động.",
-      "source": "Android Authority",
-      "url": "https://www.androidauthority.com/backbone-pc-remote-play-app-launch-3742773/",
-      "source_title": "Backbone launches free PC Remote Play app to stream games to Android and TVs",
-      "related_urls": [
-        "https://www.pcworld.com/article/3306526/new-free-app-lets-you-stream-pc-games-to-your-mobile.html"
-      ],
-      "signals": {
-        "outlets": [
-          "Android Authority",
-          "PCWorld"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 3.0
+        "score": 1.0
       }
     },
     {
       "rank": 9,
-      "title_vi": "Bộ vi xử lý Intel Nova Lake vẫn tương thích với tản nhiệt socket LGA 1851",
-      "summary_vi": "Thế hệ vi xử lý Nova Lake sắp tới của Intel sẽ đòi hỏi bo mạch chủ hoàn toàn mới nhưng các hệ thống tản nhiệt chuẩn LGA 1851 hiện tại vẫn tiếp tục được hỗ trợ tương thích. Điều này giúp người dùng tiết kiệm chi phí làm mát khi nâng cấp linh kiện.",
+      "title_vi": "Alibaba công bố mô hình mã nguồn mở Qwen4 chạy mượt trên VRAM 24GB",
+      "summary_vi": "Mô hình ngôn ngữ lớn Qwen4-35B-A3B của Alibaba vừa ra mắt cho thấy hiệu năng chạy cục bộ ấn tượng chỉ với 24GB VRAM. Mô hình thu hẹp đáng kể khoảng cách giữa AI mã nguồn mở trên máy cá nhân và các mô hình đám mây cao cấp.",
       "hot_level": 3,
-      "hot_reason": "Thông tin phần cứng PC thế hệ mới của Intel rất thiết thực với người dùng tự ráp máy tính.",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support",
-      "source_title": "Intel’s Nova Lake processors will not require new CPU cooler — chips require new motherboard, but existing LGA 1851 hardware gets compatibility support",
+      "hot_reason": "Mô hình AI mới từ Alibaba thu hút cộng đồng người dùng phần cứng và trí tuệ nhân tạo nguồn mở.",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/alibabas-free-qwen4-ai-closes-in-on-leading-local-llms-with-just-24-gb-of-vram-but-gpt-6-2-and-claude-opus-5-5-remain-ahead/",
+      "source_title": "Alibaba’s Free Qwen4 AI Closes In on Leading Local LLMs With Just 24 GB of VRAM, but GPT-6.2 and Claude Opus 5.5 Remain Ahead",
       "related_urls": [],
       "signals": {
         "outlets": [
-          "Tom's Hardware"
+          "Wccftech"
         ],
         "techmeme": false,
         "hn_points": 0,
@@ -209,13 +195,13 @@
     },
     {
       "rank": 10,
-      "title_vi": "TSMC rút ngắn 6 tháng phát triển tiến trình bán dẫn 1nm tiên tiến",
-      "summary_vi": "TSMC đã tái cấu trúc quy trình phát triển bán dẫn, qua đó giảm thời gian nghiên cứu tiến trình 1nm từ 28 tháng xuống còn 22 tháng. Sự điều chỉnh này giúp hãng đẩy nhanh tiến độ sản xuất chip cao cấp thế hệ tiếp theo.",
+      "title_vi": "Netflix giới thiệu GlowNet AI nâng cấp video 8-bit lên chuẩn 16-bit 4K HDR",
+      "summary_vi": "Netflix vừa công bố mô hình máy học mang tên GlowNet giúp phục chế và nâng cấp chất lượng hình ảnh video. Công nghệ này có thể chuyển đổi các thước phim 8-bit chất lượng thấp, nén mạnh thành video 16-bit chuẩn 4K HDR sắc nét.",
       "hot_level": 3,
-      "hot_reason": "Bước tiến quan trọng trong công nghệ bán dẫn toàn cầu tác động đến các hãng chip lớn.",
+      "hot_reason": "Bước tiến công nghệ nâng cấp hình ảnh video bằng AI từ nền tảng phát phim trực tuyến hàng đầu.",
       "source": "Wccftech",
-      "url": "https://wccftech.com/tsmc-reportedly-slashes-advanced-1-nanometer-chip-development-timeline-from-28-months-to-22-months-by-reworking-how-it-develops-advanced-processes/",
-      "source_title": "TSMC Reportedly Slashes Advanced 1-nanometer Chip Development Timeline From 28 Months To 22 Months By Reworking How It Develops Advanced Processes",
+      "url": "https://wccftech.com/netflixs-glownet-ai-turns-low-quality-8-bit-videos-into-stunning-16-bit-4k-hdr-footage/",
+      "source_title": "Netflix’s GlowNet AI Turns Low-Quality 8-Bit Videos Into Stunning 16-Bit 4K HDR Footage",
       "related_urls": [],
       "signals": {
         "outlets": [

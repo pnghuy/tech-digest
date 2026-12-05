@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T04:54:06.633282+07:00",
+  "items": [
+    {
+      "rank": 1,
+      "title_vi": "OpenAI và Anthropic phát hiện lỗ hổng mã hóa internet nhưng khẳng định chưa phải mối đe dọa tức thì",
+      "summary_vi": "OpenAI và Anthropic vừa đưa ra tuyên bố chung xác nhận các mô hình AI của họ độc lập tìm ra điểm yếu trong toán học mã hóa nền tảng của internet. Hai hãng trấn an rằng các lỗ hổng này hiện chưa đe dọa trực tiếp đến bảo mật mạng toàn cầu.",
+      "hot_level": 5,
+      "hot_reason": "Sự kiện bảo mật công nghệ lớn được nhiều báo hàng đầu đăng tải đồng loạt và lên Techmeme.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source_title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "related_urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+        "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/"
+      ],
+      "signals": {
+        "outlets": [
+          "Engadget",
+          "TechCrunch",
+          "The Verge"
+        ],
+        "techmeme": true,
+        "hn_points": 0,
+        "trends": [],
+        "score": 8.0
+      }
+    },
+    {
+      "rank": 2,
+      "title_vi": "TSMC khởi công nhà máy sản xuất chip thứ năm tại Arizona",
+      "summary_vi": "TSMC đã chính thức khởi công nhà máy bán dẫn thứ năm tại bang Arizona với sự tham dự của giới lãnh đạo công nghệ gồm Tim Cook. Sự kiện đánh dấu bước mở rộng sản xuất chip bán dẫn tiên tiến quy mô lớn tại Mỹ.",
+      "hot_level": 4,
+      "hot_reason": "Bước ngoặt trong ngành sản xuất vi xử lý toàn cầu thu hút sự quan tâm của nhiều ông lớn công nghệ.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "source_title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "related_urls": [
+        "https://9to5mac.com/2026/12/04/tim-cook-touts-apples-us-chip-production-as-tsmc-breaks-ground-on-arizona-expansion/"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Mac",
+          "The Verge"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 2.0
+      }
+    },
+    {
+      "rank": 3,
+      "title_vi": "Nikon ra mắt máy ảnh mirrorless Z70 với cảm biến APS-C 41MP chụp liên tiếp 120fps",
+      "summary_vi": "Nikon vừa chính thức công bố máy ảnh mirrorless hybrid Z70 sở hữu cảm biến APS-C 41MP mới. Thiết bị hỗ trợ chụp ảnh tốc độ cao lên tới 120 khung hình/giây cùng khả năng quay video định dạng RAW.",
+      "hot_level": 4,
+      "hot_reason": "Sản phẩm phần cứng máy ảnh mới từ thương hiệu lớn được người yêu công nghệ Việt Nam quan tâm.",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/nikon_releases_z70_apsc_camera_with_41mp_sensor_with_120fps_burst_capture-news-75787.php",
+      "source_title": "Nikon releases Z70 APS-C camera with 41MP sensor with 120fps burst capture",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 4,
+      "title_vi": "Intel ghi nhận lỗi siêu phân luồng ảnh hưởng nhiều thế hệ CPU và không có bản vá triệt để",
+      "summary_vi": "Intel vừa công bố lỗi vi xử lý mới ảnh hưởng đến các dòng Core thế hệ 12, 13, 14 và Core Ultra 200U khiến một luồng có thể làm chậm luồng còn lại trên cùng một nhân vật lý. Hãng xếp lỗi này vào diện không thể sửa hoàn toàn nhưng các nhà sản xuất có thể giảm thiểu qua bản cập nhật BIOS.",
+      "hot_level": 4,
+      "hot_reason": "Lỗi phần cứng nghiêm trọng ảnh hưởng trực tiếp đến hàng loạt thế hệ CPU phổ biến của người dùng PC.",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/intel-discovers-hyper-threading-bug-that-affected-multiple-cpu-generations/",
+      "source_title": "Intel Lists A Hyper-Threading Bug Hitting 12th, 13th, 14th Gen And Core Ultra 200U CPUs As “No Fix”, But BIOS Mitigation Remains Possible",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 5,
+      "title_vi": "Helium ra mắt: Trình duyệt Chromium lược bỏ theo dõi và quảng cáo",
+      "summary_vi": "Helium là trình duyệt mã nguồn mở phát triển trên nền tảng Chromium giúp loại bỏ các thành phần rác, quảng cáo và theo dõi người dùng. Ứng dụng hướng đến trải nghiệm lướt web nhẹ nhàng và bảo mật quyền riêng tư tối đa.",
+      "hot_level": 3,
+      "hot_reason": "Đề tài trình duyệt thay thế Chrome nhận được sự chú ý và thảo luận rất lớn từ cộng đồng kỹ thuật.",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/helium-is-the-google-chrome-alternative-that-strips-away-the-bloat-ads-and-tracking-while-retaining-chromiums-best-features/",
+      "source_title": "Helium Is The Google Chrome Alternative That Strips Away The Bloat, Ads, And Tracking While Retaining Chromium’s Best Features",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 585,
+        "trends": [],
+        "score": 4.0
+      }
+    },
+    {
+      "rank": 6,
+      "title_vi": "WhatsApp cho phép nhắn tin nhóm liên ứng dụng tại châu Âu",
+      "summary_vi": "Người dùng WhatsApp tại khu vực châu Âu hiện đã có thể tham gia vào các nhóm trò chuyện có sự góp mặt của ứng dụng nhắn tin bên thứ ba. Tính năng này được triển khai nhằm tuân thủ Đạo luật Thị trường Kỹ thuật số của EU với Balsio là dịch vụ đầu tiên hỗ trợ.",
+      "hot_level": 3,
+      "hot_reason": "Thay đổi lớn về khả năng tương tác nền tảng của ứng dụng nhắn tin phổ biến nhất thế giới.",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/04/whatsapp-group-chats-balsio-europe/",
+      "source_title": "WhatsApp Group Chats Now Work With Third-Party App in Europe",
+      "related_urls": [
+        "https://www.gsmarena.com/whatsapp_third_party_group_chats_europe-news-75793.php"
+      ],
+      "signals": {
+        "outlets": [
+          "GSMArena",
+          "MacRumors"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 7,
+      "title_vi": "YouTube ngừng chia sẻ doanh thu gói thuê bao cho các bài nhạc tạo hoàn toàn bằng AI",
+      "summary_vi": "YouTube thông báo sẽ cắt nguồn tiền chi trả từ thuê bao đăng ký đối với những bài hát được tạo hoàn toàn bằng trí tuệ nhân tạo. Nền tảng chưa gỡ bỏ hoàn toàn những nội dung này nhưng siết chặt chính sách trả tiền bản quyền.",
+      "hot_level": 3,
+      "hot_reason": "Quy định bản quyền mới của YouTube tác động mạnh đến làn sóng tạo nội dung âm nhạc bằng AI.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "source_title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "TechCrunch"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 8,
+      "title_vi": "Microsoft tung bản cập nhật OOBE khẩn cấp cho Windows 11",
+      "summary_vi": "Microsoft đã phát hành bản cập nhật thiết lập ban đầu OOBE khẩn cấp mang mã KB5130475 cho người dùng Windows 11. Bản vá này áp dụng trực tiếp cho các phiên bản Windows 11 gồm 26H2, 25H2 và 24H2.",
+      "hot_level": 3,
+      "hot_reason": "Bản vá khẩn cấp của Windows tác động đến việc cài đặt và cập nhật hệ điều hành của nhiều người dùng.",
+      "source": "Neowin",
+      "url": "https://www.neowin.net/news/microsoft-released-emergency-windows-11-26h2-kb5130475-oobe-initial-setup-update/?utm_source=rss",
+      "source_title": "Microsoft released emergency Windows 11 26H2 KB5130475 OOBE (initial setup) update",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "Neowin"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 9,
+      "title_vi": "Alibaba công bố mô hình mã nguồn mở Qwen4 chạy mượt trên VRAM 24GB",
+      "summary_vi": "Mô hình ngôn ngữ lớn Qwen4-35B-A3B của Alibaba vừa ra mắt cho thấy hiệu năng chạy cục bộ ấn tượng chỉ với 24GB VRAM. Mô hình thu hẹp đáng kể khoảng cách giữa AI mã nguồn mở trên máy cá nhân và các mô hình đám mây cao cấp.",
+      "hot_level": 3,
+      "hot_reason": "Mô hình AI mới từ Alibaba thu hút cộng đồng người dùng phần cứng và trí tuệ nhân tạo nguồn mở.",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/alibabas-free-qwen4-ai-closes-in-on-leading-local-llms-with-just-24-gb-of-vram-but-gpt-6-2-and-claude-opus-5-5-remain-ahead/",
+      "source_title": "Alibaba’s Free Qwen4 AI Closes In on Leading Local LLMs With Just 24 GB of VRAM, but GPT-6.2 and Claude Opus 5.5 Remain Ahead",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 10,
+      "title_vi": "Netflix giới thiệu GlowNet AI nâng cấp video 8-bit lên chuẩn 16-bit 4K HDR",
+      "summary_vi": "Netflix vừa công bố mô hình máy học mang tên GlowNet giúp phục chế và nâng cấp chất lượng hình ảnh video. Công nghệ này có thể chuyển đổi các thước phim 8-bit chất lượng thấp, nén mạnh thành video 16-bit chuẩn 4K HDR sắc nét.",
+      "hot_level": 3,
+      "hot_reason": "Bước tiến công nghệ nâng cấp hình ảnh video bằng AI từ nền tảng phát phim trực tuyến hàng đầu.",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/netflixs-glownet-ai-turns-low-quality-8-bit-videos-into-stunning-16-bit-4k-hdr-footage/",
+      "source_title": "Netflix’s GlowNet AI Turns Low-Quality 8-Bit Videos Into Stunning 16-Bit 4K HDR Footage",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    }
+  ]
+}
