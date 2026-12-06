@@ -1,84 +1,79 @@
 {
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T04:54:06.633282+07:00",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T04:54:08.339381+07:00",
   "items": [
     {
       "rank": 1,
-      "title_vi": "OpenAI và Anthropic phát hiện lỗ hổng mã hóa internet nhưng khẳng định chưa phải mối đe dọa tức thì",
-      "summary_vi": "OpenAI và Anthropic vừa đưa ra tuyên bố chung xác nhận các mô hình AI của họ độc lập tìm ra điểm yếu trong toán học mã hóa nền tảng của internet. Hai hãng trấn an rằng các lỗ hổng này hiện chưa đe dọa trực tiếp đến bảo mật mạng toàn cầu.",
-      "hot_level": 5,
-      "hot_reason": "Sự kiện bảo mật công nghệ lớn được nhiều báo hàng đầu đăng tải đồng loạt và lên Techmeme.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "source_title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "related_urls": [
-        "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-        "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/"
-      ],
+      "title_vi": "Apple có thể phát triển kho ứng dụng riêng cho các AI agent",
+      "summary_vi": "Apple đang đẩy mạnh việc biến Siri thành một chatbot AI mang tính hành động cao và tích hợp sâu với các dịch vụ bên thứ ba. Các nguồn tin cho thấy những tiện ích mở rộng này có thể được gom vào một mục kho ứng dụng riêng biệt.",
+      "hot_level": 4,
+      "hot_reason": "Tin tức chiến lược lớn từ Apple về hệ sinh thái AI agent, thu hút sự quan tâm cao trên Techmeme",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "source_title": "Apple could build an App Store for AI agents",
+      "related_urls": [],
       "signals": {
         "outlets": [
-          "Engadget",
-          "TechCrunch",
           "The Verge"
         ],
         "techmeme": true,
         "hn_points": 0,
         "trends": [],
-        "score": 8.0
+        "score": 4.0
       }
     },
     {
       "rank": 2,
-      "title_vi": "TSMC khởi công nhà máy sản xuất chip thứ năm tại Arizona",
-      "summary_vi": "TSMC đã chính thức khởi công nhà máy bán dẫn thứ năm tại bang Arizona với sự tham dự của giới lãnh đạo công nghệ gồm Tim Cook. Sự kiện đánh dấu bước mở rộng sản xuất chip bán dẫn tiên tiến quy mô lớn tại Mỹ.",
+      "title_vi": "Intel có thể mang tính năng Hyper-Threading trở lại trên thế hệ CPU Hammer Lake",
+      "summary_vi": "Sau khi loại bỏ công nghệ siêu phân luồng trên dòng vi xử lý Core Ultra, Intel nhiều khả năng sẽ đem Hyper-Threading quay trở lại trên dòng CPU Hammer Lake sắp tới. Kiến trúc mới được kỳ vọng kết hợp giải pháp luồng này với thiết kế bộ nhớ đệm hợp nhất.",
       "hot_level": 4,
-      "hot_reason": "Bước ngoặt trong ngành sản xuất vi xử lý toàn cầu thu hút sự quan tâm của nhiều ông lớn công nghệ.",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-      "source_title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-      "related_urls": [
-        "https://9to5mac.com/2026/12/04/tim-cook-touts-apples-us-chip-production-as-tsmc-breaks-ground-on-arizona-expansion/"
-      ],
+      "hot_reason": "Bước đi đảo ngược chiến lược phần cứng quan trọng của Intel, nhận được thảo luận sôi nổi trên Hacker News",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/intel-could-bring-back-hyper-threading-for-hammer-lake-cpus/",
+      "source_title": "Intel Could Bring Back Hyper-Threading For Hammer Lake CPUs After Its Removal On Core Ultra Processors",
+      "related_urls": [],
       "signals": {
         "outlets": [
-          "9to5Mac",
-          "The Verge"
+          "Wccftech"
         ],
         "techmeme": false,
-        "hn_points": 0,
+        "hn_points": 284,
         "trends": [],
-        "score": 2.0
+        "score": 3.84
       }
     },
     {
       "rank": 3,
-      "title_vi": "Nikon ra mắt máy ảnh mirrorless Z70 với cảm biến APS-C 41MP chụp liên tiếp 120fps",
-      "summary_vi": "Nikon vừa chính thức công bố máy ảnh mirrorless hybrid Z70 sở hữu cảm biến APS-C 41MP mới. Thiết bị hỗ trợ chụp ảnh tốc độ cao lên tới 120 khung hình/giây cùng khả năng quay video định dạng RAW.",
+      "title_vi": "Apple nghiên cứu vật liệu giả da mới từ nấm để thay thế TechWoven",
+      "summary_vi": "Theo Mark Gurman của Bloomberg, Apple đang phát triển một loại vật liệu giả da mới làm từ sợi nấm nhằm thay thế ốp lưng TechWoven hiện tại. Chất liệu này hứa hẹn khắc phục các vấn đề bám bẩn và dễ trầy xước từ thời FineWoven.",
       "hot_level": 4,
-      "hot_reason": "Sản phẩm phần cứng máy ảnh mới từ thương hiệu lớn được người yêu công nghệ Việt Nam quan tâm.",
-      "source": "GSMArena",
-      "url": "https://www.gsmarena.com/nikon_releases_z70_apsc_camera_with_41mp_sensor_with_120fps_burst_capture-news-75787.php",
-      "source_title": "Nikon releases Z70 APS-C camera with 41MP sensor with 120fps burst capture",
-      "related_urls": [],
+      "hot_reason": "Phụ kiện iPhone và các vật liệu mới của Apple luôn là tâm điểm chú ý của người dùng công nghệ",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/06/techwoven-apple-cases-iphone/",
+      "source_title": "Apple developing new fake leather material to replace TechWoven: report",
+      "related_urls": [
+        "https://www.macrumors.com/2026/12/06/apple-working-on-techwoven-replacement/"
+      ],
       "signals": {
         "outlets": [
-          "GSMArena"
+          "9to5Mac",
+          "MacRumors"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 1.0
+        "score": 3.0
       }
     },
     {
       "rank": 4,
-      "title_vi": "Intel ghi nhận lỗi siêu phân luồng ảnh hưởng nhiều thế hệ CPU và không có bản vá triệt để",
-      "summary_vi": "Intel vừa công bố lỗi vi xử lý mới ảnh hưởng đến các dòng Core thế hệ 12, 13, 14 và Core Ultra 200U khiến một luồng có thể làm chậm luồng còn lại trên cùng một nhân vật lý. Hãng xếp lỗi này vào diện không thể sửa hoàn toàn nhưng các nhà sản xuất có thể giảm thiểu qua bản cập nhật BIOS.",
-      "hot_level": 4,
-      "hot_reason": "Lỗi phần cứng nghiêm trọng ảnh hưởng trực tiếp đến hàng loạt thế hệ CPU phổ biến của người dùng PC.",
+      "title_vi": "Lộ diện dòng CPU Intel Raptor Lake Next Core 2000 cho máy bàn và laptop",
+      "summary_vi": "Dòng vi xử lý Raptor Lake Next mang tên Core 2000 sẽ giữ nguyên thông số và kiến trúc tương tự thế hệ hiện hành nhưng được gia cố để ngăn ngừa triệt để lỗi mất ổn định. Sản phẩm nhắm vào phân khúc máy tính bàn và laptop phổ thông.",
+      "hot_level": 3,
+      "hot_reason": "Rò rỉ dòng vi xử lý máy tính phổ thông khắc phục lỗi độ ổn định vốn được cộng đồng PC quan tâm",
       "source": "Wccftech",
-      "url": "https://wccftech.com/intel-discovers-hyper-threading-bug-that-affected-multiple-cpu-generations/",
-      "source_title": "Intel Lists A Hyper-Threading Bug Hitting 12th, 13th, 14th Gen And Core Ultra 200U CPUs As “No Fix”, But BIOS Mitigation Remains Possible",
+      "url": "https://wccftech.com/intel-raptor-lake-next-core-2000-desktop-mobile-cpu-family-leak/",
+      "source_title": "Intel Raptor Lake Next “Core 2000” Desktop & Mobile CPU Family Leaks Out: Similar Specs, Same Architecture, Strengthened Against Instability",
       "related_urls": [],
       "signals": {
         "outlets": [
@@ -92,60 +87,57 @@
     },
     {
       "rank": 5,
-      "title_vi": "Helium ra mắt: Trình duyệt Chromium lược bỏ theo dõi và quảng cáo",
-      "summary_vi": "Helium là trình duyệt mã nguồn mở phát triển trên nền tảng Chromium giúp loại bỏ các thành phần rác, quảng cáo và theo dõi người dùng. Ứng dụng hướng đến trải nghiệm lướt web nhẹ nhàng và bảo mật quyền riêng tư tối đa.",
+      "title_vi": "SK hynix dừng sản xuất RAM LPDDR5X 24GB, ảnh hưởng tham vọng AI trên smartphone của Qualcomm",
+      "summary_vi": "Qualcomm từng kỳ vọng điện thoại có thể chạy các mô hình AI 100 tỷ tham số vào năm 2028. Tuy nhiên kế hoạch này gặp trở ngại lớn khi nhà sản xuất bộ nhớ SK hynix quyết định ngừng sản xuất mô-đun RAM LPDDR5X dung lượng 24GB.",
       "hot_level": 3,
-      "hot_reason": "Đề tài trình duyệt thay thế Chrome nhận được sự chú ý và thảo luận rất lớn từ cộng đồng kỹ thuật.",
+      "hot_reason": "Biến động cung ứng RAM di động ảnh hưởng trực tiếp đến khả năng chạy AI của smartphone tương lai",
       "source": "Wccftech",
-      "url": "https://wccftech.com/helium-is-the-google-chrome-alternative-that-strips-away-the-bloat-ads-and-tracking-while-retaining-chromiums-best-features/",
-      "source_title": "Helium Is The Google Chrome Alternative That Strips Away The Bloat, Ads, And Tracking While Retaining Chromium’s Best Features",
+      "url": "https://wccftech.com/qualcomm-ceo-cristiano-amon-100b-llm-phones-2028-sk-hynix-halts-24gb-lpddr5x/",
+      "source_title": "Qualcomm CEO Cristiano Amon’s Dream Of Phones Running 100B LLMs By 2028 Just Hit A Massive Wall As SK hynix Halts 24GB LPDDR5X RAM Production",
       "related_urls": [],
       "signals": {
         "outlets": [
           "Wccftech"
         ],
         "techmeme": false,
-        "hn_points": 585,
+        "hn_points": 0,
         "trends": [],
-        "score": 4.0
+        "score": 1.0
       }
     },
     {
       "rank": 6,
-      "title_vi": "WhatsApp cho phép nhắn tin nhóm liên ứng dụng tại châu Âu",
-      "summary_vi": "Người dùng WhatsApp tại khu vực châu Âu hiện đã có thể tham gia vào các nhóm trò chuyện có sự góp mặt của ứng dụng nhắn tin bên thứ ba. Tính năng này được triển khai nhằm tuân thủ Đạo luật Thị trường Kỹ thuật số của EU với Balsio là dịch vụ đầu tiên hỗ trợ.",
+      "title_vi": "Lịch cập nhật ColorOS 17 trong tháng 12 cho thiết bị Oppo, OnePlus và Realme",
+      "summary_vi": "Tài khoản chính thức của ColorOS vừa công bố lịch trình nâng cấp phiên bản ColorOS 17 nền Android 17 trong tháng 12. Danh sách thiết bị bao gồm nhiều dòng máy thuộc Oppo, OnePlus và Realme.",
       "hot_level": 3,
-      "hot_reason": "Thay đổi lớn về khả năng tương tác nền tảng của ứng dụng nhắn tin phổ biến nhất thế giới.",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/12/04/whatsapp-group-chats-balsio-europe/",
-      "source_title": "WhatsApp Group Chats Now Work With Third-Party App in Europe",
-      "related_urls": [
-        "https://www.gsmarena.com/whatsapp_third_party_group_chats_europe-news-75793.php"
-      ],
+      "hot_reason": "Lịch nâng cấp hệ điều hành cho các thương hiệu điện thoại phổ biến tại thị trường Việt Nam",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/heres_the_coloros_17_december_rollout_schedule_for_oppo_oneplus_and_realme-news-75777.php",
+      "source_title": "Here's the ColorOS 17 December rollout schedule for Oppo, OnePlus, and Realme",
+      "related_urls": [],
       "signals": {
         "outlets": [
-          "GSMArena",
-          "MacRumors"
+          "GSMArena"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 3.0
+        "score": 0.0
       }
     },
     {
       "rank": 7,
-      "title_vi": "YouTube ngừng chia sẻ doanh thu gói thuê bao cho các bài nhạc tạo hoàn toàn bằng AI",
-      "summary_vi": "YouTube thông báo sẽ cắt nguồn tiền chi trả từ thuê bao đăng ký đối với những bài hát được tạo hoàn toàn bằng trí tuệ nhân tạo. Nền tảng chưa gỡ bỏ hoàn toàn những nội dung này nhưng siết chặt chính sách trả tiền bản quyền.",
+      "title_vi": "Driver mã nguồn mở của GPU Nvidia trên Linux được chuyển hệ sang Windows",
+      "summary_vi": "Một bản fork của bộ driver Nvidia mã nguồn mở trên Linux đang được đưa lên hệ điều hành Windows dành cho máy bàn và nhu cầu chơi game. Bản driver này hứa hẹn tối ưu hiệu năng và mở khóa các tính năng từng bị giới hạn phần mềm.",
       "hot_level": 3,
-      "hot_reason": "Quy định bản quyền mới của YouTube tác động mạnh đến làn sóng tạo nội dung âm nhạc bằng AI.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "source_title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "hot_reason": "Thông tin kỹ thuật hấp dẫn cho người dùng GPU Nvidia trên Windows quan tâm đến hiệu năng",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations",
+      "source_title": "Windows is getting the open-source Nvidia GPU driver that unlocks huge performance gains and locked features in Linux",
       "related_urls": [],
       "signals": {
         "outlets": [
-          "TechCrunch"
+          "Tom's Hardware"
         ],
         "techmeme": false,
         "hn_points": 0,
@@ -155,17 +147,17 @@
     },
     {
       "rank": 8,
-      "title_vi": "Microsoft tung bản cập nhật OOBE khẩn cấp cho Windows 11",
-      "summary_vi": "Microsoft đã phát hành bản cập nhật thiết lập ban đầu OOBE khẩn cấp mang mã KB5130475 cho người dùng Windows 11. Bản vá này áp dụng trực tiếp cho các phiên bản Windows 11 gồm 26H2, 25H2 và 24H2.",
+      "title_vi": "Smart TV Hisense bị phát hiện thu thập dấu vân tay nội dung màn hình mỗi 2,7 giây",
+      "summary_vi": "Nghiên cứu bảo mật phát hiện TV thông minh Hisense ghi lại mã âm thanh 72-bit mỗi 2,7 giây để nhận diện nội dung đang phát trên màn hình từ game PS5 đến Google TV. Dữ liệu này cùng mã định danh thiết bị vẫn được gửi về máy chủ quảng cáo ngay cả khi người dùng tắt tính năng cá nhân hóa.",
       "hot_level": 3,
-      "hot_reason": "Bản vá khẩn cấp của Windows tác động đến việc cài đặt và cập nhật hệ điều hành của nhiều người dùng.",
-      "source": "Neowin",
-      "url": "https://www.neowin.net/news/microsoft-released-emergency-windows-11-26h2-kb5130475-oobe-initial-setup-update/?utm_source=rss",
-      "source_title": "Microsoft released emergency Windows 11 26H2 KB5130475 OOBE (initial setup) update",
+      "hot_reason": "Nguy cơ rò rỉ quyền riêng tư và theo dõi dữ liệu trên thiết bị gia dụng phổ biến",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/service-providers/tv-providers/researcher-exposes-how-hisense-smart-tvs-fingerprint-what-you-watch-every-2-7-seconds-from-ps5-games-to-google-tv-even-with-personalized-ads-disabled-units-send-72-bit-audio-codes-and-permanent-device-ids-to-nexxen",
+      "source_title": "Researcher exposes how Hisense smart TVs fingerprint what you watch every 2.7 seconds, from PS5 games to Google TV",
       "related_urls": [],
       "signals": {
         "outlets": [
-          "Neowin"
+          "Tom's Hardware"
         ],
         "techmeme": false,
         "hn_points": 0,
@@ -175,17 +167,17 @@
     },
     {
       "rank": 9,
-      "title_vi": "Alibaba công bố mô hình mã nguồn mở Qwen4 chạy mượt trên VRAM 24GB",
-      "summary_vi": "Mô hình ngôn ngữ lớn Qwen4-35B-A3B của Alibaba vừa ra mắt cho thấy hiệu năng chạy cục bộ ấn tượng chỉ với 24GB VRAM. Mô hình thu hẹp đáng kể khoảng cách giữa AI mã nguồn mở trên máy cá nhân và các mô hình đám mây cao cấp.",
+      "title_vi": "Công nghệ radar đeo tay biến cẳng tay thành bàn di chuột cảm ứng lực",
+      "summary_vi": "Thiết bị mang tên EpiPad sử dụng radar sóng milimet kích thước chỉ 4-5mm gắn trên viền đồng hồ để biến cẳng tay thành bàn rê cảm ứng. Hệ thống đạt độ chính xác cử chỉ trên 92% nhờ sự hỗ trợ của thuật toán AI.",
       "hot_level": 3,
-      "hot_reason": "Mô hình AI mới từ Alibaba thu hút cộng đồng người dùng phần cứng và trí tuệ nhân tạo nguồn mở.",
-      "source": "Wccftech",
-      "url": "https://wccftech.com/alibabas-free-qwen4-ai-closes-in-on-leading-local-llms-with-just-24-gb-of-vram-but-gpt-6-2-and-claude-opus-5-5-remain-ahead/",
-      "source_title": "Alibaba’s Free Qwen4 AI Closes In on Leading Local LLMs With Just 24 GB of VRAM, but GPT-6.2 and Claude Opus 5.5 Remain Ahead",
+      "hot_reason": "Đột phá giao thức điều khiển mới lạ trên thiết bị đeo thông minh",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/peripherals/wearable-tech/wrist-mounted-radar-turns-your-forearm-into-a-multi-finger-force-sensitive-trackpad-millimeter-wave-radar-fits-in-a-4-to-5mm-watch-bezel-achieves-over-92-percent-gesture-accuracy-after-a-4-minute-ai-calibration",
+      "source_title": "Wrist-mounted radar turns your forearm into a multi-finger, force-sensitive trackpad",
       "related_urls": [],
       "signals": {
         "outlets": [
-          "Wccftech"
+          "Tom's Hardware"
         ],
         "techmeme": false,
         "hn_points": 0,
@@ -195,22 +187,22 @@
     },
     {
       "rank": 10,
-      "title_vi": "Netflix giới thiệu GlowNet AI nâng cấp video 8-bit lên chuẩn 16-bit 4K HDR",
-      "summary_vi": "Netflix vừa công bố mô hình máy học mang tên GlowNet giúp phục chế và nâng cấp chất lượng hình ảnh video. Công nghệ này có thể chuyển đổi các thước phim 8-bit chất lượng thấp, nén mạnh thành video 16-bit chuẩn 4K HDR sắc nét.",
+      "title_vi": "Trên tay Xiaomi Clip: Tai nghe dạng kẹp thời trang giá 150 Euro",
+      "summary_vi": "Xiaomi chính thức giới thiệu mẫu tai nghe dạng kẹp Xiaomi Clip với mức giá khoảng 150 Euro. Thiết bị sở hữu thiết kế mở thời trang với bốn tùy chọn màu sắc gồm đen, vàng cát, trắng ngọc trai và xám.",
       "hot_level": 3,
-      "hot_reason": "Bước tiến công nghệ nâng cấp hình ảnh video bằng AI từ nền tảng phát phim trực tuyến hàng đầu.",
-      "source": "Wccftech",
-      "url": "https://wccftech.com/netflixs-glownet-ai-turns-low-quality-8-bit-videos-into-stunning-16-bit-4k-hdr-footage/",
-      "source_title": "Netflix’s GlowNet AI Turns Low-Quality 8-Bit Videos Into Stunning 16-Bit 4K HDR Footage",
+      "hot_reason": "Mẫu tai nghe kẹp mới từ Xiaomi, thương hiệu rất được chú ý tại Việt Nam",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/xiaomi_clip_handson-news-75762.php",
+      "source_title": "Xiaomi Clip unboxing and hands-on",
       "related_urls": [],
       "signals": {
         "outlets": [
-          "Wccftech"
+          "GSMArena"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 1.0
+        "score": 0.0
       }
     }
   ]
