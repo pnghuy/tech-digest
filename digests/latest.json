@@ -1,16 +1,89 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T04:54:08.339381+07:00",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T04:53:46.234970+07:00",
   "items": [
     {
       "rank": 1,
-      "title_vi": "Apple có thể phát triển kho ứng dụng riêng cho các AI agent",
-      "summary_vi": "Apple đang đẩy mạnh việc biến Siri thành một chatbot AI mang tính hành động cao và tích hợp sâu với các dịch vụ bên thứ ba. Các nguồn tin cho thấy những tiện ích mở rộng này có thể được gom vào một mục kho ứng dụng riêng biệt.",
+      "title_vi": "Rò rỉ giá bán Galaxy S27: Bản tiêu chuẩn giữ nguyên, chỉ tăng nhẹ trên bản Ultra",
+      "summary_vi": "Thông tin rò rỉ mới cho thấy Samsung có thể giữ nguyên giá bán cho bản Galaxy S27 tiêu chuẩn và Plus, trong khi chỉ tăng giá nhẹ trên dòng Pro và Ultra. Ngoài ra bản S27 Ultra còn được đồn đoán nâng cấp độ sáng màn hình.",
+      "hot_level": 5,
+      "hot_reason": "Dòng flagship Galaxy S luôn là tâm điểm chú ý lớn nhất của người dùng smartphone tại Việt Nam",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/07/galaxy-s27-prices-might-increase-less-than-expected/",
+      "source_title": "Galaxy S27 leak suggests a softer price bump for Ultra, leaving base models untouched",
+      "related_urls": [
+        "https://www.gsmarena.com/only_two_galaxy_s27_models_are_now_rumored_to_get_a_price_hike-news-75802.php",
+        "https://www.androidauthority.com/samsung-galaxy-s27-series-price-leak-korea-3743374/",
+        "https://www.androidauthority.com/samsung-galaxy-s27-ultra-screen-brightness-leak-3743323/"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Google",
+          "Android Authority",
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [
+          "c n n news (US, ~10,000 lượt tìm)"
+        ],
+        "score": 9.0
+      }
+    },
+    {
+      "rank": 2,
+      "title_vi": "DoorDash bị rò rỉ dữ liệu của hơn 273 triệu người dùng",
+      "summary_vi": "Dịch vụ thông báo rò rỉ dữ liệu Have I Been Pwned đã ghi nhận tệp dữ liệu bị đánh cắp từ DoorDash chứa thông tin tên, địa chỉ nhà, email và số điện thoại của hơn 273 triệu tài khoản.",
       "hot_level": 4,
-      "hot_reason": "Tin tức chiến lược lớn từ Apple về hệ sinh thái AI agent, thu hút sự quan tâm cao trên Techmeme",
+      "hot_reason": "Sự cố bảo mật quy mô khổng lồ được chia sẻ rầm rộ trên Techmeme và Hacker News",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+      "source_title": "DoorDash data breach leaks over 273M users’ addresses",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "TechCrunch"
+        ],
+        "techmeme": true,
+        "hn_points": 481,
+        "trends": [],
+        "score": 8.0
+      }
+    },
+    {
+      "rank": 3,
+      "title_vi": "Tesla và SpaceX hủy đàm phán sáp nhập vì bất đồng về định giá",
+      "summary_vi": "Tesla và SpaceX đã chính thức chấm dứt đàm phán sáp nhập do không đạt được thỏa thuận về mức định giá cũng như các điều khoản kinh doanh. Tesla đồng thời giải thể ủy ban đặc biệt từng được lập ra để xử lý thương vụ này.",
+      "hot_level": 4,
+      "hot_reason": "Thương vụ liên quan tới hai công ty lớn của Elon Musk thu hút tương tác và bàn luận cực lớn",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "source_title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "related_urls": [
+        "https://www.engadget.com/2338102/spacex-and-tesla-have-ended-those-merger-talks/",
+        "https://www.neowin.net/news/tesla-and-spacex-end-merger-talks-due-to-valuation-disagreements-and-more/?utm_source=rss"
+      ],
+      "signals": {
+        "outlets": [
+          "Engadget",
+          "Neowin",
+          "TechCrunch"
+        ],
+        "techmeme": false,
+        "hn_points": 278,
+        "trends": [],
+        "score": 7.78
+      }
+    },
+    {
+      "rank": 4,
+      "title_vi": "Nvidia, Microsoft và OpenAI hợp tác kết nối các tác tử AI liên nền tảng",
+      "summary_vi": "Nvidia, Microsoft, OpenAI cùng Notion công bố sáng kiến chung nhằm hỗ trợ các tác tử AI tương tác và kết nối xuyên suốt giữa các nền tảng khác nhau.",
+      "hot_level": 4,
+      "hot_reason": "Cái bắt tay của các ông lớn AI và bán dẫn hàng đầu định hình xu hướng tác tử AI",
       "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "source_title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "source_title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
       "related_urls": [],
       "signals": {
         "outlets": [
@@ -23,36 +96,19 @@
       }
     },
     {
-      "rank": 2,
-      "title_vi": "Intel có thể mang tính năng Hyper-Threading trở lại trên thế hệ CPU Hammer Lake",
-      "summary_vi": "Sau khi loại bỏ công nghệ siêu phân luồng trên dòng vi xử lý Core Ultra, Intel nhiều khả năng sẽ đem Hyper-Threading quay trở lại trên dòng CPU Hammer Lake sắp tới. Kiến trúc mới được kỳ vọng kết hợp giải pháp luồng này với thiết kế bộ nhớ đệm hợp nhất.",
+      "rank": 5,
+      "title_vi": "Bản cập nhật phần mềm mới của Apple mở đường cho ChatGPT và Claude lên HomeView",
+      "summary_vi": "Dữ liệu từ bản thử nghiệm release candidate cho thấy Apple sắp hỗ trợ các chatbot AI bên thứ ba như ChatGPT và Claude trên thiết bị HomeView. Hãng cũng đồng loạt phát hành bản RC cho iOS, iPadOS, macOS và watchOS mới.",
       "hot_level": 4,
-      "hot_reason": "Bước đi đảo ngược chiến lược phần cứng quan trọng của Intel, nhận được thảo luận sôi nổi trên Hacker News",
-      "source": "Wccftech",
-      "url": "https://wccftech.com/intel-could-bring-back-hyper-threading-for-hammer-lake-cpus/",
-      "source_title": "Intel Could Bring Back Hyper-Threading For Hammer Lake CPUs After Its Removal On Core Ultra Processors",
-      "related_urls": [],
-      "signals": {
-        "outlets": [
-          "Wccftech"
-        ],
-        "techmeme": false,
-        "hn_points": 284,
-        "trends": [],
-        "score": 3.84
-      }
-    },
-    {
-      "rank": 3,
-      "title_vi": "Apple nghiên cứu vật liệu giả da mới từ nấm để thay thế TechWoven",
-      "summary_vi": "Theo Mark Gurman của Bloomberg, Apple đang phát triển một loại vật liệu giả da mới làm từ sợi nấm nhằm thay thế ốp lưng TechWoven hiện tại. Chất liệu này hứa hẹn khắc phục các vấn đề bám bẩn và dễ trầy xước từ thời FineWoven.",
-      "hot_level": 4,
-      "hot_reason": "Phụ kiện iPhone và các vật liệu mới của Apple luôn là tâm điểm chú ý của người dùng công nghệ",
+      "hot_reason": "Hệ sinh thái thông minh của Apple tích hợp các mô hình AI lớn nhận được sự quan tâm cao",
       "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/06/techwoven-apple-cases-iphone/",
-      "source_title": "Apple developing new fake leather material to replace TechWoven: report",
+      "url": "https://9to5mac.com/2026/12/07/ios-27-3-to-add-chatgpt-claude-more-to-apple-homeview-per-leak/",
+      "source_title": "iOS 27.3 to add ChatGPT, Claude, more to Apple HomeView per leak",
       "related_urls": [
-        "https://www.macrumors.com/2026/12/06/apple-working-on-techwoven-replacement/"
+        "https://www.macrumors.com/2026/12/07/homeview-ai-apps/",
+        "https://9to5mac.com/2026/12/07/apple-releases-macos-27-3-rc-heres-whats-coming/",
+        "https://9to5mac.com/2026/12/07/apple-releases-ipados-27-3-rc-plus-watchos-27-3-and-more/",
+        "https://www.macrumors.com/2026/12/07/apple-releases-watchos-27-3-rc/"
       ],
       "signals": {
         "outlets": [
@@ -66,143 +122,120 @@
       }
     },
     {
-      "rank": 4,
-      "title_vi": "Lộ diện dòng CPU Intel Raptor Lake Next Core 2000 cho máy bàn và laptop",
-      "summary_vi": "Dòng vi xử lý Raptor Lake Next mang tên Core 2000 sẽ giữ nguyên thông số và kiến trúc tương tự thế hệ hiện hành nhưng được gia cố để ngăn ngừa triệt để lỗi mất ổn định. Sản phẩm nhắm vào phân khúc máy tính bàn và laptop phổ thông.",
-      "hot_level": 3,
-      "hot_reason": "Rò rỉ dòng vi xử lý máy tính phổ thông khắc phục lỗi độ ổn định vốn được cộng đồng PC quan tâm",
-      "source": "Wccftech",
-      "url": "https://wccftech.com/intel-raptor-lake-next-core-2000-desktop-mobile-cpu-family-leak/",
-      "source_title": "Intel Raptor Lake Next “Core 2000” Desktop & Mobile CPU Family Leaks Out: Similar Specs, Same Architecture, Strengthened Against Instability",
-      "related_urls": [],
-      "signals": {
-        "outlets": [
-          "Wccftech"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 1.0
-      }
-    },
-    {
-      "rank": 5,
-      "title_vi": "SK hynix dừng sản xuất RAM LPDDR5X 24GB, ảnh hưởng tham vọng AI trên smartphone của Qualcomm",
-      "summary_vi": "Qualcomm từng kỳ vọng điện thoại có thể chạy các mô hình AI 100 tỷ tham số vào năm 2028. Tuy nhiên kế hoạch này gặp trở ngại lớn khi nhà sản xuất bộ nhớ SK hynix quyết định ngừng sản xuất mô-đun RAM LPDDR5X dung lượng 24GB.",
-      "hot_level": 3,
-      "hot_reason": "Biến động cung ứng RAM di động ảnh hưởng trực tiếp đến khả năng chạy AI của smartphone tương lai",
-      "source": "Wccftech",
-      "url": "https://wccftech.com/qualcomm-ceo-cristiano-amon-100b-llm-phones-2028-sk-hynix-halts-24gb-lpddr5x/",
-      "source_title": "Qualcomm CEO Cristiano Amon’s Dream Of Phones Running 100B LLMs By 2028 Just Hit A Massive Wall As SK hynix Halts 24GB LPDDR5X RAM Production",
-      "related_urls": [],
-      "signals": {
-        "outlets": [
-          "Wccftech"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 1.0
-      }
-    },
-    {
       "rank": 6,
-      "title_vi": "Lịch cập nhật ColorOS 17 trong tháng 12 cho thiết bị Oppo, OnePlus và Realme",
-      "summary_vi": "Tài khoản chính thức của ColorOS vừa công bố lịch trình nâng cấp phiên bản ColorOS 17 nền Android 17 trong tháng 12. Danh sách thiết bị bao gồm nhiều dòng máy thuộc Oppo, OnePlus và Realme.",
+      "title_vi": "Giao diện mới của Android Auto sắp ra mắt: Hỗ trợ tới 6 widget và cài đặt nhanh",
+      "summary_vi": "Bản thiết kế lại của Android Auto đã gần hoàn thiện với giao diện hỗ trợ tối đa 6 widget, bổ sung khu vực cài đặt nhanh và giao diện sáng màu cho tài xế.",
       "hot_level": 3,
-      "hot_reason": "Lịch nâng cấp hệ điều hành cho các thương hiệu điện thoại phổ biến tại thị trường Việt Nam",
-      "source": "GSMArena",
-      "url": "https://www.gsmarena.com/heres_the_coloros_17_december_rollout_schedule_for_oppo_oneplus_and_realme-news-75777.php",
-      "source_title": "Here's the ColorOS 17 December rollout schedule for Oppo, OnePlus, and Realme",
-      "related_urls": [],
+      "hot_reason": "Bản cập nhật giao diện Android Auto ảnh hưởng trực tiếp đến trải nghiệm của người dùng ô tô thông minh",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/07/android-auto-redesign-release-date-nears-preview/",
+      "source_title": "Android Auto redesign nears release: supports up to six widgets, quick settings, more [Gallery]",
+      "related_urls": [
+        "https://www.androidauthority.com/android-auto-redesign-ui-first-look-apk-teardown-3743306/"
+      ],
       "signals": {
         "outlets": [
-          "GSMArena"
+          "9to5Google",
+          "Android Authority"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 0.0
+        "score": 3.0
       }
     },
     {
       "rank": 7,
-      "title_vi": "Driver mã nguồn mở của GPU Nvidia trên Linux được chuyển hệ sang Windows",
-      "summary_vi": "Một bản fork của bộ driver Nvidia mã nguồn mở trên Linux đang được đưa lên hệ điều hành Windows dành cho máy bàn và nhu cầu chơi game. Bản driver này hứa hẹn tối ưu hiệu năng và mở khóa các tính năng từng bị giới hạn phần mềm.",
+      "title_vi": "Apple được dự đoán ra mắt 8 sản phẩm mới trong nửa đầu năm 2027",
+      "summary_vi": "Báo cáo từ chuyên gia phân tích cho biết Apple có thể tung ra loạt sản phẩm gồm iPhone 18e, iPhone 18 tiêu chuẩn, iPad cơ bản mới, MacBook Neo và MacBook Air nâng cấp vào nửa đầu năm 2027.",
       "hot_level": 3,
-      "hot_reason": "Thông tin kỹ thuật hấp dẫn cho người dùng GPU Nvidia trên Windows quan tâm đến hiệu năng",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations",
-      "source_title": "Windows is getting the open-source Nvidia GPU driver that unlocks huge performance gains and locked features in Linux",
-      "related_urls": [],
+      "hot_reason": "Lộ trình ra mắt thiết bị mới của Apple luôn là đề tài thu hút độc giả công nghệ",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/07/new-apple-products-launching-early-next-year/",
+      "source_title": "Apple to launch eight new products in the first half of 2027, report says",
+      "related_urls": [
+        "https://www.macrumors.com/2026/12/07/apples-first-new-products-of-2027-rumored/"
+      ],
       "signals": {
         "outlets": [
-          "Tom's Hardware"
+          "9to5Mac",
+          "MacRumors"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 1.0
+        "score": 3.0
       }
     },
     {
       "rank": 8,
-      "title_vi": "Smart TV Hisense bị phát hiện thu thập dấu vân tay nội dung màn hình mỗi 2,7 giây",
-      "summary_vi": "Nghiên cứu bảo mật phát hiện TV thông minh Hisense ghi lại mã âm thanh 72-bit mỗi 2,7 giây để nhận diện nội dung đang phát trên màn hình từ game PS5 đến Google TV. Dữ liệu này cùng mã định danh thiết bị vẫn được gửi về máy chủ quảng cáo ngay cả khi người dùng tắt tính năng cá nhân hóa.",
+      "title_vi": "Xbox cho phép đăng ký và đăng nhập nhanh bằng tài khoản Google hoặc Apple",
+      "summary_vi": "Microsoft đã bắt đầu triển khai tùy chọn đăng nhập bằng tài khoản Google hoặc Apple cho Xbox và Minecraft, giúp người dùng không bắt buộc phải tạo tài khoản Microsoft riêng và rút ngắn một nửa thời gian tạo hồ sơ.",
       "hot_level": 3,
-      "hot_reason": "Nguy cơ rò rỉ quyền riêng tư và theo dõi dữ liệu trên thiết bị gia dụng phổ biến",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/service-providers/tv-providers/researcher-exposes-how-hisense-smart-tvs-fingerprint-what-you-watch-every-2-7-seconds-from-ps5-games-to-google-tv-even-with-personalized-ads-disabled-units-send-72-bit-audio-codes-and-permanent-device-ids-to-nexxen",
-      "source_title": "Researcher exposes how Hisense smart TVs fingerprint what you watch every 2.7 seconds, from PS5 games to Google TV",
-      "related_urls": [],
+      "hot_reason": "Thay đổi tiện lợi lớn trong cách quản lý tài khoản giải trí của Microsoft",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/1051349/xbox-account-google-apple-support-sign-in",
+      "source_title": "Xbox now lets you sign in with a Google or Apple account",
+      "related_urls": [
+        "https://www.neowin.net/news/xbox-drops-microsoft-only-sign-ups-adds-apple-and-google-login-options/?utm_source=rss",
+        "https://www.windowscentral.com/gaming/xbox/xbox-finally-lets-you-sign-up-with-google-or-apple-cutting-account-creation-time-in-half"
+      ],
       "signals": {
         "outlets": [
-          "Tom's Hardware"
+          "Neowin",
+          "The Verge",
+          "Windows Central"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 1.0
+        "score": 5.0
       }
     },
     {
       "rank": 9,
-      "title_vi": "Công nghệ radar đeo tay biến cẳng tay thành bàn di chuột cảm ứng lực",
-      "summary_vi": "Thiết bị mang tên EpiPad sử dụng radar sóng milimet kích thước chỉ 4-5mm gắn trên viền đồng hồ để biến cẳng tay thành bàn rê cảm ứng. Hệ thống đạt độ chính xác cử chỉ trên 92% nhờ sự hỗ trợ của thuật toán AI.",
+      "title_vi": "LG Energy Solution khôi phục một phần sản xuất sau vụ tấn công mạng",
+      "summary_vi": "Nhà sản xuất pin hàng đầu LG Energy Solution đã tái khởi động 7 trong tổng số 15 cơ sở chế tạo sau khi một đợt tấn công mạng làm đình trệ chuỗi sản xuất pin trên toàn cầu.",
       "hot_level": 3,
-      "hot_reason": "Đột phá giao thức điều khiển mới lạ trên thiết bị đeo thông minh",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/peripherals/wearable-tech/wrist-mounted-radar-turns-your-forearm-into-a-multi-finger-force-sensitive-trackpad-millimeter-wave-radar-fits-in-a-4-to-5mm-watch-bezel-achieves-over-92-percent-gesture-accuracy-after-a-4-minute-ai-calibration",
-      "source_title": "Wrist-mounted radar turns your forearm into a multi-finger, force-sensitive trackpad",
-      "related_urls": [],
+      "hot_reason": "Sự cố an ninh mạng tác động trực tiếp tới chuỗi cung ứng pin thiết bị và xe điện toàn cầu",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
+      "source_title": "LG’s battery business resumes partial production after cyberattack",
+      "related_urls": [
+        "https://www.androidauthority.com/lg-cyberattack-3743402/"
+      ],
       "signals": {
         "outlets": [
-          "Tom's Hardware"
+          "Android Authority",
+          "TechCrunch"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 1.0
+        "score": 3.0
       }
     },
     {
       "rank": 10,
-      "title_vi": "Trên tay Xiaomi Clip: Tai nghe dạng kẹp thời trang giá 150 Euro",
-      "summary_vi": "Xiaomi chính thức giới thiệu mẫu tai nghe dạng kẹp Xiaomi Clip với mức giá khoảng 150 Euro. Thiết bị sở hữu thiết kế mở thời trang với bốn tùy chọn màu sắc gồm đen, vàng cát, trắng ngọc trai và xám.",
+      "title_vi": "Samsung Galaxy A18 5G rò rỉ: Chuyển sang dùng chip Snapdragon thay vì Exynos",
+      "summary_vi": "Các thông tin rò rỉ mới nhất cho thấy smartphone tầm trung Galaxy A18 5G sắp ra mắt có thể từ bỏ vi xử lý Exynos để chuyển sang dùng chip Snapdragon của Qualcomm cùng 3 phiên bản màu sắc quen thuộc.",
       "hot_level": 3,
-      "hot_reason": "Mẫu tai nghe kẹp mới từ Xiaomi, thương hiệu rất được chú ý tại Việt Nam",
-      "source": "GSMArena",
-      "url": "https://www.gsmarena.com/xiaomi_clip_handson-news-75762.php",
-      "source_title": "Xiaomi Clip unboxing and hands-on",
-      "related_urls": [],
+      "hot_reason": "Dòng máy Galaxy A bán rất chạy tại thị trường Việt Nam và việc đổi sang chip Snapdragon luôn được người dùng quan tâm",
+      "source": "Android Authority",
+      "url": "https://www.androidauthority.com/galaxy-a18-5g-xcover-fr-leak-3743422/",
+      "source_title": "Galaxy A18 5G leak suggests Samsung could break up with Exynos, switch to Snapdragon",
+      "related_urls": [
+        "https://www.gsmarena.com/samsung_galaxy_a18_5g_to_launch_in_three_familiar_colors-news-75788.php"
+      ],
       "signals": {
         "outlets": [
+          "Android Authority",
           "GSMArena"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 0.0
+        "score": 3.0
       }
     }
   ]
