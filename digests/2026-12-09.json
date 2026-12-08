@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T04:53:46.106917+07:00",
+  "items": [
+    {
+      "rank": 1,
+      "title_vi": "Google ra mắt mô hình tạo ảnh Nano Banana 3 hỗ trợ tách lớp và nền trong suốt",
+      "summary_vi": "Google chính thức giới thiệu mô hình tạo ảnh Nano Banana 3 tích hợp sâu vào hệ sinh thái Gemini. Mô hình mang lại khả năng kiểm soát chi tiết, hỗ trợ tạo ảnh nền trong suốt, tách lớp và nâng cấp độ phân giải lên 8K.",
+      "hot_level": 5,
+      "hot_reason": "Sự kiện AI tạo ảnh lớn từ Google được hàng loạt trang công nghệ hàng đầu đưa tin và đạt lượng thảo luận rất cao.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+      "source_title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+      "related_urls": [
+        "https://9to5google.com/2026/12/08/nano-banana-3-launch/",
+        "https://www.androidauthority.com/google-gemini-nano-banana-3-3743990/",
+        "https://9to5google.com/2026/12/08/nano-banana-3-launch/",
+        "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Google",
+          "9to5Mac",
+          "Android Authority",
+          "Ars Technica",
+          "TechCrunch"
+        ],
+        "techmeme": false,
+        "hn_points": 677,
+        "trends": [],
+        "score": 13.0
+      }
+    },
+    {
+      "rank": 2,
+      "title_vi": "Apple phát triển màn hình thông minh HomeView dạng robot có cánh tay di động",
+      "summary_vi": "Apple đạt bước tiến mới trong việc phát triển phiên bản HomeView gắn cánh tay robot và hướng tới ra mắt vào năm 2027. Sản phẩm dự kiến có thể được hé lộ sớm nhất tại sự kiện WWDC vào tháng 6.",
+      "hot_level": 4,
+      "hot_reason": "Dự án phần cứng nhà thông minh dạng robot mới mẻ của Apple thu hút sự chú ý lớn từ truyền thông.",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/08/report-apple-makes-progress-on-robotic-homeview-eyes-2027-launch/",
+      "source_title": "Report: Apple makes progress on robotic HomeView, eyes 2027 launch",
+      "related_urls": [
+        "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+        "https://www.macrumors.com/2026/12/08/robot-homeview-2027-launch/"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Mac",
+          "MacRumors",
+          "The Verge"
+        ],
+        "techmeme": true,
+        "hn_points": 0,
+        "trends": [],
+        "score": 8.0
+      }
+    },
+    {
+      "rank": 3,
+      "title_vi": "Samsung lộ diện tính năng tương tự Dynamic Island trên giao diện One UI 9.5",
+      "summary_vi": "Một đoạn video rò rỉ trên tay cho thấy Samsung đang thử nghiệm tính năng thông báo trực tiếp mới trên One UI 9.5. Giao diện này hoạt động và hiển thị rất giống với Dynamic Island của Apple.",
+      "hot_level": 4,
+      "hot_reason": "Tính năng giao diện One UI mới của Samsung rất được cộng đồng người dùng Android tại Việt Nam quan tâm.",
+      "source": "9to5Mac",
+      "url": "https://9to5google.com/2026/12/08/samsungs-dynamic-island-clone-gets-a-hands-on-leak-video/",
+      "source_title": "Samsung’s Dynamic Island clone gets a hands-on leak [Video]",
+      "related_urls": [
+        "https://www.gsmarena.com/heres_a_look_at_samsungs_upcoming_dynamic_island-news-75807.php"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Google",
+          "9to5Mac",
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 5.0
+      }
+    },
+    {
+      "rank": 4,
+      "title_vi": "Microsoft đại tu Windows 11 giúp laptop thức dậy tức thì và tiết kiệm pin",
+      "summary_vi": "Microsoft xác nhận thay đổi lớn trong cơ chế hoạt động khi gập máy của Windows 11. Cải tiến này giúp laptop đánh thức nhanh hơn và giải quyết triệt để tình trạng sụt pin không mong muốn ở chế độ ngủ.",
+      "hot_level": 4,
+      "hot_reason": "Giải quyết lỗi gây phiền toái kinh niên trên laptop Windows 11, ảnh hưởng trực tiếp đến trải nghiệm đa số người dùng.",
+      "source": "Windows Central",
+      "url": "https://www.windowscentral.com/microsoft/windows-11/your-windows-11-laptop-now-wakes-instantly-from-sleep-when-its-supposed-to-microsoft-confirms-major-changes-to-modern-standby-and-hibernation-after-admitting-adaptive-hibernate-didnt-work-well",
+      "source_title": "Microsoft confirms major Windows 11 changes that should improve sleep and instant wake",
+      "related_urls": [
+        "https://www.pcworld.com/article/3308912/microsoft-finally-admits-windows-bloat-has-been-costing-you-money.html",
+        "https://wccftech.com/microsoft-finally-makes-windows-11-laptops-wake-up-faster-from-sleep-without-unnecessarily-draining-their-batteries/"
+      ],
+      "signals": {
+        "outlets": [
+          "PCWorld",
+          "Wccftech",
+          "Windows Central"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 5.0
+      }
+    },
+    {
+      "rank": 5,
+      "title_vi": "Anthropic chặn người dùng dùng Claude để nghiên cứu phá mã hóa mạng",
+      "summary_vi": "Anthropic cập nhật chính sách sử dụng nhằm ngăn chặn mô hình AI Claude hỗ trợ phát triển các phương thức bẻ khóa mật mã. Động thái này nhằm bảo vệ hạ tầng bảo mật cốt lõi của Internet trước các bước tiến nhanh của AI.",
+      "hot_level": 3,
+      "hot_reason": "Chính sách an toàn bảo mật mới liên quan đến các mô hình AI Claude lớn từ Anthropic.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "source_title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "related_urls": [
+        "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+      ],
+      "signals": {
+        "outlets": [
+          "TechCrunch",
+          "The Verge"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 6,
+      "title_vi": "Intel Core Ultra 9 4950K lộ diện Geekbench với NPU cực mạnh",
+      "summary_vi": "Vi xử lý Nova Lake cao cấp Core Ultra 9 4950K gồm 28 nhân vừa xuất hiện trên Geekbench AI khi thử nghiệm cùng bo mạch chủ Z990. Điểm số cho thấy bộ xử lý NPU tích hợp cho tốc độ xử lý nhanh hơn gấp nhiều lần so với thế hệ Arrow Lake.",
+      "hot_level": 3,
+      "hot_reason": "Rò rỉ thông số và hiệu năng NPU của vi xử lý máy tính để bàn thế hệ mới từ Intel.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/cpus/intel-core-ultra-9-4950k-shows-off-its-large-npu-in-geekbench-ai-leak-28-core-nova-lake-cpu-surfaces-in-benchmark-rankings-ahead-of-release",
+      "source_title": "Intel Core Ultra 9 4950K shows off its large NPU in Geekbench AI leak",
+      "related_urls": [
+        "https://wccftech.com/intel-core-ultra-9-4950k-with-28-cores-spotted-at-geekbench/"
+      ],
+      "signals": {
+        "outlets": [
+          "Tom's Hardware",
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 7,
+      "title_vi": "Google chính thức ngừng hỗ trợ phần mềm cho Pixel 6 và Pixel 6 Pro",
+      "summary_vi": "Google đã chính thức dừng chu kỳ cập nhật phần mềm định kỳ cho dòng Pixel 6 và Pixel 6 Pro. Đây là thế hệ flagship đầu tiên trang bị chip tự thiết kế Tensor sau hơn 5 năm ra mắt.",
+      "hot_level": 3,
+      "hot_reason": "Dòng smartphone đánh dấu kỷ nguyên chip Tensor của Google chính thức dừng hỗ trợ cập nhật.",
+      "source": "Android Authority",
+      "url": "https://www.androidauthority.com/google-pixel-6-pro-end-of-software-support-3743885/",
+      "source_title": "Google officially ends software support for the Pixel 6 and Pixel 6 Pro",
+      "related_urls": [
+        "https://9to5google.com/2026/12/08/pixel-watch-2-heart-rate-detection-bug/",
+        "https://9to5google.com/2026/12/07/google-pixel-6-updates-end/"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Google",
+          "Android Authority"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 8,
+      "title_vi": "Samsung đặt kỳ vọng lớn vào mẫu gập Galaxy Z Fold 9 màn hình rộng năm 2027",
+      "summary_vi": "Báo cáo từ chuỗi cung ứng Hàn Quốc cho biết Samsung sẽ tập trung đẩy mạnh mẫu Galaxy Z Fold 9 với thiết kế màn hình rộng dạng hộ chiếu trong năm 2027. Hãng đặt mục tiêu sản lượng đầy tham vọng cho dòng thiết bị này.",
+      "hot_level": 3,
+      "hot_reason": "Định hướng thiết kế và chiến lược sản phẩm smartphone màn hình gập thế hệ mới của Samsung.",
+      "source": "Android Authority",
+      "url": "https://www.androidauthority.com/samsung-galaxy-z-fold-9-trifold-2-production-plans-3743967/",
+      "source_title": "Samsung expects the wide Galaxy Z Fold 9 to be its most popular foldable in 2027",
+      "related_urls": [
+        "https://9to5google.com/2026/12/08/samsung-galaxy-2027-plans-report/"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Google",
+          "Android Authority"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 9,
+      "title_vi": "Nothing ra mắt tai nghe Ear note tích hợp ghi âm và ghi chú AI giá 199 USD",
+      "summary_vi": "Nothing giới thiệu Ear note kết hợp giữa tai nghe chất lượng cao và thiết bị ghi âm AI dạng cài áo. Sản phẩm có giá khởi điểm 199 USD và tặng kèm một năm sử dụng dịch vụ chép lời không giới hạn.",
+      "hot_level": 3,
+      "hot_reason": "Sản phẩm phần cứng âm thanh tích hợp AI độc đáo đến từ thương hiệu công nghệ thời thượng Nothing.",
+      "source": "Android Authority",
+      "url": "https://www.androidauthority.com/nothing-ear-note-launch-3744085/",
+      "source_title": "Nothing announces its Ear note AI note-taking earbuds for $199",
+      "related_urls": [
+        "https://9to5google.com/2026/12/08/nothing-ear-note-and-essential-pair-high-quality-earbuds-with-an-ai-pin-like-device-starts-at-199/"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Google",
+          "Android Authority"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 10,
+      "title_vi": "Bản thử nghiệm iPadOS 27.3 bổ sung lối tắt Visual Intelligence cho Apple Pencil",
+      "summary_vi": "Phiên bản iPadOS 27.3 Release Candidate vừa bổ sung tính năng mới cho bút Apple Pencil. Người dùng có thể chạm hai lần vào thân bút để kích hoạt tính năng Visual Intelligence và tra cứu nội dung trên màn hình thông qua Siri.",
+      "hot_level": 3,
+      "hot_reason": "Tính năng mới liên kết trực tiếp giữa bút Apple Pencil và trí tuệ nhân tạo trên iPadOS.",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/07/ipados-27-3-visual-intelligence/",
+      "source_title": "iPadOS 27.3 Adds Apple Pencil Shortcut for Visual Intelligence",
+      "related_urls": [
+        "https://9to5mac.com/2026/12/08/ipados-27-3-adds-powerful-new-reason-to-use-an-apple-pencil/"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Mac",
+          "MacRumors"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    }
+  ]
+}
