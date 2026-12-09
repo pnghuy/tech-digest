@@ -1,102 +1,25 @@
 {
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T04:53:46.106917+07:00",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T04:54:01.152907+07:00",
   "items": [
     {
       "rank": 1,
-      "title_vi": "Google ra mắt mô hình tạo ảnh Nano Banana 3 hỗ trợ tách lớp và nền trong suốt",
-      "summary_vi": "Google chính thức giới thiệu mô hình tạo ảnh Nano Banana 3 tích hợp sâu vào hệ sinh thái Gemini. Mô hình mang lại khả năng kiểm soát chi tiết, hỗ trợ tạo ảnh nền trong suốt, tách lớp và nâng cấp độ phân giải lên 8K.",
+      "title_vi": "GTA 6 chính thức chơi được qua Xbox Cloud Gaming trên TV Samsung không cần máy console",
+      "summary_vi": "Samsung và Microsoft công bố hợp tác đưa siêu phẩm Grand Theft Auto VI lên một số mẫu Smart TV Samsung thông qua dịch vụ Xbox Cloud Gaming trong ứng dụng Samsung Gaming Hub. Người dùng có thể trải nghiệm tựa game đình đám này trực tiếp trên TV mà không cần sở hữu máy chơi game console.",
       "hot_level": 5,
-      "hot_reason": "Sự kiện AI tạo ảnh lớn từ Google được hàng loạt trang công nghệ hàng đầu đưa tin và đạt lượng thảo luận rất cao.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-      "source_title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
-      "related_urls": [
-        "https://9to5google.com/2026/12/08/nano-banana-3-launch/",
-        "https://www.androidauthority.com/google-gemini-nano-banana-3-3743990/",
-        "https://9to5google.com/2026/12/08/nano-banana-3-launch/",
-        "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
-      ],
-      "signals": {
-        "outlets": [
-          "9to5Google",
-          "9to5Mac",
-          "Android Authority",
-          "Ars Technica",
-          "TechCrunch"
-        ],
-        "techmeme": false,
-        "hn_points": 677,
-        "trends": [],
-        "score": 13.0
-      }
-    },
-    {
-      "rank": 2,
-      "title_vi": "Apple phát triển màn hình thông minh HomeView dạng robot có cánh tay di động",
-      "summary_vi": "Apple đạt bước tiến mới trong việc phát triển phiên bản HomeView gắn cánh tay robot và hướng tới ra mắt vào năm 2027. Sản phẩm dự kiến có thể được hé lộ sớm nhất tại sự kiện WWDC vào tháng 6.",
-      "hot_level": 4,
-      "hot_reason": "Dự án phần cứng nhà thông minh dạng robot mới mẻ của Apple thu hút sự chú ý lớn từ truyền thông.",
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/08/report-apple-makes-progress-on-robotic-homeview-eyes-2027-launch/",
-      "source_title": "Report: Apple makes progress on robotic HomeView, eyes 2027 launch",
-      "related_urls": [
-        "https://www.theverge.com/tech/1052352/apple-robot-homeview",
-        "https://www.macrumors.com/2026/12/08/robot-homeview-2027-launch/"
-      ],
-      "signals": {
-        "outlets": [
-          "9to5Mac",
-          "MacRumors",
-          "The Verge"
-        ],
-        "techmeme": true,
-        "hn_points": 0,
-        "trends": [],
-        "score": 8.0
-      }
-    },
-    {
-      "rank": 3,
-      "title_vi": "Samsung lộ diện tính năng tương tự Dynamic Island trên giao diện One UI 9.5",
-      "summary_vi": "Một đoạn video rò rỉ trên tay cho thấy Samsung đang thử nghiệm tính năng thông báo trực tiếp mới trên One UI 9.5. Giao diện này hoạt động và hiển thị rất giống với Dynamic Island của Apple.",
-      "hot_level": 4,
-      "hot_reason": "Tính năng giao diện One UI mới của Samsung rất được cộng đồng người dùng Android tại Việt Nam quan tâm.",
-      "source": "9to5Mac",
-      "url": "https://9to5google.com/2026/12/08/samsungs-dynamic-island-clone-gets-a-hands-on-leak-video/",
-      "source_title": "Samsung’s Dynamic Island clone gets a hands-on leak [Video]",
-      "related_urls": [
-        "https://www.gsmarena.com/heres_a_look_at_samsungs_upcoming_dynamic_island-news-75807.php"
-      ],
-      "signals": {
-        "outlets": [
-          "9to5Google",
-          "9to5Mac",
-          "GSMArena"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 5.0
-      }
-    },
-    {
-      "rank": 4,
-      "title_vi": "Microsoft đại tu Windows 11 giúp laptop thức dậy tức thì và tiết kiệm pin",
-      "summary_vi": "Microsoft xác nhận thay đổi lớn trong cơ chế hoạt động khi gập máy của Windows 11. Cải tiến này giúp laptop đánh thức nhanh hơn và giải quyết triệt để tình trạng sụt pin không mong muốn ở chế độ ngủ.",
-      "hot_level": 4,
-      "hot_reason": "Giải quyết lỗi gây phiền toái kinh niên trên laptop Windows 11, ảnh hưởng trực tiếp đến trải nghiệm đa số người dùng.",
+      "hot_reason": "Sự kiện bom tấn kết hợp giữa tựa game được mong chờ nhất GTA 6 với TV Samsung qua nền tảng đám mây thu hút sự chú ý cực lớn của cộng đồng công nghệ và game thủ.",
       "source": "Windows Central",
-      "url": "https://www.windowscentral.com/microsoft/windows-11/your-windows-11-laptop-now-wakes-instantly-from-sleep-when-its-supposed-to-microsoft-confirms-major-changes-to-modern-standby-and-hibernation-after-admitting-adaptive-hibernate-didnt-work-well",
-      "source_title": "Microsoft confirms major Windows 11 changes that should improve sleep and instant wake",
+      "url": "https://www.windowscentral.com/gaming/xbox/gta-6-is-live-with-xbox-cloud-gaming-on-samsung-tvs-no-console-required",
+      "source_title": "'GTA 6' is live with Xbox Cloud Gaming on \"select\" Samsung TVs — no console required",
       "related_urls": [
-        "https://www.pcworld.com/article/3308912/microsoft-finally-admits-windows-bloat-has-been-costing-you-money.html",
-        "https://wccftech.com/microsoft-finally-makes-windows-11-laptops-wake-up-faster-from-sleep-without-unnecessarily-draining-their-batteries/"
+        "https://www.gsmarena.com/gta_vi_comes_to_samsung_smart_tvs_via_xbox_cloud_gaming-news-75831.php",
+        "https://www.windowscentral.com/gaming/xbox/its-not-just-gta-6-from-rockstar-on-xbox-cloud-gaming-anymore-gta-5-red-dead-redemption-2-and-more-join-the-party",
+        "https://www.neowin.net/news/you-can-now-play-gta-6-on-samsung-smart-tvs-without-a-console-heres-how/?utm_source=rss"
       ],
       "signals": {
         "outlets": [
-          "PCWorld",
-          "Wccftech",
+          "GSMArena",
+          "Neowin",
           "Windows Central"
         ],
         "techmeme": false,
@@ -106,21 +29,87 @@
       }
     },
     {
-      "rank": 5,
-      "title_vi": "Anthropic chặn người dùng dùng Claude để nghiên cứu phá mã hóa mạng",
-      "summary_vi": "Anthropic cập nhật chính sách sử dụng nhằm ngăn chặn mô hình AI Claude hỗ trợ phát triển các phương thức bẻ khóa mật mã. Động thái này nhằm bảo vệ hạ tầng bảo mật cốt lõi của Internet trước các bước tiến nhanh của AI.",
-      "hot_level": 3,
-      "hot_reason": "Chính sách an toàn bảo mật mới liên quan đến các mô hình AI Claude lớn từ Anthropic.",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-      "source_title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "rank": 2,
+      "title_vi": "Kodak hồi sinh cuộn phim microfilm 100 năm tuổi nhằm bảo vệ dữ liệu trước các cuộc tấn công AI",
+      "summary_vi": "Kodak công bố đưa trở lại quy trình sản xuất các sản phẩm phim microfilm dạng analog với tuổi thọ lên tới 500 năm. Động thái này nhằm cung cấp giải pháp sao lưu bền vững cho cơ quan chính phủ, trường đại học và thư viện trước nguy cơ tấn công mạng AI và mất mát dữ liệu số.",
+      "hot_level": 4,
+      "hot_reason": "Tin tức độc lạ xuất hiện trên Techmeme và đạt lượng tương tác thảo luận rất cao trên Hacker News.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/kodak-brings-back-100-year-old-microfilm-to-preserve-records-from-ai-cyberattacks-new-products-will-provide-centuries-of-record-keeping-for-government-agencies-universities-and-libraries",
+      "source_title": "Kodak bringing back 100-year-old microfilm to preserve records from AI cyberattacks",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "Tom's Hardware"
+        ],
+        "techmeme": true,
+        "hn_points": 464,
+        "trends": [],
+        "score": 8.0
+      }
+    },
+    {
+      "rank": 3,
+      "title_vi": "YouTube hỗ trợ tải lên và phát video 3D không gian quay từ iPhone và Apple Vision Pro",
+      "summary_vi": "Google cập nhật nền tảng YouTube để hỗ trợ phát định dạng video 3D không gian được ghi lại trực tiếp bằng iPhone và kính Apple Vision Pro. Tính năng mới đáp ứng nhu cầu chia sẻ nội dung thực tế ảo của cộng đồng người dùng hệ sinh thái Apple.",
+      "hot_level": 4,
+      "hot_reason": "Tính năng mới trên nền tảng video lớn nhất thế giới kết hợp hỗ trợ trực tiếp thiết bị Apple rất được người dùng Việt Nam quan tâm.",
+      "source": "9to5Mac",
+      "url": "https://9to5google.com/2026/12/09/youtube-3d-video-iphone-apple-vision-pro/",
+      "source_title": "YouTube adds support for 3D video recorded by iPhone, Apple Vision Pro, more",
       "related_urls": [
-        "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+        "https://www.androidauthority.com/youtube-iphone-apple-vision-pro-spatial-video-support-3744535/"
       ],
       "signals": {
         "outlets": [
-          "TechCrunch",
-          "The Verge"
+          "9to5Google",
+          "9to5Mac",
+          "Android Authority"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 5.0
+      }
+    },
+    {
+      "rank": 4,
+      "title_vi": "Bản cập nhật lớn cuối năm 2026 của Windows 11 mang đến tìm kiếm nhanh hơn và hộp thoại Run mới",
+      "summary_vi": "Microsoft phát hành bản cập nhật tích luỹ KB5135566 cho Windows 11 giúp tăng tốc độ tìm kiếm hệ thống và hiện đại hoá giao diện hộp thoại Run. Bản vá cuối năm này đồng thời giải quyết hơn 1.300 lỗ hổng bảo mật trên toàn bộ dải sản phẩm của hãng.",
+      "hot_level": 4,
+      "hot_reason": "Bản cập nhật hệ điều hành Windows 11 định kỳ kèm nhiều thay đổi tính năng trực tiếp ảnh hưởng đến đông đảo người dùng PC.",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/windows-11s-final-major-update-of-2026-brings-faster-search-a-modernized-run-dialog-over-1300-security-vulnerabilities-addressed-across-microsoft-products/",
+      "source_title": "Windows 11’s Final Major Update Of 2026 Brings Faster Search, A Modernized Run Dialog & Over 1,300 Security Vulnerabilities Addressed Across Microsoft Products",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [
+          "microsoft (US, ~5,000 lượt tìm)"
+        ],
+        "score": 4.7
+      }
+    },
+    {
+      "rank": 5,
+      "title_vi": "Nothing Phone (3) hỗ trợ chia sẻ AirDrop với thiết bị Apple thông qua Google Quick Share",
+      "summary_vi": "Nothing Phone (3) trở thành mẫu smartphone Android tiếp theo bổ sung khả năng tương thích và chia sẻ tập tin trực tiếp với Apple AirDrop nhờ tính năng Google Quick Share tích hợp. Bản cập nhật này hiện được triển khai riêng cho dòng Phone (3).",
+      "hot_level": 4,
+      "hot_reason": "Cầu nối chia sẻ dữ liệu giữa Android và hệ sinh thái Apple luôn là chủ đề cực kỳ nóng với người dùng smartphone.",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/09/nothing-phone-3-airdrop-quick-share-update/",
+      "source_title": "Nothing Phone (3) is the latest Android phone to get AirDrop support",
+      "related_urls": [
+        "https://www.androidauthority.com/nothing-phone-3-quick-share-airdrop-support-3744616/"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Google",
+          "Android Authority"
         ],
         "techmeme": false,
         "hn_points": 0,
@@ -130,108 +119,15 @@
     },
     {
       "rank": 6,
-      "title_vi": "Intel Core Ultra 9 4950K lộ diện Geekbench với NPU cực mạnh",
-      "summary_vi": "Vi xử lý Nova Lake cao cấp Core Ultra 9 4950K gồm 28 nhân vừa xuất hiện trên Geekbench AI khi thử nghiệm cùng bo mạch chủ Z990. Điểm số cho thấy bộ xử lý NPU tích hợp cho tốc độ xử lý nhanh hơn gấp nhiều lần so với thế hệ Arrow Lake.",
-      "hot_level": 3,
-      "hot_reason": "Rò rỉ thông số và hiệu năng NPU của vi xử lý máy tính để bàn thế hệ mới từ Intel.",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/pc-components/cpus/intel-core-ultra-9-4950k-shows-off-its-large-npu-in-geekbench-ai-leak-28-core-nova-lake-cpu-surfaces-in-benchmark-rankings-ahead-of-release",
-      "source_title": "Intel Core Ultra 9 4950K shows off its large NPU in Geekbench AI leak",
-      "related_urls": [
-        "https://wccftech.com/intel-core-ultra-9-4950k-with-28-cores-spotted-at-geekbench/"
-      ],
-      "signals": {
-        "outlets": [
-          "Tom's Hardware",
-          "Wccftech"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 3.0
-      }
-    },
-    {
-      "rank": 7,
-      "title_vi": "Google chính thức ngừng hỗ trợ phần mềm cho Pixel 6 và Pixel 6 Pro",
-      "summary_vi": "Google đã chính thức dừng chu kỳ cập nhật phần mềm định kỳ cho dòng Pixel 6 và Pixel 6 Pro. Đây là thế hệ flagship đầu tiên trang bị chip tự thiết kế Tensor sau hơn 5 năm ra mắt.",
-      "hot_level": 3,
-      "hot_reason": "Dòng smartphone đánh dấu kỷ nguyên chip Tensor của Google chính thức dừng hỗ trợ cập nhật.",
-      "source": "Android Authority",
-      "url": "https://www.androidauthority.com/google-pixel-6-pro-end-of-software-support-3743885/",
-      "source_title": "Google officially ends software support for the Pixel 6 and Pixel 6 Pro",
-      "related_urls": [
-        "https://9to5google.com/2026/12/08/pixel-watch-2-heart-rate-detection-bug/",
-        "https://9to5google.com/2026/12/07/google-pixel-6-updates-end/"
-      ],
-      "signals": {
-        "outlets": [
-          "9to5Google",
-          "Android Authority"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 3.0
-      }
-    },
-    {
-      "rank": 8,
-      "title_vi": "Samsung đặt kỳ vọng lớn vào mẫu gập Galaxy Z Fold 9 màn hình rộng năm 2027",
-      "summary_vi": "Báo cáo từ chuỗi cung ứng Hàn Quốc cho biết Samsung sẽ tập trung đẩy mạnh mẫu Galaxy Z Fold 9 với thiết kế màn hình rộng dạng hộ chiếu trong năm 2027. Hãng đặt mục tiêu sản lượng đầy tham vọng cho dòng thiết bị này.",
-      "hot_level": 3,
-      "hot_reason": "Định hướng thiết kế và chiến lược sản phẩm smartphone màn hình gập thế hệ mới của Samsung.",
-      "source": "Android Authority",
-      "url": "https://www.androidauthority.com/samsung-galaxy-z-fold-9-trifold-2-production-plans-3743967/",
-      "source_title": "Samsung expects the wide Galaxy Z Fold 9 to be its most popular foldable in 2027",
-      "related_urls": [
-        "https://9to5google.com/2026/12/08/samsung-galaxy-2027-plans-report/"
-      ],
-      "signals": {
-        "outlets": [
-          "9to5Google",
-          "Android Authority"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 3.0
-      }
-    },
-    {
-      "rank": 9,
-      "title_vi": "Nothing ra mắt tai nghe Ear note tích hợp ghi âm và ghi chú AI giá 199 USD",
-      "summary_vi": "Nothing giới thiệu Ear note kết hợp giữa tai nghe chất lượng cao và thiết bị ghi âm AI dạng cài áo. Sản phẩm có giá khởi điểm 199 USD và tặng kèm một năm sử dụng dịch vụ chép lời không giới hạn.",
-      "hot_level": 3,
-      "hot_reason": "Sản phẩm phần cứng âm thanh tích hợp AI độc đáo đến từ thương hiệu công nghệ thời thượng Nothing.",
-      "source": "Android Authority",
-      "url": "https://www.androidauthority.com/nothing-ear-note-launch-3744085/",
-      "source_title": "Nothing announces its Ear note AI note-taking earbuds for $199",
-      "related_urls": [
-        "https://9to5google.com/2026/12/08/nothing-ear-note-and-essential-pair-high-quality-earbuds-with-an-ai-pin-like-device-starts-at-199/"
-      ],
-      "signals": {
-        "outlets": [
-          "9to5Google",
-          "Android Authority"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 3.0
-      }
-    },
-    {
-      "rank": 10,
-      "title_vi": "Bản thử nghiệm iPadOS 27.3 bổ sung lối tắt Visual Intelligence cho Apple Pencil",
-      "summary_vi": "Phiên bản iPadOS 27.3 Release Candidate vừa bổ sung tính năng mới cho bút Apple Pencil. Người dùng có thể chạm hai lần vào thân bút để kích hoạt tính năng Visual Intelligence và tra cứu nội dung trên màn hình thông qua Siri.",
-      "hot_level": 3,
-      "hot_reason": "Tính năng mới liên kết trực tiếp giữa bút Apple Pencil và trí tuệ nhân tạo trên iPadOS.",
+      "title_vi": "ChatGPT và Google Gemini dẫn đầu bảng xếp hạng ứng dụng iPhone tải nhiều nhất năm 2026",
+      "summary_vi": "Apple công bố danh sách các ứng dụng được tải về nhiều nhất trên iPhone tại Mỹ trong năm 2026, ghi nhận sự thống trị hoàn toàn của các công cụ AI. ChatGPT giành vị trí quán quân, theo sát ngay phía sau là Google Gemini cùng các nền tảng mạng xã hội quen thuộc.",
+      "hot_level": 4,
+      "hot_reason": "Báo cáo thường niên từ App Store phản ánh rõ nét xu hướng bùng nổ của các ứng dụng trí tuệ nhân tạo trên thiết bị di động.",
       "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/12/07/ipados-27-3-visual-intelligence/",
-      "source_title": "iPadOS 27.3 Adds Apple Pencil Shortcut for Visual Intelligence",
+      "url": "https://www.macrumors.com/2026/12/09/most-downloaded-iphone-apps-2026/",
+      "source_title": "The Most Downloaded iPhone Apps and Games of 2026",
       "related_urls": [
-        "https://9to5mac.com/2026/12/08/ipados-27-3-adds-powerful-new-reason-to-use-an-apple-pencil/"
+        "https://9to5mac.com/2026/12/09/apple-reveals-this-years-most-downloaded-apps-for-iphone-and-ipad/"
       ],
       "signals": {
         "outlets": [
@@ -242,6 +138,92 @@
         "hn_points": 0,
         "trends": [],
         "score": 3.0
+      }
+    },
+    {
+      "rank": 7,
+      "title_vi": "OnePlus ra mắt tablet Pad Go 2r với màn hình 12,6 inch và pin khủng 11.000 mAh",
+      "summary_vi": "OnePlus chính thức trình làng máy tính bảng Pad Go 2r sở hữu màn hình 12,6 inch với tốc độ làm tươi 90Hz đi kèm bút cảm ứng tặng kèm và viên pin dung lượng 11.000 mAh. Thiết bị xuất xưởng cài sẵn nền tảng ColorOS 17 dựa trên Android 17.",
+      "hot_level": 4,
+      "hot_reason": "Sản phẩm phần cứng mới ra mắt từ thương hiệu phổ biến tại Việt Nam với cấu hình pin và màn hình nổi bật.",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/oneplus_pad_go_2r_launches_with_126inch_90hz_display_bundled_stylus_and_11000mah_battery-news-75828.php",
+      "source_title": "OnePlus Pad Go 2r launches with 12.6-inch 90Hz display, bundled stylus and 11,000mAh battery",
+      "related_urls": [
+        "https://www.androidauthority.com/oneplus-pad-go-2r-launch-3744055/"
+      ],
+      "signals": {
+        "outlets": [
+          "Android Authority",
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 8,
+      "title_vi": "Mozilla mang VPN tích hợp miễn phí lên trình duyệt Firefox dành cho iOS",
+      "summary_vi": "Mozilla bắt đầu triển khai dịch vụ VPN tích hợp sẵn hoàn toàn miễn phí cho người dùng trình duyệt Firefox trên hệ điều hành iOS. Người dùng được cấp 5GB dung lượng duyệt web bảo mật mỗi tháng mà không cần đăng ký tài khoản hay đăng nhập.",
+      "hot_level": 3,
+      "hot_reason": "Dịch vụ mạng riêng ảo miễn phí tích hợp sẵn trên ứng dụng iPhone của trình duyệt tên tuổi thu hút người dùng quan tâm bảo mật.",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/08/firefox-iphone-vpn/",
+      "source_title": "Firefox's Free Built-In VPN Comes to iPhone",
+      "related_urls": [
+        "https://9to5mac.com/2026/12/08/firefox-expands-its-free-built-in-vpn-to-ios-no-account-required/"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Mac",
+          "MacRumors"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 2.0
+      }
+    },
+    {
+      "rank": 9,
+      "title_vi": "Meta bị điều tra chống độc quyền tại Anh vì chặn các AI agent bên thứ ba trên WhatsApp",
+      "summary_vi": "Cơ quan Quản lý Cạnh tranh và Thị trường Vương quốc Anh (CMA) mở cuộc điều tra nhắm vào Meta về hành vi ngăn cản các tác tử AI của đối thủ hoạt động trên ứng dụng WhatsApp. Cơ quan này có thể buộc Meta phải mở cửa nền tảng cho AI đối thủ trong thời gian xem xét.",
+      "hot_level": 3,
+      "hot_reason": "Tin tức điều tra độc quyền nhắm vào tập đoàn công nghệ lớn Meta liên quan tới ứng dụng nhắn tin và dịch vụ AI, được Techmeme đưa tin.",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/",
+      "source_title": "Meta faces UK antitrust investigation over blocking third-party AI agents from WhatsApp",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "Engadget"
+        ],
+        "techmeme": true,
+        "hn_points": 0,
+        "trends": [],
+        "score": 4.0
+      }
+    },
+    {
+      "rank": 10,
+      "title_vi": "Rò rỉ thông số camera của Galaxy Z Fold9, Fold9 Ultra và Z Flip9",
+      "summary_vi": "Thông tin rò rỉ mới tiết lộ chi tiết về hệ thống camera trên các mẫu điện thoại màn hình gập thế hệ 2027 của Samsung gồm Galaxy Z Fold9, Z Fold9 Ultra và Galaxy Z Flip9. Dữ liệu cho thấy các thiết lập cảm biến có thể sẽ không mang lại quá nhiều nâng cấp đột phá so với thế hệ trước.",
+      "hot_level": 3,
+      "hot_reason": "Dòng sản phẩm điện thoại gập đầu bảng của Samsung luôn nhận được sự theo dõi lớn từ cộng đồng công nghệ Việt Nam.",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/leak_details_the_cameras_of_the_galaxy_z_fold9_fold9_ultra_and_flip9-news-75836.php",
+      "source_title": "Leak details the cameras of the Galaxy Z Fold9, Fold9 Ultra, and Flip9",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
       }
     }
   ]
