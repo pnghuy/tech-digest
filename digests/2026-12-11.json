@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T04:53:55.005391+07:00",
+  "items": [
+    {
+      "rank": 1,
+      "title_vi": "YouTube mở mục sách chuyên biệt, cung cấp miễn phí nhiều sách nói",
+      "summary_vi": "YouTube vừa ra mắt phân mục youtube.com/books chuyên về nội dung sách và sách nói hoàn toàn miễn phí. Trang này phân loại sách nói theo thể loại đồng thời giúp người xem dễ dàng tìm kiếm câu lạc bộ sách của các nhà sáng tạo.",
+      "hot_level": 5,
+      "hot_reason": "Tính năng mới từ YouTube thu hút nhiều báo lớn đồng loạt đưa tin và tác động đến lượng lớn người dùng.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/streaming/1053585/youtube-books-section-launch",
+      "source_title": "YouTube’s new hub is all about books",
+      "related_urls": [
+        "https://www.androidauthority.com/youtube-books-hub-3745387/",
+        "https://www.engadget.com/2342448/youtube-made-a-dedicated-hub-for-free-audiobooks-and-book-content/",
+        "https://9to5google.com/2026/12/10/youtube-adds-book-section/"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Google",
+          "Android Authority",
+          "Engadget",
+          "The Verge"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 7.0
+      }
+    },
+    {
+      "rank": 2,
+      "title_vi": "Nvidia sẽ giữ quyền sở hữu hệ thống đám mây AI nhằm chặn buôn lậu chip",
+      "summary_vi": "CEO Jensen Huang cho biết Nvidia sẽ áp dụng chính sách tuân thủ mới bằng cách duy trì quyền sở hữu các hệ thống AI đám mây để ngăn chặn tình trạng tuồn chip trái phép. Tuyên bố này được chuẩn bị cho phiên điều trần kín trước Ủy ban Tình báo Hạ viện Mỹ.",
+      "hot_level": 5,
+      "hot_reason": "Sự kiện nóng trên Techmeme xoay quanh CEO Nvidia và cuộc chiến kiểm soát buôn lậu chip AI toàn cầu.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "source_title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "related_urls": [
+        "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+      ],
+      "signals": {
+        "outlets": [
+          "TechCrunch",
+          "The Verge"
+        ],
+        "techmeme": true,
+        "hn_points": 0,
+        "trends": [],
+        "score": 6.0
+      }
+    },
+    {
+      "rank": 3,
+      "title_vi": "Apple ra mắt 'Restricted Mode': Khóa ứng dụng trên iPhone nếu trễ hạn trả góp",
+      "summary_vi": "Apple triển khai chương trình Managed Financing mới tại một số quốc gia cho phép chuyển máy về chế độ hạn chế khi người dùng trễ hạn thanh toán. Khi chế độ này kích hoạt, thiết bị sẽ bị vô hiệu hóa các ứng dụng cho đến khi hoàn tất trả nợ.",
+      "hot_level": 4,
+      "hot_reason": "Chính sách mới của Apple tác động trực tiếp đến người dùng mua trả góp iPhone và tạo nhiều thảo luận trên Techmeme.",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/10/iphone-managed-financing-restricted-mode/",
+      "source_title": "iPhone's New 'Restricted Mode' Can Block Apps If You Miss a Payment",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "MacRumors"
+        ],
+        "techmeme": true,
+        "hn_points": 0,
+        "trends": [],
+        "score": 4.0
+      }
+    },
+    {
+      "rank": 4,
+      "title_vi": "Apple phát hành cập nhật HomeView 27.3 hỗ trợ ứng dụng AI bên thứ ba",
+      "summary_vi": "Bản cập nhật HomeView 27.3 dành cho màn hình thông minh của Apple mang đến ứng dụng Soundscapes hoàn toàn mới và hỗ trợ các ứng dụng AI bên thứ ba. Bản cập nhật này cũng bổ sung nhiều bản sửa lỗi quan trọng cho trợ lý ảo Siri.",
+      "hot_level": 4,
+      "hot_reason": "Hệ điều hành mới của Apple vừa phát hành chính thức, hỗ trợ thêm các chatbot AI hàng đầu.",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/10/apple-releases-homeview-27-3-software-update/",
+      "source_title": "Apple releases HomeView 27.3 update with these new features",
+      "related_urls": [
+        "https://www.macrumors.com/2026/12/10/apple-releases-27-3-homeview-software/"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Mac",
+          "MacRumors"
+        ],
+        "techmeme": true,
+        "hn_points": 0,
+        "trends": [],
+        "score": 6.0
+      }
+    },
+    {
+      "rank": 5,
+      "title_vi": "Cloudflare dự kiến gỡ DNS 1.1.1.1 tại Bỉ do khiếu nại bản quyền bóng đá",
+      "summary_vi": "Cloudflare chuẩn bị ngừng cung cấp dịch vụ phân giải DNS 1.1.1.1 tại Bỉ sau các khiếu nại pháp lý từ các công ty phát trực tiếp bóng đá. Động thái này nhằm tránh án phạt 100.000 EUR mỗi ngày nhưng gây lo ngại về tình trạng phân mảnh Internet.",
+      "hot_level": 4,
+      "hot_reason": "Chủ đề cực nóng với hơn 1.000 điểm trên Hacker News do ảnh hưởng trực tiếp đến người dùng mạng.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/networking/cloudflare-set-to-remove-1-1-1-1-dns-resolver-from-belgium-following-complaints-from-soccer-streaming-firms-threat-of-daily-100-000-eur-fine-results-in-devices-suddenly-not-working-and-further-internet-balkanization",
+      "source_title": "Cloudflare set to remove 1.1.1.1 DNS resolver from Belgium following complaints from soccer streaming firms",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 1004,
+        "trends": [],
+        "score": 5.0
+      }
+    },
+    {
+      "rank": 6,
+      "title_vi": "Claude Duet mở rộng đến hơn 150 quốc gia và bỏ danh sách chờ",
+      "summary_vi": "Anthropic chính thức mở rộng quyền truy cập Claude Duet, trợ lý AI chủ động cho công việc, tới hơn 150 quốc gia. Danh sách chờ cũng được gỡ bỏ cho người dùng đăng ký các gói Pro, Max, Ultra và Team.",
+      "hot_level": 4,
+      "hot_reason": "Dịch vụ AI của Anthropic được người làm công nghệ quan tâm cao và có mặt trên Techmeme.",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/",
+      "source_title": "Claude Duet drops waitlist, expands to more than 150 countries",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "9to5Mac"
+        ],
+        "techmeme": true,
+        "hn_points": 0,
+        "trends": [],
+        "score": 4.0
+      }
+    },
+    {
+      "rank": 7,
+      "title_vi": "Google ra mắt mô hình nhận diện giọng nói Gemini hỗ trợ gần 100 ngôn ngữ",
+      "summary_vi": "Google giới thiệu hai mô hình AI ghi âm phiên âm mới gồm Gemini Transcribe Live 1 và Gemini Transcribe 1 với khả năng nhận diện giọng vùng miền tốt hơn. Các mô hình này đang được tích hợp trực tiếp vào YouTube, Chrome và ứng dụng Gemini.",
+      "hot_level": 3,
+      "hot_reason": "Nâng cấp AI nhận diện giọng nói quan trọng của Google tiếp cận rộng rãi người dùng hệ sinh thái Android.",
+      "source": "Android Authority",
+      "url": "https://www.androidauthority.com/google-gemini-transcribe-live-1-transcribe-1-3745377/",
+      "source_title": "Google’s new and improved transcription models are rolling out to YouTube, Chrome, and Gemini",
+      "related_urls": [
+        "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+      ],
+      "signals": {
+        "outlets": [
+          "Android Authority",
+          "The Verge"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 8,
+      "title_vi": "CEO Jensen Huang nhận mức lương 1 USD mỗi năm tại Nvidia đến năm 2028",
+      "summary_vi": "Hồ sơ công bố mới nhất từ Nvidia cho thấy CEO Jensen Huang sẽ chỉ nhận mức lương danh nghĩa 1 USD mỗi năm cho đến năm 2028. Toàn bộ tiền thưởng đi kèm cũng được hủy bỏ, tuy nhiên điều này mang tính biểu tượng do ông đang sở hữu khối tài sản khoảng 120 tỷ USD.",
+      "hot_level": 3,
+      "hot_reason": "Động thái tài chính gây chú ý của lãnh đạo hãng chip Nvidia sau các biến động quản trị gần đây.",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2342311/nvidia-has-cut-jensen-huangs-annual-salary-to-1-until-2028/",
+      "source_title": "NVIDIA has cut Jensen Huang's annual salary to $1 until 2028",
+      "related_urls": [
+        "https://www.neowin.net/news/jensen-huang-will-get-1-a-year-as-nvidias-ceo-until-2028/?utm_source=rss"
+      ],
+      "signals": {
+        "outlets": [
+          "Engadget",
+          "Neowin"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 9,
+      "title_vi": "Nvidia Reflex 2 giảm độ trễ chính thức cập bến tựa game The Finals",
+      "summary_vi": "Nvidia đã chính thức kích hoạt công nghệ giảm độ trễ Reflex 2 với tính năng Frame Warp trong tựa game bắn súng The Finals. Đây là bản triển khai thực tế đầu tiên của công nghệ này kể từ khi được công bố tại CES 2025.",
+      "hot_level": 3,
+      "hot_reason": "Công nghệ đồ họa mới của Nvidia dành cho cộng đồng game thủ PC sau gần hai năm chờ đợi.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/video-games/pc-gaming/nvidias-reflex-2-with-frame-warp-latency-reduction-tech-finally-debuts-in-the-finals-reprojection-powered-technique-arrives-nearly-two-years-after-its-announcement",
+      "source_title": "Nvidia's Reflex 2 with Frame Warp latency-reduction tech finally debuts in The Finals",
+      "related_urls": [
+        "https://wccftech.com/nvidia-reflex-2-arrives-the-finals-dlss-frame-generation/"
+      ],
+      "signals": {
+        "outlets": [
+          "Tom's Hardware",
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 10,
+      "title_vi": "Dự án nguồn mở iDroid chạy thành công iOS 27 trên điện thoại Android",
+      "summary_vi": "Dự án nguồn mở iDroid vừa kích hoạt thành công phiên bản iOS 27.2.1 trên điện thoại chạy Android. Phần mềm này vận hành iOS như một ứng dụng bên trong Android, cho phép người dùng chuyển đổi qua lại thuận tiện mà không cần thay đổi hệ điều hành gốc.",
+      "hot_level": 3,
+      "hot_reason": "Thành tựu kỹ thuật độc lạ thu hút lượng tương tác rất lớn trong cộng đồng lập trình viên Hacker News.",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/10/ios-27-runs-on-android-open-source/",
+      "source_title": "iOS 27 Runs on Android Phones in New Open-Source Project",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "MacRumors"
+        ],
+        "techmeme": false,
+        "hn_points": 498,
+        "trends": [],
+        "score": 5.0
+      }
+    }
+  ]
+}

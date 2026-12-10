@@ -1,161 +1,156 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T04:54:01.152907+07:00",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T04:53:55.005391+07:00",
   "items": [
     {
       "rank": 1,
-      "title_vi": "GTA 6 chính thức chơi được qua Xbox Cloud Gaming trên TV Samsung không cần máy console",
-      "summary_vi": "Samsung và Microsoft công bố hợp tác đưa siêu phẩm Grand Theft Auto VI lên một số mẫu Smart TV Samsung thông qua dịch vụ Xbox Cloud Gaming trong ứng dụng Samsung Gaming Hub. Người dùng có thể trải nghiệm tựa game đình đám này trực tiếp trên TV mà không cần sở hữu máy chơi game console.",
+      "title_vi": "YouTube mở mục sách chuyên biệt, cung cấp miễn phí nhiều sách nói",
+      "summary_vi": "YouTube vừa ra mắt phân mục youtube.com/books chuyên về nội dung sách và sách nói hoàn toàn miễn phí. Trang này phân loại sách nói theo thể loại đồng thời giúp người xem dễ dàng tìm kiếm câu lạc bộ sách của các nhà sáng tạo.",
       "hot_level": 5,
-      "hot_reason": "Sự kiện bom tấn kết hợp giữa tựa game được mong chờ nhất GTA 6 với TV Samsung qua nền tảng đám mây thu hút sự chú ý cực lớn của cộng đồng công nghệ và game thủ.",
-      "source": "Windows Central",
-      "url": "https://www.windowscentral.com/gaming/xbox/gta-6-is-live-with-xbox-cloud-gaming-on-samsung-tvs-no-console-required",
-      "source_title": "'GTA 6' is live with Xbox Cloud Gaming on \"select\" Samsung TVs — no console required",
+      "hot_reason": "Tính năng mới từ YouTube thu hút nhiều báo lớn đồng loạt đưa tin và tác động đến lượng lớn người dùng.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/streaming/1053585/youtube-books-section-launch",
+      "source_title": "YouTube’s new hub is all about books",
       "related_urls": [
-        "https://www.gsmarena.com/gta_vi_comes_to_samsung_smart_tvs_via_xbox_cloud_gaming-news-75831.php",
-        "https://www.windowscentral.com/gaming/xbox/its-not-just-gta-6-from-rockstar-on-xbox-cloud-gaming-anymore-gta-5-red-dead-redemption-2-and-more-join-the-party",
-        "https://www.neowin.net/news/you-can-now-play-gta-6-on-samsung-smart-tvs-without-a-console-heres-how/?utm_source=rss"
+        "https://www.androidauthority.com/youtube-books-hub-3745387/",
+        "https://www.engadget.com/2342448/youtube-made-a-dedicated-hub-for-free-audiobooks-and-book-content/",
+        "https://9to5google.com/2026/12/10/youtube-adds-book-section/"
       ],
       "signals": {
         "outlets": [
-          "GSMArena",
-          "Neowin",
-          "Windows Central"
+          "9to5Google",
+          "Android Authority",
+          "Engadget",
+          "The Verge"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 5.0
+        "score": 7.0
       }
     },
     {
       "rank": 2,
-      "title_vi": "Kodak hồi sinh cuộn phim microfilm 100 năm tuổi nhằm bảo vệ dữ liệu trước các cuộc tấn công AI",
-      "summary_vi": "Kodak công bố đưa trở lại quy trình sản xuất các sản phẩm phim microfilm dạng analog với tuổi thọ lên tới 500 năm. Động thái này nhằm cung cấp giải pháp sao lưu bền vững cho cơ quan chính phủ, trường đại học và thư viện trước nguy cơ tấn công mạng AI và mất mát dữ liệu số.",
-      "hot_level": 4,
-      "hot_reason": "Tin tức độc lạ xuất hiện trên Techmeme và đạt lượng tương tác thảo luận rất cao trên Hacker News.",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/kodak-brings-back-100-year-old-microfilm-to-preserve-records-from-ai-cyberattacks-new-products-will-provide-centuries-of-record-keeping-for-government-agencies-universities-and-libraries",
-      "source_title": "Kodak bringing back 100-year-old microfilm to preserve records from AI cyberattacks",
-      "related_urls": [],
+      "title_vi": "Nvidia sẽ giữ quyền sở hữu hệ thống đám mây AI nhằm chặn buôn lậu chip",
+      "summary_vi": "CEO Jensen Huang cho biết Nvidia sẽ áp dụng chính sách tuân thủ mới bằng cách duy trì quyền sở hữu các hệ thống AI đám mây để ngăn chặn tình trạng tuồn chip trái phép. Tuyên bố này được chuẩn bị cho phiên điều trần kín trước Ủy ban Tình báo Hạ viện Mỹ.",
+      "hot_level": 5,
+      "hot_reason": "Sự kiện nóng trên Techmeme xoay quanh CEO Nvidia và cuộc chiến kiểm soát buôn lậu chip AI toàn cầu.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "source_title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "related_urls": [
+        "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+      ],
       "signals": {
         "outlets": [
-          "Tom's Hardware"
+          "TechCrunch",
+          "The Verge"
         ],
         "techmeme": true,
-        "hn_points": 464,
+        "hn_points": 0,
         "trends": [],
-        "score": 8.0
+        "score": 6.0
       }
     },
     {
       "rank": 3,
-      "title_vi": "YouTube hỗ trợ tải lên và phát video 3D không gian quay từ iPhone và Apple Vision Pro",
-      "summary_vi": "Google cập nhật nền tảng YouTube để hỗ trợ phát định dạng video 3D không gian được ghi lại trực tiếp bằng iPhone và kính Apple Vision Pro. Tính năng mới đáp ứng nhu cầu chia sẻ nội dung thực tế ảo của cộng đồng người dùng hệ sinh thái Apple.",
+      "title_vi": "Apple ra mắt 'Restricted Mode': Khóa ứng dụng trên iPhone nếu trễ hạn trả góp",
+      "summary_vi": "Apple triển khai chương trình Managed Financing mới tại một số quốc gia cho phép chuyển máy về chế độ hạn chế khi người dùng trễ hạn thanh toán. Khi chế độ này kích hoạt, thiết bị sẽ bị vô hiệu hóa các ứng dụng cho đến khi hoàn tất trả nợ.",
       "hot_level": 4,
-      "hot_reason": "Tính năng mới trên nền tảng video lớn nhất thế giới kết hợp hỗ trợ trực tiếp thiết bị Apple rất được người dùng Việt Nam quan tâm.",
-      "source": "9to5Mac",
-      "url": "https://9to5google.com/2026/12/09/youtube-3d-video-iphone-apple-vision-pro/",
-      "source_title": "YouTube adds support for 3D video recorded by iPhone, Apple Vision Pro, more",
-      "related_urls": [
-        "https://www.androidauthority.com/youtube-iphone-apple-vision-pro-spatial-video-support-3744535/"
-      ],
+      "hot_reason": "Chính sách mới của Apple tác động trực tiếp đến người dùng mua trả góp iPhone và tạo nhiều thảo luận trên Techmeme.",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/10/iphone-managed-financing-restricted-mode/",
+      "source_title": "iPhone's New 'Restricted Mode' Can Block Apps If You Miss a Payment",
+      "related_urls": [],
       "signals": {
         "outlets": [
-          "9to5Google",
-          "9to5Mac",
-          "Android Authority"
+          "MacRumors"
         ],
-        "techmeme": false,
+        "techmeme": true,
         "hn_points": 0,
         "trends": [],
-        "score": 5.0
+        "score": 4.0
       }
     },
     {
       "rank": 4,
-      "title_vi": "Bản cập nhật lớn cuối năm 2026 của Windows 11 mang đến tìm kiếm nhanh hơn và hộp thoại Run mới",
-      "summary_vi": "Microsoft phát hành bản cập nhật tích luỹ KB5135566 cho Windows 11 giúp tăng tốc độ tìm kiếm hệ thống và hiện đại hoá giao diện hộp thoại Run. Bản vá cuối năm này đồng thời giải quyết hơn 1.300 lỗ hổng bảo mật trên toàn bộ dải sản phẩm của hãng.",
+      "title_vi": "Apple phát hành cập nhật HomeView 27.3 hỗ trợ ứng dụng AI bên thứ ba",
+      "summary_vi": "Bản cập nhật HomeView 27.3 dành cho màn hình thông minh của Apple mang đến ứng dụng Soundscapes hoàn toàn mới và hỗ trợ các ứng dụng AI bên thứ ba. Bản cập nhật này cũng bổ sung nhiều bản sửa lỗi quan trọng cho trợ lý ảo Siri.",
       "hot_level": 4,
-      "hot_reason": "Bản cập nhật hệ điều hành Windows 11 định kỳ kèm nhiều thay đổi tính năng trực tiếp ảnh hưởng đến đông đảo người dùng PC.",
-      "source": "Wccftech",
-      "url": "https://wccftech.com/windows-11s-final-major-update-of-2026-brings-faster-search-a-modernized-run-dialog-over-1300-security-vulnerabilities-addressed-across-microsoft-products/",
-      "source_title": "Windows 11’s Final Major Update Of 2026 Brings Faster Search, A Modernized Run Dialog & Over 1,300 Security Vulnerabilities Addressed Across Microsoft Products",
-      "related_urls": [],
-      "signals": {
-        "outlets": [
-          "Wccftech"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [
-          "microsoft (US, ~5,000 lượt tìm)"
-        ],
-        "score": 4.7
-      }
-    },
-    {
-      "rank": 5,
-      "title_vi": "Nothing Phone (3) hỗ trợ chia sẻ AirDrop với thiết bị Apple thông qua Google Quick Share",
-      "summary_vi": "Nothing Phone (3) trở thành mẫu smartphone Android tiếp theo bổ sung khả năng tương thích và chia sẻ tập tin trực tiếp với Apple AirDrop nhờ tính năng Google Quick Share tích hợp. Bản cập nhật này hiện được triển khai riêng cho dòng Phone (3).",
-      "hot_level": 4,
-      "hot_reason": "Cầu nối chia sẻ dữ liệu giữa Android và hệ sinh thái Apple luôn là chủ đề cực kỳ nóng với người dùng smartphone.",
-      "source": "9to5Google",
-      "url": "https://9to5google.com/2026/12/09/nothing-phone-3-airdrop-quick-share-update/",
-      "source_title": "Nothing Phone (3) is the latest Android phone to get AirDrop support",
+      "hot_reason": "Hệ điều hành mới của Apple vừa phát hành chính thức, hỗ trợ thêm các chatbot AI hàng đầu.",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/10/apple-releases-homeview-27-3-software-update/",
+      "source_title": "Apple releases HomeView 27.3 update with these new features",
       "related_urls": [
-        "https://www.androidauthority.com/nothing-phone-3-quick-share-airdrop-support-3744616/"
-      ],
-      "signals": {
-        "outlets": [
-          "9to5Google",
-          "Android Authority"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 3.0
-      }
-    },
-    {
-      "rank": 6,
-      "title_vi": "ChatGPT và Google Gemini dẫn đầu bảng xếp hạng ứng dụng iPhone tải nhiều nhất năm 2026",
-      "summary_vi": "Apple công bố danh sách các ứng dụng được tải về nhiều nhất trên iPhone tại Mỹ trong năm 2026, ghi nhận sự thống trị hoàn toàn của các công cụ AI. ChatGPT giành vị trí quán quân, theo sát ngay phía sau là Google Gemini cùng các nền tảng mạng xã hội quen thuộc.",
-      "hot_level": 4,
-      "hot_reason": "Báo cáo thường niên từ App Store phản ánh rõ nét xu hướng bùng nổ của các ứng dụng trí tuệ nhân tạo trên thiết bị di động.",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/12/09/most-downloaded-iphone-apps-2026/",
-      "source_title": "The Most Downloaded iPhone Apps and Games of 2026",
-      "related_urls": [
-        "https://9to5mac.com/2026/12/09/apple-reveals-this-years-most-downloaded-apps-for-iphone-and-ipad/"
+        "https://www.macrumors.com/2026/12/10/apple-releases-27-3-homeview-software/"
       ],
       "signals": {
         "outlets": [
           "9to5Mac",
           "MacRumors"
         ],
-        "techmeme": false,
+        "techmeme": true,
         "hn_points": 0,
         "trends": [],
-        "score": 3.0
+        "score": 6.0
+      }
+    },
+    {
+      "rank": 5,
+      "title_vi": "Cloudflare dự kiến gỡ DNS 1.1.1.1 tại Bỉ do khiếu nại bản quyền bóng đá",
+      "summary_vi": "Cloudflare chuẩn bị ngừng cung cấp dịch vụ phân giải DNS 1.1.1.1 tại Bỉ sau các khiếu nại pháp lý từ các công ty phát trực tiếp bóng đá. Động thái này nhằm tránh án phạt 100.000 EUR mỗi ngày nhưng gây lo ngại về tình trạng phân mảnh Internet.",
+      "hot_level": 4,
+      "hot_reason": "Chủ đề cực nóng với hơn 1.000 điểm trên Hacker News do ảnh hưởng trực tiếp đến người dùng mạng.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/networking/cloudflare-set-to-remove-1-1-1-1-dns-resolver-from-belgium-following-complaints-from-soccer-streaming-firms-threat-of-daily-100-000-eur-fine-results-in-devices-suddenly-not-working-and-further-internet-balkanization",
+      "source_title": "Cloudflare set to remove 1.1.1.1 DNS resolver from Belgium following complaints from soccer streaming firms",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 1004,
+        "trends": [],
+        "score": 5.0
+      }
+    },
+    {
+      "rank": 6,
+      "title_vi": "Claude Duet mở rộng đến hơn 150 quốc gia và bỏ danh sách chờ",
+      "summary_vi": "Anthropic chính thức mở rộng quyền truy cập Claude Duet, trợ lý AI chủ động cho công việc, tới hơn 150 quốc gia. Danh sách chờ cũng được gỡ bỏ cho người dùng đăng ký các gói Pro, Max, Ultra và Team.",
+      "hot_level": 4,
+      "hot_reason": "Dịch vụ AI của Anthropic được người làm công nghệ quan tâm cao và có mặt trên Techmeme.",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/",
+      "source_title": "Claude Duet drops waitlist, expands to more than 150 countries",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "9to5Mac"
+        ],
+        "techmeme": true,
+        "hn_points": 0,
+        "trends": [],
+        "score": 4.0
       }
     },
     {
       "rank": 7,
-      "title_vi": "OnePlus ra mắt tablet Pad Go 2r với màn hình 12,6 inch và pin khủng 11.000 mAh",
-      "summary_vi": "OnePlus chính thức trình làng máy tính bảng Pad Go 2r sở hữu màn hình 12,6 inch với tốc độ làm tươi 90Hz đi kèm bút cảm ứng tặng kèm và viên pin dung lượng 11.000 mAh. Thiết bị xuất xưởng cài sẵn nền tảng ColorOS 17 dựa trên Android 17.",
-      "hot_level": 4,
-      "hot_reason": "Sản phẩm phần cứng mới ra mắt từ thương hiệu phổ biến tại Việt Nam với cấu hình pin và màn hình nổi bật.",
-      "source": "GSMArena",
-      "url": "https://www.gsmarena.com/oneplus_pad_go_2r_launches_with_126inch_90hz_display_bundled_stylus_and_11000mah_battery-news-75828.php",
-      "source_title": "OnePlus Pad Go 2r launches with 12.6-inch 90Hz display, bundled stylus and 11,000mAh battery",
+      "title_vi": "Google ra mắt mô hình nhận diện giọng nói Gemini hỗ trợ gần 100 ngôn ngữ",
+      "summary_vi": "Google giới thiệu hai mô hình AI ghi âm phiên âm mới gồm Gemini Transcribe Live 1 và Gemini Transcribe 1 với khả năng nhận diện giọng vùng miền tốt hơn. Các mô hình này đang được tích hợp trực tiếp vào YouTube, Chrome và ứng dụng Gemini.",
+      "hot_level": 3,
+      "hot_reason": "Nâng cấp AI nhận diện giọng nói quan trọng của Google tiếp cận rộng rãi người dùng hệ sinh thái Android.",
+      "source": "Android Authority",
+      "url": "https://www.androidauthority.com/google-gemini-transcribe-live-1-transcribe-1-3745377/",
+      "source_title": "Google’s new and improved transcription models are rolling out to YouTube, Chrome, and Gemini",
       "related_urls": [
-        "https://www.androidauthority.com/oneplus-pad-go-2r-launch-3744055/"
+        "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
       ],
       "signals": {
         "outlets": [
           "Android Authority",
-          "GSMArena"
+          "The Verge"
         ],
         "techmeme": false,
         "hn_points": 0,
@@ -165,65 +160,68 @@
     },
     {
       "rank": 8,
-      "title_vi": "Mozilla mang VPN tích hợp miễn phí lên trình duyệt Firefox dành cho iOS",
-      "summary_vi": "Mozilla bắt đầu triển khai dịch vụ VPN tích hợp sẵn hoàn toàn miễn phí cho người dùng trình duyệt Firefox trên hệ điều hành iOS. Người dùng được cấp 5GB dung lượng duyệt web bảo mật mỗi tháng mà không cần đăng ký tài khoản hay đăng nhập.",
+      "title_vi": "CEO Jensen Huang nhận mức lương 1 USD mỗi năm tại Nvidia đến năm 2028",
+      "summary_vi": "Hồ sơ công bố mới nhất từ Nvidia cho thấy CEO Jensen Huang sẽ chỉ nhận mức lương danh nghĩa 1 USD mỗi năm cho đến năm 2028. Toàn bộ tiền thưởng đi kèm cũng được hủy bỏ, tuy nhiên điều này mang tính biểu tượng do ông đang sở hữu khối tài sản khoảng 120 tỷ USD.",
       "hot_level": 3,
-      "hot_reason": "Dịch vụ mạng riêng ảo miễn phí tích hợp sẵn trên ứng dụng iPhone của trình duyệt tên tuổi thu hút người dùng quan tâm bảo mật.",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/12/08/firefox-iphone-vpn/",
-      "source_title": "Firefox's Free Built-In VPN Comes to iPhone",
+      "hot_reason": "Động thái tài chính gây chú ý của lãnh đạo hãng chip Nvidia sau các biến động quản trị gần đây.",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2342311/nvidia-has-cut-jensen-huangs-annual-salary-to-1-until-2028/",
+      "source_title": "NVIDIA has cut Jensen Huang's annual salary to $1 until 2028",
       "related_urls": [
-        "https://9to5mac.com/2026/12/08/firefox-expands-its-free-built-in-vpn-to-ios-no-account-required/"
+        "https://www.neowin.net/news/jensen-huang-will-get-1-a-year-as-nvidias-ceo-until-2028/?utm_source=rss"
       ],
       "signals": {
         "outlets": [
-          "9to5Mac",
-          "MacRumors"
+          "Engadget",
+          "Neowin"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 2.0
+        "score": 3.0
       }
     },
     {
       "rank": 9,
-      "title_vi": "Meta bị điều tra chống độc quyền tại Anh vì chặn các AI agent bên thứ ba trên WhatsApp",
-      "summary_vi": "Cơ quan Quản lý Cạnh tranh và Thị trường Vương quốc Anh (CMA) mở cuộc điều tra nhắm vào Meta về hành vi ngăn cản các tác tử AI của đối thủ hoạt động trên ứng dụng WhatsApp. Cơ quan này có thể buộc Meta phải mở cửa nền tảng cho AI đối thủ trong thời gian xem xét.",
+      "title_vi": "Nvidia Reflex 2 giảm độ trễ chính thức cập bến tựa game The Finals",
+      "summary_vi": "Nvidia đã chính thức kích hoạt công nghệ giảm độ trễ Reflex 2 với tính năng Frame Warp trong tựa game bắn súng The Finals. Đây là bản triển khai thực tế đầu tiên của công nghệ này kể từ khi được công bố tại CES 2025.",
       "hot_level": 3,
-      "hot_reason": "Tin tức điều tra độc quyền nhắm vào tập đoàn công nghệ lớn Meta liên quan tới ứng dụng nhắn tin và dịch vụ AI, được Techmeme đưa tin.",
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/",
-      "source_title": "Meta faces UK antitrust investigation over blocking third-party AI agents from WhatsApp",
-      "related_urls": [],
+      "hot_reason": "Công nghệ đồ họa mới của Nvidia dành cho cộng đồng game thủ PC sau gần hai năm chờ đợi.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/video-games/pc-gaming/nvidias-reflex-2-with-frame-warp-latency-reduction-tech-finally-debuts-in-the-finals-reprojection-powered-technique-arrives-nearly-two-years-after-its-announcement",
+      "source_title": "Nvidia's Reflex 2 with Frame Warp latency-reduction tech finally debuts in The Finals",
+      "related_urls": [
+        "https://wccftech.com/nvidia-reflex-2-arrives-the-finals-dlss-frame-generation/"
+      ],
       "signals": {
         "outlets": [
-          "Engadget"
-        ],
-        "techmeme": true,
-        "hn_points": 0,
-        "trends": [],
-        "score": 4.0
-      }
-    },
-    {
-      "rank": 10,
-      "title_vi": "Rò rỉ thông số camera của Galaxy Z Fold9, Fold9 Ultra và Z Flip9",
-      "summary_vi": "Thông tin rò rỉ mới tiết lộ chi tiết về hệ thống camera trên các mẫu điện thoại màn hình gập thế hệ 2027 của Samsung gồm Galaxy Z Fold9, Z Fold9 Ultra và Galaxy Z Flip9. Dữ liệu cho thấy các thiết lập cảm biến có thể sẽ không mang lại quá nhiều nâng cấp đột phá so với thế hệ trước.",
-      "hot_level": 3,
-      "hot_reason": "Dòng sản phẩm điện thoại gập đầu bảng của Samsung luôn nhận được sự theo dõi lớn từ cộng đồng công nghệ Việt Nam.",
-      "source": "GSMArena",
-      "url": "https://www.gsmarena.com/leak_details_the_cameras_of_the_galaxy_z_fold9_fold9_ultra_and_flip9-news-75836.php",
-      "source_title": "Leak details the cameras of the Galaxy Z Fold9, Fold9 Ultra, and Flip9",
-      "related_urls": [],
-      "signals": {
-        "outlets": [
-          "GSMArena"
+          "Tom's Hardware",
+          "Wccftech"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 1.0
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 10,
+      "title_vi": "Dự án nguồn mở iDroid chạy thành công iOS 27 trên điện thoại Android",
+      "summary_vi": "Dự án nguồn mở iDroid vừa kích hoạt thành công phiên bản iOS 27.2.1 trên điện thoại chạy Android. Phần mềm này vận hành iOS như một ứng dụng bên trong Android, cho phép người dùng chuyển đổi qua lại thuận tiện mà không cần thay đổi hệ điều hành gốc.",
+      "hot_level": 3,
+      "hot_reason": "Thành tựu kỹ thuật độc lạ thu hút lượng tương tác rất lớn trong cộng đồng lập trình viên Hacker News.",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/10/ios-27-runs-on-android-open-source/",
+      "source_title": "iOS 27 Runs on Android Phones in New Open-Source Project",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "MacRumors"
+        ],
+        "techmeme": false,
+        "hn_points": 498,
+        "trends": [],
+        "score": 5.0
       }
     }
   ]
