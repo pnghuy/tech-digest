@@ -1,0 +1,234 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T04:54:51.704719+07:00",
+  "items": [
+    {
+      "rank": 1,
+      "title_vi": "OpenAI trình làng GPT-6.3 Astra hỗ trợ xử lý hình ảnh và âm thanh nguyên bản",
+      "summary_vi": "OpenAI ra mắt mô hình AI đầu bảng mới mang tên GPT-6.3 Astra với khả năng nhận diện âm thanh và video trực tiếp thay vì thông qua công cụ trung gian.",
+      "hot_level": 5,
+      "hot_reason": "Mô hình AI thế hệ mới từ OpenAI luôn thu hút lượng quan tâm và tìm kiếm khổng lồ từ cộng đồng công nghệ",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "source_title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "The Verge"
+        ],
+        "techmeme": true,
+        "hn_points": 0,
+        "trends": [],
+        "score": 4.0
+      }
+    },
+    {
+      "rank": 2,
+      "title_vi": "Microsoft phát hành bản vá khẩn cấp do hacker khai thác lỗ hổng nghiêm trọng trên Windows",
+      "summary_vi": "Microsoft buộc phải tung bản cập nhật ngoài kế hoạch cho Windows 11, Windows 10 và Windows Server để vá lỗ hổng nghiêm trọng trên dịch vụ IIS đang bị tin tặc diện rộng khai thác bằng AI.",
+      "hot_level": 5,
+      "hot_reason": "Lỗ hổng bảo mật nghiêm trọng bị khai thác thực tế ảnh hưởng trực tiếp đến người dùng hệ điều hành Windows trên toàn cầu",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/hackers-are-mass-exploiting-a-critical-windows-vulnerability-discovered-with-ai-forcing-microsoft-to-issue-another-emergency-security-update/",
+      "source_title": "Hackers Are Mass-Exploiting A Critical Windows Vulnerability Discovered With AI, Forcing Microsoft To Issue Another Emergency Security Update",
+      "related_urls": [
+        "https://www.windowscentral.com/microsoft/windows-11/microsoft-issues-emergency-windows-11-and-windows-server-update-to-address-major-vulnerability-being-actively-exploited-by-attackers",
+        "https://www.neowin.net/news/microsoft-releases-windows-10-emergency-security-update-kb5143583/?utm_source=rss"
+      ],
+      "signals": {
+        "outlets": [
+          "Neowin",
+          "Wccftech",
+          "Windows Central"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 5.0
+      }
+    },
+    {
+      "rank": 3,
+      "title_vi": "Galaxy Z Fold 9 có thể trang bị pin lớn hơn nhưng thân máy mỏng hơn",
+      "summary_vi": "Thông tin rò rỉ cho biết mẫu điện thoại gập Galaxy Z Fold 9 của Samsung có thể sở hữu dung lượng pin vượt mốc 5.000 mAh dù thiết kế tổng thể mỏng gọn hơn.",
+      "hot_level": 4,
+      "hot_reason": "Dòng smartphone gập đầu bảng của Samsung luôn nhận được sự chú ý đặc biệt của người dùng công nghệ Việt Nam",
+      "source": "Android Authority",
+      "url": "https://www.androidauthority.com/fold-9-battery-slim-rumor-3745568/",
+      "source_title": "Galaxy Z Fold 9 could somehow fit a bigger battery while getting slimmer",
+      "related_urls": [
+        "https://9to5google.com/2026/12/10/galaxy-z-fold-9-getting-a-bigger-battery-in-a-thinner-design-report/"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Google",
+          "Android Authority"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 4,
+      "title_vi": "Discord viết lại hoàn toàn ứng dụng bằng ngôn ngữ Rust giúp giảm ngốn tài nguyên",
+      "summary_vi": "Discord công bố dự án Project Phoenix viết lại ứng dụng trên PC bằng Rust để thay thế Electron, giúp tiết kiệm RAM, giảm tải CPU và tăng hiệu suất chơi game.",
+      "hot_level": 4,
+      "hot_reason": "Cải tiến lớn về hiệu năng của ứng dụng liên lạc phổ biến bậc nhất đối với game thủ và người dùng máy tính",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/software/applications/discord-rebuilt-using-rust-to-reduce-impact-on-pc-resources-and-gaming-performance-early-access-program-up-to-10x-less-resource-intensive-using-less-ram-and-cpu",
+      "source_title": "Discord rebuilt using Rust to reduce impact on PC resources and gaming performance",
+      "related_urls": [
+        "https://www.macrumors.com/2026/12/10/discord-rebuilt-app/"
+      ],
+      "signals": {
+        "outlets": [
+          "MacRumors",
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 5,
+      "title_vi": "Huawei giới thiệu Watch Air toàn cầu với thiết kế siêu mỏng",
+      "summary_vi": "Huawei Watch Air chính thức ra mắt thị trường quốc tế với phong cách tinh giản, nhấn mạnh vào chất liệu cao cấp cùng mức giá khởi điểm từ 380 Bảng Anh.",
+      "hot_level": 3,
+      "hot_reason": "Sản phẩm đồng hồ thông minh mới từ Huawei, thương hiệu phụ kiện đeo phổ biến tại Việt Nam",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/huawei_watch_air_handson-news-75863.php",
+      "source_title": "Huawei Watch Air hands-on",
+      "related_urls": [
+        "https://9to5mac.com/2026/12/11/apple-watch-air-huawei/"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Mac",
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 6,
+      "title_vi": "Gemini trên Chrome có thể tự động tạo và thực thi kỹ năng cho người dùng",
+      "summary_vi": "Google cập nhật cho Gemini trên trình duyệt Chrome khả năng tạo kỹ năng thông qua trò chuyện và tự động áp dụng các chỉ dẫn quen thuộc khi người dùng duyệt web.",
+      "hot_level": 3,
+      "hot_reason": "Tính năng AI tích hợp sâu vào trình duyệt Chrome tiếp cận trực tiếp hàng triệu người dùng hằng ngày",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/gemini_in_chrome_can_now_build_skills_with_you_and_use_them_automatically-news-75866.php",
+      "source_title": "Gemini in Chrome can now build skills with you and use them automatically",
+      "related_urls": [
+        "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+      ],
+      "signals": {
+        "outlets": [
+          "GSMArena",
+          "TechCrunch"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 7,
+      "title_vi": "Apple chia sẻ lý do giữ tính năng Custom EQ trên AirPods đơn giản",
+      "summary_vi": "Apple giải thích lý do tính năng cân bằng âm thanh Custom EQ trên hệ điều hành mới chỉ cho phép chỉnh dải âm cao, trung và trầm để giữ trải nghiệm trực quan nhất cho người dùng.",
+      "hot_level": 3,
+      "hot_reason": "Thông tin hậu trường về tính năng âm thanh trên AirPods, phụ kiện tai nghe được dùng rất rộng rãi tại Việt Nam",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/11/apple-explains-why-the-new-custom-eq-feature-on-airpods-is-so-simple/",
+      "source_title": "Apple explains why the new Custom EQ feature on AirPods is so simple",
+      "related_urls": [
+        "https://www.engadget.com/2343836/apple-airpods-custom-eq-development/"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Mac",
+          "Engadget"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 8,
+      "title_vi": "Google phát hành Android 17 QPR3 Beta 5.1 sửa lỗi cho máy Pixel",
+      "summary_vi": "Bản cập nhật Android 17 QPR3 Beta 5.1 vừa được tung ra cho các thiết bị Google Pixel nhằm tăng cường tính ổn định hệ thống.",
+      "hot_level": 3,
+      "hot_reason": "Bản cập nhật phần mềm thử nghiệm mới của Google dành cho hệ điều hành Android",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/11/android-17-qpr3-beta-5-1-pixel/",
+      "source_title": "Google rolling out Android 17 QPR3 Beta 5.1 for Pixel [U]",
+      "related_urls": [
+        "https://www.androidauthority.com/android-17-qpr3-beta-5-1-3745467/"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Google",
+          "Android Authority"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 9,
+      "title_vi": "OnePlus lộ diện thiết kế Turbo 7 và cấu hình Turbo 7 Pro",
+      "summary_vi": "OnePlus công bố những hình ảnh thiết kế đầu tiên của Turbo 7 cùng thông tin về cấu hình và phụ kiện quạt tản nhiệt rời trên bản Turbo 7 Pro trước ngày ra mắt.",
+      "hot_level": 3,
+      "hot_reason": "Dòng smartphone hiệu năng cao mới từ thương hiệu quen thuộc với giới công nghệ",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/oneplus_turbo_7_design_revealed_turbo_7_pro_chipset_confirmed-news-75874.php",
+      "source_title": "OnePlus Turbo 7 design revealed, Turbo 7 Pro chipset confirmed",
+      "related_urls": [
+        "https://www.gsmarena.com/oneplus_turbo_7_pros_design_and_colors_revealed_to_offer_a_pin_connected_fan-news-75855.php"
+      ],
+      "signals": {
+        "outlets": [
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 10,
+      "title_vi": "Trình duyệt Edge và Chrome cho phép trang web tự gợi ý cài đặt ứng dụng web",
+      "summary_vi": "Các trình duyệt Chromium bao gồm Microsoft Edge và Google Chrome áp dụng API mới cho phép các website hiển thị thông báo mời cài đặt web app ngay trên giao diện mà không cần tìm trong menu.",
+      "hot_level": 3,
+      "hot_reason": "Thay đổi trải nghiệm sử dụng ứng dụng web trên hai trình duyệt phổ biến nhất thế giới",
+      "source": "Windows Central",
+      "url": "https://www.windowscentral.com/microsoft/windows-11/microsoft-edge-and-other-chromium-browsers-now-let-sites-offer-app-installs-instead-of-hiding-them-in-menus",
+      "source_title": "Installing web apps is no longer hidden in Edge and Chrome",
+      "related_urls": [
+        "https://www.neowin.net/news/microsoft-edge-and-chrome-are-making-web-apps-easier-to-install/?utm_source=rss"
+      ],
+      "signals": {
+        "outlets": [
+          "Neowin",
+          "Windows Central"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    }
+  ]
+}

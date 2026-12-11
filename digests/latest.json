@@ -1,70 +1,20 @@
 {
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T04:53:55.005391+07:00",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T04:54:51.704719+07:00",
   "items": [
     {
       "rank": 1,
-      "title_vi": "YouTube mở mục sách chuyên biệt, cung cấp miễn phí nhiều sách nói",
-      "summary_vi": "YouTube vừa ra mắt phân mục youtube.com/books chuyên về nội dung sách và sách nói hoàn toàn miễn phí. Trang này phân loại sách nói theo thể loại đồng thời giúp người xem dễ dàng tìm kiếm câu lạc bộ sách của các nhà sáng tạo.",
+      "title_vi": "OpenAI trình làng GPT-6.3 Astra hỗ trợ xử lý hình ảnh và âm thanh nguyên bản",
+      "summary_vi": "OpenAI ra mắt mô hình AI đầu bảng mới mang tên GPT-6.3 Astra với khả năng nhận diện âm thanh và video trực tiếp thay vì thông qua công cụ trung gian.",
       "hot_level": 5,
-      "hot_reason": "Tính năng mới từ YouTube thu hút nhiều báo lớn đồng loạt đưa tin và tác động đến lượng lớn người dùng.",
+      "hot_reason": "Mô hình AI thế hệ mới từ OpenAI luôn thu hút lượng quan tâm và tìm kiếm khổng lồ từ cộng đồng công nghệ",
       "source": "The Verge",
-      "url": "https://www.theverge.com/streaming/1053585/youtube-books-section-launch",
-      "source_title": "YouTube’s new hub is all about books",
-      "related_urls": [
-        "https://www.androidauthority.com/youtube-books-hub-3745387/",
-        "https://www.engadget.com/2342448/youtube-made-a-dedicated-hub-for-free-audiobooks-and-book-content/",
-        "https://9to5google.com/2026/12/10/youtube-adds-book-section/"
-      ],
-      "signals": {
-        "outlets": [
-          "9to5Google",
-          "Android Authority",
-          "Engadget",
-          "The Verge"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 7.0
-      }
-    },
-    {
-      "rank": 2,
-      "title_vi": "Nvidia sẽ giữ quyền sở hữu hệ thống đám mây AI nhằm chặn buôn lậu chip",
-      "summary_vi": "CEO Jensen Huang cho biết Nvidia sẽ áp dụng chính sách tuân thủ mới bằng cách duy trì quyền sở hữu các hệ thống AI đám mây để ngăn chặn tình trạng tuồn chip trái phép. Tuyên bố này được chuẩn bị cho phiên điều trần kín trước Ủy ban Tình báo Hạ viện Mỹ.",
-      "hot_level": 5,
-      "hot_reason": "Sự kiện nóng trên Techmeme xoay quanh CEO Nvidia và cuộc chiến kiểm soát buôn lậu chip AI toàn cầu.",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "source_title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "related_urls": [
-        "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
-      ],
-      "signals": {
-        "outlets": [
-          "TechCrunch",
-          "The Verge"
-        ],
-        "techmeme": true,
-        "hn_points": 0,
-        "trends": [],
-        "score": 6.0
-      }
-    },
-    {
-      "rank": 3,
-      "title_vi": "Apple ra mắt 'Restricted Mode': Khóa ứng dụng trên iPhone nếu trễ hạn trả góp",
-      "summary_vi": "Apple triển khai chương trình Managed Financing mới tại một số quốc gia cho phép chuyển máy về chế độ hạn chế khi người dùng trễ hạn thanh toán. Khi chế độ này kích hoạt, thiết bị sẽ bị vô hiệu hóa các ứng dụng cho đến khi hoàn tất trả nợ.",
-      "hot_level": 4,
-      "hot_reason": "Chính sách mới của Apple tác động trực tiếp đến người dùng mua trả góp iPhone và tạo nhiều thảo luận trên Techmeme.",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/12/10/iphone-managed-financing-restricted-mode/",
-      "source_title": "iPhone's New 'Restricted Mode' Can Block Apps If You Miss a Payment",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "source_title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
       "related_urls": [],
       "signals": {
         "outlets": [
-          "MacRumors"
+          "The Verge"
         ],
         "techmeme": true,
         "hn_points": 0,
@@ -73,84 +23,138 @@
       }
     },
     {
-      "rank": 4,
-      "title_vi": "Apple phát hành cập nhật HomeView 27.3 hỗ trợ ứng dụng AI bên thứ ba",
-      "summary_vi": "Bản cập nhật HomeView 27.3 dành cho màn hình thông minh của Apple mang đến ứng dụng Soundscapes hoàn toàn mới và hỗ trợ các ứng dụng AI bên thứ ba. Bản cập nhật này cũng bổ sung nhiều bản sửa lỗi quan trọng cho trợ lý ảo Siri.",
-      "hot_level": 4,
-      "hot_reason": "Hệ điều hành mới của Apple vừa phát hành chính thức, hỗ trợ thêm các chatbot AI hàng đầu.",
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/10/apple-releases-homeview-27-3-software-update/",
-      "source_title": "Apple releases HomeView 27.3 update with these new features",
+      "rank": 2,
+      "title_vi": "Microsoft phát hành bản vá khẩn cấp do hacker khai thác lỗ hổng nghiêm trọng trên Windows",
+      "summary_vi": "Microsoft buộc phải tung bản cập nhật ngoài kế hoạch cho Windows 11, Windows 10 và Windows Server để vá lỗ hổng nghiêm trọng trên dịch vụ IIS đang bị tin tặc diện rộng khai thác bằng AI.",
+      "hot_level": 5,
+      "hot_reason": "Lỗ hổng bảo mật nghiêm trọng bị khai thác thực tế ảnh hưởng trực tiếp đến người dùng hệ điều hành Windows trên toàn cầu",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/hackers-are-mass-exploiting-a-critical-windows-vulnerability-discovered-with-ai-forcing-microsoft-to-issue-another-emergency-security-update/",
+      "source_title": "Hackers Are Mass-Exploiting A Critical Windows Vulnerability Discovered With AI, Forcing Microsoft To Issue Another Emergency Security Update",
       "related_urls": [
-        "https://www.macrumors.com/2026/12/10/apple-releases-27-3-homeview-software/"
+        "https://www.windowscentral.com/microsoft/windows-11/microsoft-issues-emergency-windows-11-and-windows-server-update-to-address-major-vulnerability-being-actively-exploited-by-attackers",
+        "https://www.neowin.net/news/microsoft-releases-windows-10-emergency-security-update-kb5143583/?utm_source=rss"
       ],
       "signals": {
         "outlets": [
-          "9to5Mac",
-          "MacRumors"
-        ],
-        "techmeme": true,
-        "hn_points": 0,
-        "trends": [],
-        "score": 6.0
-      }
-    },
-    {
-      "rank": 5,
-      "title_vi": "Cloudflare dự kiến gỡ DNS 1.1.1.1 tại Bỉ do khiếu nại bản quyền bóng đá",
-      "summary_vi": "Cloudflare chuẩn bị ngừng cung cấp dịch vụ phân giải DNS 1.1.1.1 tại Bỉ sau các khiếu nại pháp lý từ các công ty phát trực tiếp bóng đá. Động thái này nhằm tránh án phạt 100.000 EUR mỗi ngày nhưng gây lo ngại về tình trạng phân mảnh Internet.",
-      "hot_level": 4,
-      "hot_reason": "Chủ đề cực nóng với hơn 1.000 điểm trên Hacker News do ảnh hưởng trực tiếp đến người dùng mạng.",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/networking/cloudflare-set-to-remove-1-1-1-1-dns-resolver-from-belgium-following-complaints-from-soccer-streaming-firms-threat-of-daily-100-000-eur-fine-results-in-devices-suddenly-not-working-and-further-internet-balkanization",
-      "source_title": "Cloudflare set to remove 1.1.1.1 DNS resolver from Belgium following complaints from soccer streaming firms",
-      "related_urls": [],
-      "signals": {
-        "outlets": [
-          "Tom's Hardware"
+          "Neowin",
+          "Wccftech",
+          "Windows Central"
         ],
         "techmeme": false,
-        "hn_points": 1004,
+        "hn_points": 0,
         "trends": [],
         "score": 5.0
       }
     },
     {
-      "rank": 6,
-      "title_vi": "Claude Duet mở rộng đến hơn 150 quốc gia và bỏ danh sách chờ",
-      "summary_vi": "Anthropic chính thức mở rộng quyền truy cập Claude Duet, trợ lý AI chủ động cho công việc, tới hơn 150 quốc gia. Danh sách chờ cũng được gỡ bỏ cho người dùng đăng ký các gói Pro, Max, Ultra và Team.",
+      "rank": 3,
+      "title_vi": "Galaxy Z Fold 9 có thể trang bị pin lớn hơn nhưng thân máy mỏng hơn",
+      "summary_vi": "Thông tin rò rỉ cho biết mẫu điện thoại gập Galaxy Z Fold 9 của Samsung có thể sở hữu dung lượng pin vượt mốc 5.000 mAh dù thiết kế tổng thể mỏng gọn hơn.",
       "hot_level": 4,
-      "hot_reason": "Dịch vụ AI của Anthropic được người làm công nghệ quan tâm cao và có mặt trên Techmeme.",
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/",
-      "source_title": "Claude Duet drops waitlist, expands to more than 150 countries",
-      "related_urls": [],
+      "hot_reason": "Dòng smartphone gập đầu bảng của Samsung luôn nhận được sự chú ý đặc biệt của người dùng công nghệ Việt Nam",
+      "source": "Android Authority",
+      "url": "https://www.androidauthority.com/fold-9-battery-slim-rumor-3745568/",
+      "source_title": "Galaxy Z Fold 9 could somehow fit a bigger battery while getting slimmer",
+      "related_urls": [
+        "https://9to5google.com/2026/12/10/galaxy-z-fold-9-getting-a-bigger-battery-in-a-thinner-design-report/"
+      ],
       "signals": {
         "outlets": [
-          "9to5Mac"
+          "9to5Google",
+          "Android Authority"
         ],
-        "techmeme": true,
+        "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 4.0
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 4,
+      "title_vi": "Discord viết lại hoàn toàn ứng dụng bằng ngôn ngữ Rust giúp giảm ngốn tài nguyên",
+      "summary_vi": "Discord công bố dự án Project Phoenix viết lại ứng dụng trên PC bằng Rust để thay thế Electron, giúp tiết kiệm RAM, giảm tải CPU và tăng hiệu suất chơi game.",
+      "hot_level": 4,
+      "hot_reason": "Cải tiến lớn về hiệu năng của ứng dụng liên lạc phổ biến bậc nhất đối với game thủ và người dùng máy tính",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/software/applications/discord-rebuilt-using-rust-to-reduce-impact-on-pc-resources-and-gaming-performance-early-access-program-up-to-10x-less-resource-intensive-using-less-ram-and-cpu",
+      "source_title": "Discord rebuilt using Rust to reduce impact on PC resources and gaming performance",
+      "related_urls": [
+        "https://www.macrumors.com/2026/12/10/discord-rebuilt-app/"
+      ],
+      "signals": {
+        "outlets": [
+          "MacRumors",
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 5,
+      "title_vi": "Huawei giới thiệu Watch Air toàn cầu với thiết kế siêu mỏng",
+      "summary_vi": "Huawei Watch Air chính thức ra mắt thị trường quốc tế với phong cách tinh giản, nhấn mạnh vào chất liệu cao cấp cùng mức giá khởi điểm từ 380 Bảng Anh.",
+      "hot_level": 3,
+      "hot_reason": "Sản phẩm đồng hồ thông minh mới từ Huawei, thương hiệu phụ kiện đeo phổ biến tại Việt Nam",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/huawei_watch_air_handson-news-75863.php",
+      "source_title": "Huawei Watch Air hands-on",
+      "related_urls": [
+        "https://9to5mac.com/2026/12/11/apple-watch-air-huawei/"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Mac",
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 6,
+      "title_vi": "Gemini trên Chrome có thể tự động tạo và thực thi kỹ năng cho người dùng",
+      "summary_vi": "Google cập nhật cho Gemini trên trình duyệt Chrome khả năng tạo kỹ năng thông qua trò chuyện và tự động áp dụng các chỉ dẫn quen thuộc khi người dùng duyệt web.",
+      "hot_level": 3,
+      "hot_reason": "Tính năng AI tích hợp sâu vào trình duyệt Chrome tiếp cận trực tiếp hàng triệu người dùng hằng ngày",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/gemini_in_chrome_can_now_build_skills_with_you_and_use_them_automatically-news-75866.php",
+      "source_title": "Gemini in Chrome can now build skills with you and use them automatically",
+      "related_urls": [
+        "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+      ],
+      "signals": {
+        "outlets": [
+          "GSMArena",
+          "TechCrunch"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
       }
     },
     {
       "rank": 7,
-      "title_vi": "Google ra mắt mô hình nhận diện giọng nói Gemini hỗ trợ gần 100 ngôn ngữ",
-      "summary_vi": "Google giới thiệu hai mô hình AI ghi âm phiên âm mới gồm Gemini Transcribe Live 1 và Gemini Transcribe 1 với khả năng nhận diện giọng vùng miền tốt hơn. Các mô hình này đang được tích hợp trực tiếp vào YouTube, Chrome và ứng dụng Gemini.",
+      "title_vi": "Apple chia sẻ lý do giữ tính năng Custom EQ trên AirPods đơn giản",
+      "summary_vi": "Apple giải thích lý do tính năng cân bằng âm thanh Custom EQ trên hệ điều hành mới chỉ cho phép chỉnh dải âm cao, trung và trầm để giữ trải nghiệm trực quan nhất cho người dùng.",
       "hot_level": 3,
-      "hot_reason": "Nâng cấp AI nhận diện giọng nói quan trọng của Google tiếp cận rộng rãi người dùng hệ sinh thái Android.",
-      "source": "Android Authority",
-      "url": "https://www.androidauthority.com/google-gemini-transcribe-live-1-transcribe-1-3745377/",
-      "source_title": "Google’s new and improved transcription models are rolling out to YouTube, Chrome, and Gemini",
+      "hot_reason": "Thông tin hậu trường về tính năng âm thanh trên AirPods, phụ kiện tai nghe được dùng rất rộng rãi tại Việt Nam",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/11/apple-explains-why-the-new-custom-eq-feature-on-airpods-is-so-simple/",
+      "source_title": "Apple explains why the new Custom EQ feature on AirPods is so simple",
       "related_urls": [
-        "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+        "https://www.engadget.com/2343836/apple-airpods-custom-eq-development/"
       ],
       "signals": {
         "outlets": [
-          "Android Authority",
-          "The Verge"
+          "9to5Mac",
+          "Engadget"
         ],
         "techmeme": false,
         "hn_points": 0,
@@ -160,20 +164,20 @@
     },
     {
       "rank": 8,
-      "title_vi": "CEO Jensen Huang nhận mức lương 1 USD mỗi năm tại Nvidia đến năm 2028",
-      "summary_vi": "Hồ sơ công bố mới nhất từ Nvidia cho thấy CEO Jensen Huang sẽ chỉ nhận mức lương danh nghĩa 1 USD mỗi năm cho đến năm 2028. Toàn bộ tiền thưởng đi kèm cũng được hủy bỏ, tuy nhiên điều này mang tính biểu tượng do ông đang sở hữu khối tài sản khoảng 120 tỷ USD.",
+      "title_vi": "Google phát hành Android 17 QPR3 Beta 5.1 sửa lỗi cho máy Pixel",
+      "summary_vi": "Bản cập nhật Android 17 QPR3 Beta 5.1 vừa được tung ra cho các thiết bị Google Pixel nhằm tăng cường tính ổn định hệ thống.",
       "hot_level": 3,
-      "hot_reason": "Động thái tài chính gây chú ý của lãnh đạo hãng chip Nvidia sau các biến động quản trị gần đây.",
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2342311/nvidia-has-cut-jensen-huangs-annual-salary-to-1-until-2028/",
-      "source_title": "NVIDIA has cut Jensen Huang's annual salary to $1 until 2028",
+      "hot_reason": "Bản cập nhật phần mềm thử nghiệm mới của Google dành cho hệ điều hành Android",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/11/android-17-qpr3-beta-5-1-pixel/",
+      "source_title": "Google rolling out Android 17 QPR3 Beta 5.1 for Pixel [U]",
       "related_urls": [
-        "https://www.neowin.net/news/jensen-huang-will-get-1-a-year-as-nvidias-ceo-until-2028/?utm_source=rss"
+        "https://www.androidauthority.com/android-17-qpr3-beta-5-1-3745467/"
       ],
       "signals": {
         "outlets": [
-          "Engadget",
-          "Neowin"
+          "9to5Google",
+          "Android Authority"
         ],
         "techmeme": false,
         "hn_points": 0,
@@ -183,45 +187,47 @@
     },
     {
       "rank": 9,
-      "title_vi": "Nvidia Reflex 2 giảm độ trễ chính thức cập bến tựa game The Finals",
-      "summary_vi": "Nvidia đã chính thức kích hoạt công nghệ giảm độ trễ Reflex 2 với tính năng Frame Warp trong tựa game bắn súng The Finals. Đây là bản triển khai thực tế đầu tiên của công nghệ này kể từ khi được công bố tại CES 2025.",
+      "title_vi": "OnePlus lộ diện thiết kế Turbo 7 và cấu hình Turbo 7 Pro",
+      "summary_vi": "OnePlus công bố những hình ảnh thiết kế đầu tiên của Turbo 7 cùng thông tin về cấu hình và phụ kiện quạt tản nhiệt rời trên bản Turbo 7 Pro trước ngày ra mắt.",
       "hot_level": 3,
-      "hot_reason": "Công nghệ đồ họa mới của Nvidia dành cho cộng đồng game thủ PC sau gần hai năm chờ đợi.",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/video-games/pc-gaming/nvidias-reflex-2-with-frame-warp-latency-reduction-tech-finally-debuts-in-the-finals-reprojection-powered-technique-arrives-nearly-two-years-after-its-announcement",
-      "source_title": "Nvidia's Reflex 2 with Frame Warp latency-reduction tech finally debuts in The Finals",
+      "hot_reason": "Dòng smartphone hiệu năng cao mới từ thương hiệu quen thuộc với giới công nghệ",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/oneplus_turbo_7_design_revealed_turbo_7_pro_chipset_confirmed-news-75874.php",
+      "source_title": "OnePlus Turbo 7 design revealed, Turbo 7 Pro chipset confirmed",
       "related_urls": [
-        "https://wccftech.com/nvidia-reflex-2-arrives-the-finals-dlss-frame-generation/"
+        "https://www.gsmarena.com/oneplus_turbo_7_pros_design_and_colors_revealed_to_offer_a_pin_connected_fan-news-75855.php"
       ],
       "signals": {
         "outlets": [
-          "Tom's Hardware",
-          "Wccftech"
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 10,
+      "title_vi": "Trình duyệt Edge và Chrome cho phép trang web tự gợi ý cài đặt ứng dụng web",
+      "summary_vi": "Các trình duyệt Chromium bao gồm Microsoft Edge và Google Chrome áp dụng API mới cho phép các website hiển thị thông báo mời cài đặt web app ngay trên giao diện mà không cần tìm trong menu.",
+      "hot_level": 3,
+      "hot_reason": "Thay đổi trải nghiệm sử dụng ứng dụng web trên hai trình duyệt phổ biến nhất thế giới",
+      "source": "Windows Central",
+      "url": "https://www.windowscentral.com/microsoft/windows-11/microsoft-edge-and-other-chromium-browsers-now-let-sites-offer-app-installs-instead-of-hiding-them-in-menus",
+      "source_title": "Installing web apps is no longer hidden in Edge and Chrome",
+      "related_urls": [
+        "https://www.neowin.net/news/microsoft-edge-and-chrome-are-making-web-apps-easier-to-install/?utm_source=rss"
+      ],
+      "signals": {
+        "outlets": [
+          "Neowin",
+          "Windows Central"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
         "score": 3.0
-      }
-    },
-    {
-      "rank": 10,
-      "title_vi": "Dự án nguồn mở iDroid chạy thành công iOS 27 trên điện thoại Android",
-      "summary_vi": "Dự án nguồn mở iDroid vừa kích hoạt thành công phiên bản iOS 27.2.1 trên điện thoại chạy Android. Phần mềm này vận hành iOS như một ứng dụng bên trong Android, cho phép người dùng chuyển đổi qua lại thuận tiện mà không cần thay đổi hệ điều hành gốc.",
-      "hot_level": 3,
-      "hot_reason": "Thành tựu kỹ thuật độc lạ thu hút lượng tương tác rất lớn trong cộng đồng lập trình viên Hacker News.",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/12/10/ios-27-runs-on-android-open-source/",
-      "source_title": "iOS 27 Runs on Android Phones in New Open-Source Project",
-      "related_urls": [],
-      "signals": {
-        "outlets": [
-          "MacRumors"
-        ],
-        "techmeme": false,
-        "hn_points": 498,
-        "trends": [],
-        "score": 5.0
       }
     }
   ]
