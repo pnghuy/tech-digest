@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T04:53:52.264355+07:00",
+  "items": [
+    {
+      "rank": 1,
+      "title_vi": "Apple lên kế hoạch tái thiết kế Apple Watch và đại tu watchOS vào năm 2027",
+      "summary_vi": "Báo cáo cho biết Apple dự định đổi mới hoàn toàn thiết kế phần cứng dòng Apple Watch và tái tư duy toàn bộ hệ điều hành watchOS trong năm 2027. Động thái này nhằm mang đến bước lột xác lớn sau khi hãng giới thiệu kiểu dáng mỏng trên Series 10.",
+      "hot_level": 4,
+      "hot_reason": "Tin tức từ Techmeme về lộ trình nâng cấp thiết kế lớn của Apple Watch thu hút rất nhiều người dùng hâm mộ Apple tại Việt Nam.",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/",
+      "source_title": "Apple planning multiple Apple Watch redesigns, watchOS ‘rethink’ in 2027: report",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "9to5Mac"
+        ],
+        "techmeme": true,
+        "hn_points": 0,
+        "trends": [],
+        "score": 4.0
+      }
+    },
+    {
+      "rank": 2,
+      "title_vi": "Lỗi GitHub vô tình làm lộ Baidu dùng hơn 6.000 GPU Nvidia B300 bị cấm để huấn luyện AI",
+      "summary_vi": "Báo cáo sửa lỗi trên GitHub vừa bị xóa tiết lộ Baidu đã huấn luyện mô hình ERNIE-5.5-Omni-Flash trên cụm 768 node với 6.144 GPU Nvidia dòng B300 bị cấm. Dù thông tin bị xóa chỉ sau vài phút nhưng đã bị cộng đồng ghi lại.",
+      "hot_level": 4,
+      "hot_reason": "Vấn đề lách lệnh cấm chip đồ họa AI của Nvidia phục vụ huấn luyện mô hình lớn đang là tâm điểm công nghệ toàn cầu.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3",
+      "source_title": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs",
+      "related_urls": [
+        "https://wccftech.com/a-routine-baidu-bug-report-just-exposed-its-hidden-stash-of-6144-nvidia-b300-gpus-scrubbed-within-3-minutes-but-still-caught/"
+      ],
+      "signals": {
+        "outlets": [
+          "Tom's Hardware",
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 3,
+      "title_vi": "Apple dự kiến đại tu khả năng đa nhiệm trên iOS 28",
+      "summary_vi": "Mark Gurman từ Bloomberg tiết lộ Apple đang tập trung tái tư duy trải nghiệm đa nhiệm cho iPhone trên phiên bản iOS 28 ra mắt năm tới. Đây là bước đi tiếp nối các tính năng đa nhiệm nâng cao vừa được phát triển gần đây.",
+      "hot_level": 4,
+      "hot_reason": "Cải tiến đa nhiệm trên iOS luôn là chủ đề nhận được sự quan tâm đặc biệt từ người dùng iPhone.",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/13/ios-28-multitasking-revamp-rumor/",
+      "source_title": "iOS 28 Rumored to Revamp iPhone's Multitasking System",
+      "related_urls": [
+        "https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Mac",
+          "MacRumors"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 4,
+      "title_vi": "Lộ diện các dòng máy Mac mới Apple dự kiến ra mắt vào năm tới",
+      "summary_vi": "Theo báo cáo mới, Apple chuẩn bị tung ra các mẫu MacBook Neo dùng chip A19 Pro cùng RAM 12GB bên cạnh các thế hệ MacBook Air và MacBook Pro mới. Hãng đặt mục tiêu làm mới danh mục máy tính xách tay trong sự kiện kỷ niệm lớn.",
+      "hot_level": 4,
+      "hot_reason": "Lộ trình sản phẩm máy Mac và mẫu MacBook chạy vi xử lý mới là chủ đề được người yêu công nghệ săn đón.",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/13/new-macs-next-year-report/",
+      "source_title": "Apple Aims to Release These New Macs Next Year",
+      "related_urls": [
+        "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+      ],
+      "signals": {
+        "outlets": [
+          "MacRumors",
+          "TechCrunch"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 5,
+      "title_vi": "AI bẻ khóa mã hóa HDMI bằng khóa riêng rò rỉ từ firmware màn hình, thu trọn video 4K từ Netflix",
+      "summary_vi": "Nhà nghiên cứu đã dùng tác tử AI trích xuất 12 khóa riêng bị bỏ quên trong firmware công khai của 303 mẫu màn hình gồm cả Samsung và LG để vượt qua bảo vệ HDCP 2.x. Lỗ hổng này cho phép chặn và ghi lại trực tiếp các luồng video 4K được mã hóa.",
+      "hot_level": 3,
+      "hot_reason": "Lỗ hổng bảo mật nghiêm trọng liên quan đến chuẩn hiển thị HDMI và các thương hiệu phổ biến như LG, Samsung.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+      "source_title": "AI agent cracks HDMI video encryption with private keys pulled from monitor firmwares, intercepts and records 4K Netflix video",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 200,
+        "trends": [],
+        "score": 2.0
+      }
+    },
+    {
+      "rank": 6,
+      "title_vi": "iPhone Pro và Pro Max năm tới dự kiến được đại tu thiết kế toàn diện",
+      "summary_vi": "Mark Gurman từ Bloomberg cho biết bộ đôi iPhone Pro và Pro Max tiếp theo sẽ là đợt lột xác lớn về diện mạo so với thế hệ tiền nhiệm. Các thiết bị được kỳ vọng sẽ sở hữu phong cách thiết kế hoàn toàn mới kỷ niệm chặng đường phát triển của iPhone.",
+      "hot_level": 3,
+      "hot_reason": "Tin rò rỉ về ngoại hình thế hệ iPhone Pro cao cấp luôn kích thích lưu lượng truy cập lớn từ độc giả trong nước.",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/13/iphone-major-overhaul-next-year-rumor/",
+      "source_title": "iPhone Pro and Pro Max Rumored to Receive 'Major Overhaul' Next Year",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "MacRumors"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 7,
+      "title_vi": "Samsung chuẩn bị bổ sung tính năng nhận diện giấc ngủ cho Galaxy Buds4 và Buds4 Pro",
+      "summary_vi": "Nhiều dấu hiệu cho thấy Samsung đang đưa tính năng tự động dừng phát đa phương tiện khi người dùng ngủ quên lên dòng Galaxy Buds4 và Buds4 Pro. Tính năng phát hiện giấc ngủ này trước đó từng xuất hiện lần đầu trên tai nghe dạng kẹp Galaxy Buds On.",
+      "hot_level": 3,
+      "hot_reason": "Cập nhật tính năng thiết thực cho dòng tai nghe không dây Galaxy Buds rất phổ biến của Samsung.",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/samsung_is_reportedly_preparing_sleep_detection_for_the_galaxy_buds4_and_buds4_pro-news-75891.php",
+      "source_title": "Samsung is reportedly preparing sleep detection for the Galaxy Buds4 and Buds4 Pro",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 8,
+      "title_vi": "Công cụ lập trình AI Antigravity của Google bị tố gây hao mòn ổ cứng SSD nghiêm trọng",
+      "summary_vi": "Nhiều lập trình viên phản ánh công cụ hỗ trợ viết code Antigravity của Google liên tục ghi dữ liệu quá mức khiến ổ cứng SSD nhanh hỏng. Thậm chí có người dùng ghi nhận mức dung lượng ghi chép lên tới 210TB chỉ trong thời gian ngắn.",
+      "hot_level": 3,
+      "hot_reason": "Sự cố phần mềm làm ảnh hưởng trực tiếp tới độ bền phần cứng máy tính thu hút nhiều người dùng chú ý.",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/googles-antigravity-ai-coding-tool-is-reportedly-wearing-down-ssds-with-one-user-recording-a-staggering-210tb-of-writes/",
+      "source_title": "Google’s Antigravity AI Coding Tool Is Reportedly Wearing Down SSDs, With One User Recording A Staggering 210TB Of Writes",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 9,
+      "title_vi": "Huawei chuẩn bị công bố bộ nhớ HBM tùy biến 64 kênh với bus 4.096-bit",
+      "summary_vi": "Huawei dự kiến giới thiệu chi tiết bộ nhớ băng thông cao tùy biến mới có giao tiếp 4.096-bit tại hội nghị ISSCC 2027. Thiết kế 5 lớp liên kết lai này tăng gấp đôi độ rộng chuẩn HBM4 nhằm vượt qua rào cản hạn chế tiến trình sản xuất.",
+      "hot_level": 3,
+      "hot_reason": "Bước tiến đột phá về phần cứng bán dẫn và bộ nhớ băng thông cao tự phát triển của Huawei.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits",
+      "source_title": "Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 10,
+      "title_vi": "Giá RAM bán lẻ tiếp tục tăng vọt bất chấp giá chip nhớ DDR5 giao ngay giảm 10%",
+      "summary_vi": "Dù dữ liệu thị trường cho thấy giá chip DDR5 16Gb giảm 10%, giá các bộ kit RAM bán lẻ vẫn liên tục tăng cao kỷ lục với mức tăng đến 124 USD cho kit 64GB tại Nhật Bản. Nghịch lý này đang gây áp lực lớn lên chi phí xây dựng cấu hình PC của người dùng.",
+      "hot_level": 3,
+      "hot_reason": "Biến động giá phần cứng máy tính và linh kiện RAM DDR5 luôn là chủ đề được dân công nghệ quan tâm.",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/despite-ddr5-spot-prices-dropping-by-10-retail-ram-prices-continue-to-soar/",
+      "source_title": "Despite DDR5 Spot Prices Dropping By 10%, Retail RAM Prices Continue To Soar With 64 GB Kit Jumping By $124 In Japan",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    }
+  ]
+}
