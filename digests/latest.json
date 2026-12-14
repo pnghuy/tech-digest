@@ -1,43 +1,151 @@
 {
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T04:53:52.264355+07:00",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T04:53:52.424454+07:00",
   "items": [
     {
       "rank": 1,
-      "title_vi": "Apple lên kế hoạch tái thiết kế Apple Watch và đại tu watchOS vào năm 2027",
-      "summary_vi": "Báo cáo cho biết Apple dự định đổi mới hoàn toàn thiết kế phần cứng dòng Apple Watch và tái tư duy toàn bộ hệ điều hành watchOS trong năm 2027. Động thái này nhằm mang đến bước lột xác lớn sau khi hãng giới thiệu kiểu dáng mỏng trên Series 10.",
-      "hot_level": 4,
-      "hot_reason": "Tin tức từ Techmeme về lộ trình nâng cấp thiết kế lớn của Apple Watch thu hút rất nhiều người dùng hâm mộ Apple tại Việt Nam.",
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/",
-      "source_title": "Apple planning multiple Apple Watch redesigns, watchOS ‘rethink’ in 2027: report",
-      "related_urls": [],
+      "title_vi": "Apple chính thức phát hành iOS 27.3 cùng loạt bản cập nhật hệ điều hành mới",
+      "summary_vi": "Apple vừa tung ra bản cập nhật iOS 27.3 hỗ trợ mở khóa khuôn mặt cho iPhone Duo, cải tiến ứng dụng Sức khỏe và mở rộng khả năng của trợ lý ảo Siri AI. Đi kèm với đó là các bản cập nhật iPadOS 27.3, macOS 27.3 và watchOS 27.3 cho toàn bộ hệ sinh thái.",
+      "hot_level": 5,
+      "hot_reason": "Bản cập nhật hệ điều hành lớn của Apple luôn là tâm điểm chú ý hàng đầu của cộng đồng công nghệ Việt Nam",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/ios_273_is_out_with_face_unlock_for_the_iphone_duo_and_a_new_health_app-news-75908.php",
+      "source_title": "iOS 27.3 is out with face unlock for the iPhone Duo and a new Health app",
+      "related_urls": [
+        "https://9to5mac.com/2026/12/14/iphone-duo-upgraded-three-new-features-in-ios-27-3/",
+        "https://9to5mac.com/2026/12/14/ios-27-3-gives-shortcuts-app-these-new-and-improved-features/",
+        "https://www.engadget.com/2345672/apples-redesigned-health-app-is-here-as-ios-273-goes-live/",
+        "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability"
+      ],
       "signals": {
         "outlets": [
-          "9to5Mac"
+          "9to5Mac",
+          "Engadget",
+          "GSMArena",
+          "MacRumors",
+          "The Verge"
         ],
         "techmeme": true,
         "hn_points": 0,
         "trends": [],
-        "score": 4.0
+        "score": 12.0
       }
     },
     {
       "rank": 2,
-      "title_vi": "Lỗi GitHub vô tình làm lộ Baidu dùng hơn 6.000 GPU Nvidia B300 bị cấm để huấn luyện AI",
-      "summary_vi": "Báo cáo sửa lỗi trên GitHub vừa bị xóa tiết lộ Baidu đã huấn luyện mô hình ERNIE-5.5-Omni-Flash trên cụm 768 node với 6.144 GPU Nvidia dòng B300 bị cấm. Dù thông tin bị xóa chỉ sau vài phút nhưng đã bị cộng đồng ghi lại.",
-      "hot_level": 4,
-      "hot_reason": "Vấn đề lách lệnh cấm chip đồ họa AI của Nvidia phục vụ huấn luyện mô hình lớn đang là tâm điểm công nghệ toàn cầu.",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3",
-      "source_title": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs",
+      "title_vi": "OpenAI ra mắt Skydive giúp ChatGPT điều khiển máy tính bằng giọng nói",
+      "summary_vi": "OpenAI vừa nâng cấp ứng dụng ChatGPT trên macOS với tính năng Skydive, cho phép người dùng điều khiển máy tính hoàn toàn bằng giọng nói. Hệ thống có tốc độ phản hồi gần như tức thì và được giới thiệu là xử lý tác vụ nhanh hơn cả thao tác thủ công của con người.",
+      "hot_level": 5,
+      "hot_reason": "Bước tiến lớn về AI điều khiển thiết bị từ OpenAI thu hút độ phủ sóng truyền thông cực lớn",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "source_title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
       "related_urls": [
-        "https://wccftech.com/a-routine-baidu-bug-report-just-exposed-its-hidden-stash-of-6144-nvidia-b300-gpus-scrubbed-within-3-minutes-but-still-caught/"
+        "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+        "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/"
       ],
       "signals": {
         "outlets": [
-          "Tom's Hardware",
-          "Wccftech"
+          "Engadget",
+          "TechCrunch",
+          "The Verge"
+        ],
+        "techmeme": true,
+        "hn_points": 0,
+        "trends": [],
+        "score": 8.0
+      }
+    },
+    {
+      "rank": 3,
+      "title_vi": "Anthropic cho phép dùng Claude tạo widget màn hình chính chỉ bằng một câu lệnh",
+      "summary_vi": "Anthropic vừa bổ sung tính năng mới cho Claude, cho phép người dùng mô tả và tạo trực tiếp các tiện ích widget cho màn hình chính trên iOS lẫn Android. Tính năng hiện đang ở giai đoạn thử nghiệm beta và hoạt động dựa trên câu lệnh văn bản.",
+      "hot_level": 4,
+      "hot_reason": "Tính năng hữu ích thực tế từ đối thủ lớn của ChatGPT trên cả hai nền tảng di động phổ biến",
+      "source": "Neowin",
+      "url": "https://www.neowin.net/news/you-can-now-ask-claude-to-build-widgets-for-your-phones-home-screen/?utm_source=rss",
+      "source_title": "You can now ask Claude to build widgets for your phone's home screen",
+      "related_urls": [
+        "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
+        "https://9to5mac.com/2026/12/14/claude-custom-iphone-home-screen-widgets/"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Mac",
+          "Engadget",
+          "Neowin"
+        ],
+        "techmeme": true,
+        "hn_points": 0,
+        "trends": [],
+        "score": 8.0
+      }
+    },
+    {
+      "rank": 4,
+      "title_vi": "Apple phát hành macOS Golden Gate 27.3 với Safari tab dọc và Live Activities",
+      "summary_vi": "Bản cập nhật macOS Golden Gate 27.3 chính thức đến tay người dùng máy Mac, bổ sung tính năng Live Activities và bố cục tab dọc trên trình duyệt Safari. Bản cập nhật cũng đi kèm các tùy chọn mới nhằm quản lý quyền riêng tư cho các tính năng AI.",
+      "hot_level": 4,
+      "hot_reason": "Cập nhật tính năng trực quan mới cho hệ điều hành máy tính macOS được đông đảo người dùng quan tâm",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/14/apple-releases-macos-27-3/",
+      "source_title": "Apple Releases macOS Golden Gate 27.3 With Live Activities, Safari Vertical Tabs, AI Privacy Controls and More",
+      "related_urls": [
+        "https://9to5mac.com/2026/12/14/apple-releases-macos-27-3-golden-gate-heres-everything-new/",
+        "https://9to5mac.com/2026/12/14/apple-releases-ipados-27-3-heres-everything-new-for-ipad/"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Mac",
+          "MacRumors"
+        ],
+        "techmeme": true,
+        "hn_points": 0,
+        "trends": [],
+        "score": 6.0
+      }
+    },
+    {
+      "rank": 5,
+      "title_vi": "Apple hoãn ra mắt Siri Recap và Live Rewind trên Apple Watch do lo ngại quyền riêng tư",
+      "summary_vi": "Apple đã quyết định loại bỏ hai tính năng ghi nhận âm thanh thông minh Siri Recap và Live Rewind khỏi bản cập nhật watchOS 27.3 chính thức. Hãng cho biết cần thêm thời gian tinh chỉnh sau khi vấp phải phản ứng gay gắt từ người dùng về nguy cơ thiết bị luôn ở trạng thái nghe lén.",
+      "hot_level": 4,
+      "hot_reason": "Sự cố liên quan đến tính năng AI và quyền riêng tư người dùng trên dòng thiết bị đeo Apple Watch",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/14/apple-watch-siri-recap-delayed/",
+      "source_title": "Apple Watch's Siri Recap and Live Rewind Delayed After Privacy Backlash",
+      "related_urls": [
+        "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/",
+        "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+      ],
+      "signals": {
+        "outlets": [
+          "Engadget",
+          "MacRumors",
+          "TechCrunch"
+        ],
+        "techmeme": true,
+        "hn_points": 0,
+        "trends": [],
+        "score": 8.0
+      }
+    },
+    {
+      "rank": 6,
+      "title_vi": "Google ra mắt Gemini Agent miễn phí cạnh tranh đối thủ",
+      "summary_vi": "Google chính thức giới thiệu Gemini Agent dành cho người dùng cá nhân trong ứng dụng Gemini, cung cấp trải nghiệm trò chuyện liên tục và chủ động gửi thông báo. Công cụ này được phát hành tại Mỹ, Canada, Úc và Hàn Quốc nhằm cạnh tranh trực tiếp với các trợ lý AI từ OpenAI và Anthropic.",
+      "hot_level": 4,
+      "hot_reason": "Google trực tiếp tham chiến mảng AI agent cá nhân miễn phí đối đầu các đối thủ lớn",
+      "source": "Android Authority",
+      "url": "https://www.androidauthority.com/google-gemini-agent-launch-3746276/",
+      "source_title": "Google takes on ChatGPT Dots and Claude Duet with its free Gemini Agent",
+      "related_urls": [
+        "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+      ],
+      "signals": {
+        "outlets": [
+          "Android Authority",
+          "TechCrunch"
         ],
         "techmeme": false,
         "hn_points": 0,
@@ -46,16 +154,16 @@
       }
     },
     {
-      "rank": 3,
-      "title_vi": "Apple dự kiến đại tu khả năng đa nhiệm trên iOS 28",
-      "summary_vi": "Mark Gurman từ Bloomberg tiết lộ Apple đang tập trung tái tư duy trải nghiệm đa nhiệm cho iPhone trên phiên bản iOS 28 ra mắt năm tới. Đây là bước đi tiếp nối các tính năng đa nhiệm nâng cao vừa được phát triển gần đây.",
-      "hot_level": 4,
-      "hot_reason": "Cải tiến đa nhiệm trên iOS luôn là chủ đề nhận được sự quan tâm đặc biệt từ người dùng iPhone.",
+      "rank": 7,
+      "title_vi": "Rò rỉ Apple sẽ khai tử màn hình Mini-LED trên MacBook Pro từ năm 2027",
+      "summary_vi": "Nguồn tin từ Mark Gurman cho biết Apple có thể ngừng trang bị tấm nền Mini-LED trên các dòng MacBook Pro cao cấp từ mùa thu năm sau. Hãng dự kiến sẽ làm mới danh mục máy tính xách tay với ba mẫu MacBook Pro mới trong kế hoạch nâng cấp công nghệ hiển thị tiếp theo.",
+      "hot_level": 3,
+      "hot_reason": "Thông tin định hướng phần cứng và công nghệ màn hình tương lai của dòng máy Mac cao cấp",
       "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/12/13/ios-28-multitasking-revamp-rumor/",
-      "source_title": "iOS 28 Rumored to Revamp iPhone's Multitasking System",
+      "url": "https://www.macrumors.com/2026/12/14/apple-to-discontinue-mini-led-macbook-pro-in-2027/",
+      "source_title": "Apple Could Discontinue Mini-LED MacBook Pro Models in 2027",
       "related_urls": [
-        "https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/"
+        "https://9to5mac.com/2026/12/14/new-macbook-pros-coming-next-year-details/"
       ],
       "signals": {
         "outlets": [
@@ -69,21 +177,21 @@
       }
     },
     {
-      "rank": 4,
-      "title_vi": "Lộ diện các dòng máy Mac mới Apple dự kiến ra mắt vào năm tới",
-      "summary_vi": "Theo báo cáo mới, Apple chuẩn bị tung ra các mẫu MacBook Neo dùng chip A19 Pro cùng RAM 12GB bên cạnh các thế hệ MacBook Air và MacBook Pro mới. Hãng đặt mục tiêu làm mới danh mục máy tính xách tay trong sự kiện kỷ niệm lớn.",
-      "hot_level": 4,
-      "hot_reason": "Lộ trình sản phẩm máy Mac và mẫu MacBook chạy vi xử lý mới là chủ đề được người yêu công nghệ săn đón.",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/12/13/new-macs-next-year-report/",
-      "source_title": "Apple Aims to Release These New Macs Next Year",
+      "rank": 8,
+      "title_vi": "Giải pháp mã nguồn mở ghép bộ nhớ VRAM trực tiếp giữa card đồ họa Nvidia và AMD",
+      "summary_vi": "Một lập trình viên độc lập đã phát triển phần mềm VRAMShare cho phép các mẫu card đồ họa Nvidia và AMD Radeon trên cùng một máy chạy Linux chia sẻ bộ nhớ VRAM trực tiếp mà không qua RAM hệ thống. Giải pháp này giúp tăng 20% hiệu năng huấn luyện mô hình AI khi tận dụng hai mẫu card đời cũ.",
+      "hot_level": 3,
+      "hot_reason": "Đột phá kỹ thuật phần cứng PC giúp kết hợp linh kiện đồ họa từ hai đối thủ truyền kiếp",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/gpus/devs-open-source-program-lets-nvidia-and-amd-gpus-share-vram-directly-in-one-pc-rtx-3080-and-radeon-rx-6800-xt-train-an-ai-model-20-percent-faster-by-skipping-system-ram-using-vramshare",
+      "source_title": "Dev's open-source program lets Nvidia and AMD GPUs share VRAM directly in one PC",
       "related_urls": [
-        "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+        "https://wccftech.com/developer-gets-nvidia-and-amd-gpus-to-share-vram-directly-boosting-ai-training-performance-by-20-with-two-older-gaming-gpus/"
       ],
       "signals": {
         "outlets": [
-          "MacRumors",
-          "TechCrunch"
+          "Tom's Hardware",
+          "Wccftech"
         ],
         "techmeme": false,
         "hn_points": 0,
@@ -92,94 +200,14 @@
       }
     },
     {
-      "rank": 5,
-      "title_vi": "AI bẻ khóa mã hóa HDMI bằng khóa riêng rò rỉ từ firmware màn hình, thu trọn video 4K từ Netflix",
-      "summary_vi": "Nhà nghiên cứu đã dùng tác tử AI trích xuất 12 khóa riêng bị bỏ quên trong firmware công khai của 303 mẫu màn hình gồm cả Samsung và LG để vượt qua bảo vệ HDCP 2.x. Lỗ hổng này cho phép chặn và ghi lại trực tiếp các luồng video 4K được mã hóa.",
-      "hot_level": 3,
-      "hot_reason": "Lỗ hổng bảo mật nghiêm trọng liên quan đến chuẩn hiển thị HDMI và các thương hiệu phổ biến như LG, Samsung.",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
-      "source_title": "AI agent cracks HDMI video encryption with private keys pulled from monitor firmwares, intercepts and records 4K Netflix video",
-      "related_urls": [],
-      "signals": {
-        "outlets": [
-          "Tom's Hardware"
-        ],
-        "techmeme": false,
-        "hn_points": 200,
-        "trends": [],
-        "score": 2.0
-      }
-    },
-    {
-      "rank": 6,
-      "title_vi": "iPhone Pro và Pro Max năm tới dự kiến được đại tu thiết kế toàn diện",
-      "summary_vi": "Mark Gurman từ Bloomberg cho biết bộ đôi iPhone Pro và Pro Max tiếp theo sẽ là đợt lột xác lớn về diện mạo so với thế hệ tiền nhiệm. Các thiết bị được kỳ vọng sẽ sở hữu phong cách thiết kế hoàn toàn mới kỷ niệm chặng đường phát triển của iPhone.",
-      "hot_level": 3,
-      "hot_reason": "Tin rò rỉ về ngoại hình thế hệ iPhone Pro cao cấp luôn kích thích lưu lượng truy cập lớn từ độc giả trong nước.",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/12/13/iphone-major-overhaul-next-year-rumor/",
-      "source_title": "iPhone Pro and Pro Max Rumored to Receive 'Major Overhaul' Next Year",
-      "related_urls": [],
-      "signals": {
-        "outlets": [
-          "MacRumors"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 1.0
-      }
-    },
-    {
-      "rank": 7,
-      "title_vi": "Samsung chuẩn bị bổ sung tính năng nhận diện giấc ngủ cho Galaxy Buds4 và Buds4 Pro",
-      "summary_vi": "Nhiều dấu hiệu cho thấy Samsung đang đưa tính năng tự động dừng phát đa phương tiện khi người dùng ngủ quên lên dòng Galaxy Buds4 và Buds4 Pro. Tính năng phát hiện giấc ngủ này trước đó từng xuất hiện lần đầu trên tai nghe dạng kẹp Galaxy Buds On.",
-      "hot_level": 3,
-      "hot_reason": "Cập nhật tính năng thiết thực cho dòng tai nghe không dây Galaxy Buds rất phổ biến của Samsung.",
-      "source": "GSMArena",
-      "url": "https://www.gsmarena.com/samsung_is_reportedly_preparing_sleep_detection_for_the_galaxy_buds4_and_buds4_pro-news-75891.php",
-      "source_title": "Samsung is reportedly preparing sleep detection for the Galaxy Buds4 and Buds4 Pro",
-      "related_urls": [],
-      "signals": {
-        "outlets": [
-          "GSMArena"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 1.0
-      }
-    },
-    {
-      "rank": 8,
-      "title_vi": "Công cụ lập trình AI Antigravity của Google bị tố gây hao mòn ổ cứng SSD nghiêm trọng",
-      "summary_vi": "Nhiều lập trình viên phản ánh công cụ hỗ trợ viết code Antigravity của Google liên tục ghi dữ liệu quá mức khiến ổ cứng SSD nhanh hỏng. Thậm chí có người dùng ghi nhận mức dung lượng ghi chép lên tới 210TB chỉ trong thời gian ngắn.",
-      "hot_level": 3,
-      "hot_reason": "Sự cố phần mềm làm ảnh hưởng trực tiếp tới độ bền phần cứng máy tính thu hút nhiều người dùng chú ý.",
-      "source": "Wccftech",
-      "url": "https://wccftech.com/googles-antigravity-ai-coding-tool-is-reportedly-wearing-down-ssds-with-one-user-recording-a-staggering-210tb-of-writes/",
-      "source_title": "Google’s Antigravity AI Coding Tool Is Reportedly Wearing Down SSDs, With One User Recording A Staggering 210TB Of Writes",
-      "related_urls": [],
-      "signals": {
-        "outlets": [
-          "Wccftech"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 1.0
-      }
-    },
-    {
       "rank": 9,
-      "title_vi": "Huawei chuẩn bị công bố bộ nhớ HBM tùy biến 64 kênh với bus 4.096-bit",
-      "summary_vi": "Huawei dự kiến giới thiệu chi tiết bộ nhớ băng thông cao tùy biến mới có giao tiếp 4.096-bit tại hội nghị ISSCC 2027. Thiết kế 5 lớp liên kết lai này tăng gấp đôi độ rộng chuẩn HBM4 nhằm vượt qua rào cản hạn chế tiến trình sản xuất.",
+      "title_vi": "CPU Intel Nova Lake hỗ trợ chuẩn RAM DDR5-8000 mặc định",
+      "summary_vi": "Sơ đồ bo mạch chủ rò rỉ cho thấy thế hệ vi xử lý máy bàn Intel Nova Lake tiếp theo sẽ hỗ trợ chuẩn bộ nhớ DDR5-8000 ngay từ thiết lập mặc định. Tuy nhiên, mức giá các bộ nhớ RAM 32GB tốc độ cao này hiện khởi điểm ở mức rất đắt đỏ, có thể vượt cả giá của CPU đầu bảng.",
       "hot_level": 3,
-      "hot_reason": "Bước tiến đột phá về phần cứng bán dẫn và bộ nhớ băng thông cao tự phát triển của Huawei.",
+      "hot_reason": "Thông tin rò rỉ quan trọng về thế hệ vi xử lý máy bàn tiếp theo của Intel và chuẩn RAM cao cấp",
       "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits",
-      "source_title": "Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show",
+      "url": "https://www.tomshardware.com/pc-components/cpus/intel-nova-lake-cpus-unlock-native-ddr5-8000-your-ram-could-cost-more-than-the-cpu",
+      "source_title": "Intel Nova Lake CPUs unlock native DDR5-8000, but 32GB kits start at $710",
       "related_urls": [],
       "signals": {
         "outlets": [
@@ -193,22 +221,25 @@
     },
     {
       "rank": 10,
-      "title_vi": "Giá RAM bán lẻ tiếp tục tăng vọt bất chấp giá chip nhớ DDR5 giao ngay giảm 10%",
-      "summary_vi": "Dù dữ liệu thị trường cho thấy giá chip DDR5 16Gb giảm 10%, giá các bộ kit RAM bán lẻ vẫn liên tục tăng cao kỷ lục với mức tăng đến 124 USD cho kit 64GB tại Nhật Bản. Nghịch lý này đang gây áp lực lớn lên chi phí xây dựng cấu hình PC của người dùng.",
+      "title_vi": "Motorola hé lộ mẫu điện thoại màn hình gập Razr Flex cạnh tranh dòng Galaxy Z Fold",
+      "summary_vi": "Motorola vừa công bố đoạn teaser chuẩn bị cho sự kiện CES, hé lộ tên gọi của mẫu điện thoại màn hình gập dạng quyển sách Razr Flex 27. Thiết bị này được xem là đối thủ cạnh tranh trực tiếp với các dòng điện thoại gập kích thước lớn của Samsung trên thị trường.",
       "hot_level": 3,
-      "hot_reason": "Biến động giá phần cứng máy tính và linh kiện RAM DDR5 luôn là chủ đề được dân công nghệ quan tâm.",
-      "source": "Wccftech",
-      "url": "https://wccftech.com/despite-ddr5-spot-prices-dropping-by-10-retail-ram-prices-continue-to-soar/",
-      "source_title": "Despite DDR5 Spot Prices Dropping By 10%, Retail RAM Prices Continue To Soar With 64 GB Kit Jumping By $124 In Japan",
-      "related_urls": [],
+      "hot_reason": "Thiết bị màn hình gập mới chuẩn bị ra mắt hứa hẹn gia tăng cạnh tranh ở phân khúc cao cấp",
+      "source": "Android Authority",
+      "url": "https://www.androidauthority.com/motorola-razr-flex-ces-teaser-3746228/",
+      "source_title": "Motorola CES teaser drops a major clue about the Razr Flex 27 name",
+      "related_urls": [
+        "https://www.gsmarena.com/motorola_razr_27_has_its_name_confirmed_by_a_new_certification-news-75903.php"
+      ],
       "signals": {
         "outlets": [
-          "Wccftech"
+          "Android Authority",
+          "GSMArena"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 1.0
+        "score": 3.0
       }
     }
   ]
