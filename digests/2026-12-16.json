@@ -1,0 +1,240 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T04:54:02.661644+07:00",
+  "items": [
+    {
+      "rank": 1,
+      "title_vi": "Google đưa tính năng tự động hóa máy tính Gemini lên Mac hoàn toàn miễn phí",
+      "summary_vi": "Google cung cấp miễn phí tính năng điều khiển máy tính của Gemini trên ứng dụng macOS giúp xử lý các tác vụ lặp đi lặp lại ở cửa sổ nền. Tính năng này cũng đi kèm nhiều tích hợp sâu với ứng dụng Mail và Messages.",
+      "hot_level": 5,
+      "hot_reason": "Tin cực nóng được nhiều trang lớn đưa tin cùng lúc và có mặt trên Techmeme về trợ lý AI phổ biến.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "source_title": "Gemini’s computer use is now free on Mac",
+      "related_urls": [
+        "https://9to5google.com/2026/12/15/gemini-mac-messages-mail/",
+        "https://9to5google.com/2026/12/15/gemini-mac-messages-mail/"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Google",
+          "9to5Mac",
+          "The Verge"
+        ],
+        "techmeme": true,
+        "hn_points": 0,
+        "trends": [],
+        "score": 8.0
+      }
+    },
+    {
+      "rank": 2,
+      "title_vi": "Nvidia tạm dừng xuất khẩu một số chip AI sang thị trường Trung Quốc",
+      "summary_vi": "Nvidia bất ngờ tạm dừng các chuyến hàng chứa nhiều chip AI sang Trung Quốc dù hoạt động này vẫn được pháp luật Mỹ cho phép. Động thái này khiến nhiều đơn hàng lớn trị giá hàng chục tỷ USD đối mặt với rủi ro.",
+      "hot_level": 5,
+      "hot_reason": "Sự kiện thương mại và cấm vận chip lớn tác động mạnh tới thị trường công nghệ toàn cầu.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "source_title": "Nvidia reportedly pauses AI chip shipments to China",
+      "related_urls": [
+        "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business",
+        "https://www.neowin.net/reports/nvidia-faces-a-new-setback-in-its-ai-chip-business-in-china/?utm_source=rss"
+      ],
+      "signals": {
+        "outlets": [
+          "Neowin",
+          "TechCrunch",
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 5.0
+      }
+    },
+    {
+      "rank": 3,
+      "title_vi": "Google công bố mô hình âm nhạc Lyria 4 với khả năng kiểm soát sáng tạo cao hơn",
+      "summary_vi": "Google DeepMind giới thiệu Lyria 4 cho phép tạo nhạc bằng AI bắt đầu từ một dàn ý cấu trúc bài hát rõ ràng. Công cụ hỗ trợ biến các mẫu âm thanh thành bài hát hoàn chỉnh với các tùy chọn chỉnh sửa chi tiết.",
+      "hot_level": 4,
+      "hot_reason": "Sản phẩm AI tạo sinh mới từ Google được cộng đồng và nhiều trang công nghệ quan tâm.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+      "source_title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+      "related_urls": [
+        "https://www.androidauthority.com/google-lyria-4-released-flow-music-3746731/"
+      ],
+      "signals": {
+        "outlets": [
+          "Android Authority",
+          "The Verge"
+        ],
+        "techmeme": true,
+        "hn_points": 0,
+        "trends": [],
+        "score": 6.0
+      }
+    },
+    {
+      "rank": 4,
+      "title_vi": "Samsung có thể tạm hoãn kế hoạch triển khai gói cước trả phí Galaxy AI Premium",
+      "summary_vi": "Samsung dường như đang xem xét lại kế hoạch thu phí một số tính năng Galaxy AI thông qua gói cao cấp. Các giới hạn số lượng video và mô tả cao cấp đã bị gỡ bỏ trong các bản dựng gần đây.",
+      "hot_level": 4,
+      "hot_reason": "Tin tức liên quan đến thương hiệu Samsung và tính năng AI rất được người dùng Việt Nam chú ý.",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/samsung_may_be_putting_its_paid_galaxy_ai_premium_plan_on_hold-news-75920.php",
+      "source_title": "Samsung may be putting its paid Galaxy AI Premium plan on hold",
+      "related_urls": [
+        "https://www.androidauthority.com/samsung-galaxy-ai-premium-plan-on-hold-leak-3746551/"
+      ],
+      "signals": {
+        "outlets": [
+          "Android Authority",
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 5,
+      "title_vi": "Rò rỉ thông tin iPhone 20 Pro có thể dùng khung camera bằng titan và chỉ hỗ trợ eSIM",
+      "summary_vi": "Các tin đồn mới cho biết dòng iPhone 20 Pro cao cấp sắp tới có thể trang bị khu vực camera làm bằng titan kết hợp thiết kế trong suốt bên trong. Toàn bộ dòng sản phẩm này cũng được cho là sẽ loại bỏ khe cắm thẻ SIM vật lý.",
+      "hot_level": 4,
+      "hot_reason": "Thông tin rò rỉ sớm về dòng iPhone thế hệ mới luôn thu hút lượng lớn người đọc.",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/iphone_20_pro_may_get_a_titanium_camera_plateau_with_ceramic_used_only_on_the_inside-news-75921.php",
+      "source_title": "iPhone 20 Pro may get a titanium camera plateau, with ceramic used only on the inside",
+      "related_urls": [
+        "https://www.macrumors.com/2026/12/15/iphone-20-pro-titanium-camera-plateau/",
+        "https://www.gsmarena.com/entire_iphone_20_pro_lineup_tipped_to_be_esim_only-news-75913.php"
+      ],
+      "signals": {
+        "outlets": [
+          "GSMArena",
+          "MacRumors"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 6,
+      "title_vi": "Trợ lý AI Muse của Meta chính thức ra mắt ứng dụng độc lập trên Windows 11",
+      "summary_vi": "Trợ lý ảo cá nhân Muse của Meta đã có mặt trên Microsoft Store dưới dạng ứng dụng đầy đủ cho Windows 10 và Windows 11. Ứng dụng hỗ trợ cả kiến trúc x64 lẫn Arm64 với các tính năng tự động hóa mạnh mẽ.",
+      "hot_level": 4,
+      "hot_reason": "Sự xuất hiện của công cụ AI từ Meta trên nền tảng Windows thu hút sự quan tâm lớn của giới công nghệ.",
+      "source": "Windows Central",
+      "url": "https://www.windowscentral.com/artificial-intelligence/metas-impressive-muse-ai-is-finally-available-for-windows-11-and-microsoft-should-be-paying-attention",
+      "source_title": "Meta's Muse AI finally arrives on Windows 11",
+      "related_urls": [
+        "https://www.neowin.net/news/meta-brings-its-popular-muse-personal-ai-agent-to-windows/?utm_source=rss"
+      ],
+      "signals": {
+        "outlets": [
+          "Neowin",
+          "Windows Central"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 7,
+      "title_vi": "Microsoft thông báo loại bỏ hoàn toàn hỗ trợ BIOS cũ trên các phiên bản Windows tương lai",
+      "summary_vi": "Microsoft xác định giao diện UEFI sẽ trở thành yêu cầu bắt buộc cứng đối với các phiên bản Windows tiếp theo. Các hệ thống máy tính dùng chuẩn khởi động BIOS từ thập niên 1980 sẽ không thể khởi động được nữa.",
+      "hot_level": 4,
+      "hot_reason": "Thay đổi lớn về cấu hình yêu cầu hệ điều hành Windows ảnh hưởng trực tiếp đến người dùng máy tính.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/software/windows/microsoft-removes-1980s-era-legacy-bios-support-in-windows-11-27h2-moving-to-uefi-only-to-support-modern-boot-protections",
+      "source_title": "Microsoft removes 1980's-era legacy BIOS support in Windows 11 27H2",
+      "related_urls": [
+        "https://www.windowscentral.com/microsoft/windows-11/microsoft-warns-that-the-next-version-of-windows-will-no-longer-boot-on-pcs-with-a-legacy-bios-uefi-firmware-now-a-hard-requirement-from-2027"
+      ],
+      "signals": {
+        "outlets": [
+          "Tom's Hardware",
+          "Windows Central"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 8,
+      "title_vi": "Mô hình AI DeepSeek V4.1 Flash có thể chạy cục bộ trên card đồ họa phổ thông",
+      "summary_vi": "Nhờ công cụ mã nguồn mở, các nhà phát triển đã có thể chạy mô hình DeepSeek V4.1 Flash mới ra mắt ngay trên phần cứng chơi game cá nhân như card đồ họa RTX 3090 và RTX 5090.",
+      "hot_level": 4,
+      "hot_reason": "Tin tức về mô hình AI mới chạy mượt mà trên phần cứng phổ thông nhận được điểm số Hacker News cao.",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/deepseeks-latest-v4-1-flash-ai-model-can-already-run-on-a-single-rtx-3090-hits-27-tokens-per-second-on-an-rtx-5090-thanks-to-open-source-tool/",
+      "source_title": "DeepSeek’s Latest V4.1 Flash AI Model Can Already Run On A Single RTX 3090, Hits 27 Tokens Per Second On An RTX 5090 Thanks To Open-Source Tool",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 185,
+        "trends": [],
+        "score": 2.85
+      }
+    },
+    {
+      "rank": 9,
+      "title_vi": "Apple bắt đầu giao những chiếc máy tính Mac mini lắp ráp trực tiếp tại Mỹ cho khách hàng",
+      "summary_vi": "Apple thông báo những chiếc máy tính Mac mini đầu tiên được lắp ráp tại cơ sở ở Houston thuộc tiểu bang Texas đã bắt đầu xuất xưởng. Khách hàng sẽ nhận được sản phẩm từ tuần tới.",
+      "hot_level": 3,
+      "hot_reason": "Sự kiện đánh dấu bước dịch chuyển chuỗi cung ứng phần cứng quan trọng của Apple tại Mỹ.",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2346689/apple-starts-shipping-mac-minis-assembled-at-its-houston-campus/",
+      "source_title": "Apple starts shipping Mac minis assembled at its Houston campus",
+      "related_urls": [
+        "https://9to5mac.com/2026/12/15/mac-mini-made-in-the-us-shipping-customers/",
+        "https://www.macrumors.com/2026/12/15/apple-begins-shipping-mac-minis-assembled-in-texas/"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Mac",
+          "Engadget",
+          "MacRumors"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 5.0
+      }
+    },
+    {
+      "rank": 10,
+      "title_vi": "Ứng dụng Xbox trên máy tính được viết lại bằng ngôn ngữ Rust giúp giảm mạnh mức tiêu thụ RAM",
+      "summary_vi": "Bản thử nghiệm ứng dụng Xbox viết lại bằng Rust giúp giảm lượng RAM tiêu thụ tới 70 phần trăm và rút ngắn thời gian khởi động xuống chỉ còn 1.7 giây. Người dùng thuộc chương trình thử nghiệm đã có thể bắt đầu trải nghiệm.",
+      "hot_level": 3,
+      "hot_reason": "Cải tiến lớn về hiệu năng phần mềm hệ thống từ Microsoft thu hút sự quan tâm của game thủ.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/software/windows/microsoft-rewrites-xbox-pc-app-in-rust-cutting-start-up-time-to-1-7-seconds-and-ram-usage-by-up-to-70-percent-experimental-preview-build-now-live-for-xbox-insiders-to-begin-testing",
+      "source_title": "Microsoft rewrites Xbox PC app in Rust, cutting start-up time to 1.7 seconds and RAM usage by up to 70%",
+      "related_urls": [
+        "https://www.neowin.net/news/xbox-pc-app-rewritten-in-rust-cuts-ram-use-by-70-heres-how-to-try-it/?utm_source=rss"
+      ],
+      "signals": {
+        "outlets": [
+          "Neowin",
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    }
+  ]
+}

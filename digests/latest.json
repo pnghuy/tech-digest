@@ -1,103 +1,73 @@
 {
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T04:53:52.424454+07:00",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T04:54:02.661644+07:00",
   "items": [
     {
       "rank": 1,
-      "title_vi": "Apple chính thức phát hành iOS 27.3 cùng loạt bản cập nhật hệ điều hành mới",
-      "summary_vi": "Apple vừa tung ra bản cập nhật iOS 27.3 hỗ trợ mở khóa khuôn mặt cho iPhone Duo, cải tiến ứng dụng Sức khỏe và mở rộng khả năng của trợ lý ảo Siri AI. Đi kèm với đó là các bản cập nhật iPadOS 27.3, macOS 27.3 và watchOS 27.3 cho toàn bộ hệ sinh thái.",
+      "title_vi": "Google đưa tính năng tự động hóa máy tính Gemini lên Mac hoàn toàn miễn phí",
+      "summary_vi": "Google cung cấp miễn phí tính năng điều khiển máy tính của Gemini trên ứng dụng macOS giúp xử lý các tác vụ lặp đi lặp lại ở cửa sổ nền. Tính năng này cũng đi kèm nhiều tích hợp sâu với ứng dụng Mail và Messages.",
       "hot_level": 5,
-      "hot_reason": "Bản cập nhật hệ điều hành lớn của Apple luôn là tâm điểm chú ý hàng đầu của cộng đồng công nghệ Việt Nam",
-      "source": "GSMArena",
-      "url": "https://www.gsmarena.com/ios_273_is_out_with_face_unlock_for_the_iphone_duo_and_a_new_health_app-news-75908.php",
-      "source_title": "iOS 27.3 is out with face unlock for the iPhone Duo and a new Health app",
+      "hot_reason": "Tin cực nóng được nhiều trang lớn đưa tin cùng lúc và có mặt trên Techmeme về trợ lý AI phổ biến.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "source_title": "Gemini’s computer use is now free on Mac",
       "related_urls": [
-        "https://9to5mac.com/2026/12/14/iphone-duo-upgraded-three-new-features-in-ios-27-3/",
-        "https://9to5mac.com/2026/12/14/ios-27-3-gives-shortcuts-app-these-new-and-improved-features/",
-        "https://www.engadget.com/2345672/apples-redesigned-health-app-is-here-as-ios-273-goes-live/",
-        "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability"
+        "https://9to5google.com/2026/12/15/gemini-mac-messages-mail/",
+        "https://9to5google.com/2026/12/15/gemini-mac-messages-mail/"
       ],
       "signals": {
         "outlets": [
+          "9to5Google",
           "9to5Mac",
-          "Engadget",
-          "GSMArena",
-          "MacRumors",
           "The Verge"
         ],
         "techmeme": true,
         "hn_points": 0,
         "trends": [],
-        "score": 12.0
+        "score": 8.0
       }
     },
     {
       "rank": 2,
-      "title_vi": "OpenAI ra mắt Skydive giúp ChatGPT điều khiển máy tính bằng giọng nói",
-      "summary_vi": "OpenAI vừa nâng cấp ứng dụng ChatGPT trên macOS với tính năng Skydive, cho phép người dùng điều khiển máy tính hoàn toàn bằng giọng nói. Hệ thống có tốc độ phản hồi gần như tức thì và được giới thiệu là xử lý tác vụ nhanh hơn cả thao tác thủ công của con người.",
+      "title_vi": "Nvidia tạm dừng xuất khẩu một số chip AI sang thị trường Trung Quốc",
+      "summary_vi": "Nvidia bất ngờ tạm dừng các chuyến hàng chứa nhiều chip AI sang Trung Quốc dù hoạt động này vẫn được pháp luật Mỹ cho phép. Động thái này khiến nhiều đơn hàng lớn trị giá hàng chục tỷ USD đối mặt với rủi ro.",
       "hot_level": 5,
-      "hot_reason": "Bước tiến lớn về AI điều khiển thiết bị từ OpenAI thu hút độ phủ sóng truyền thông cực lớn",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-      "source_title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "hot_reason": "Sự kiện thương mại và cấm vận chip lớn tác động mạnh tới thị trường công nghệ toàn cầu.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "source_title": "Nvidia reportedly pauses AI chip shipments to China",
       "related_urls": [
-        "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-        "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/"
+        "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business",
+        "https://www.neowin.net/reports/nvidia-faces-a-new-setback-in-its-ai-chip-business-in-china/?utm_source=rss"
       ],
       "signals": {
         "outlets": [
-          "Engadget",
+          "Neowin",
           "TechCrunch",
-          "The Verge"
+          "Tom's Hardware"
         ],
-        "techmeme": true,
+        "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 8.0
+        "score": 5.0
       }
     },
     {
       "rank": 3,
-      "title_vi": "Anthropic cho phép dùng Claude tạo widget màn hình chính chỉ bằng một câu lệnh",
-      "summary_vi": "Anthropic vừa bổ sung tính năng mới cho Claude, cho phép người dùng mô tả và tạo trực tiếp các tiện ích widget cho màn hình chính trên iOS lẫn Android. Tính năng hiện đang ở giai đoạn thử nghiệm beta và hoạt động dựa trên câu lệnh văn bản.",
+      "title_vi": "Google công bố mô hình âm nhạc Lyria 4 với khả năng kiểm soát sáng tạo cao hơn",
+      "summary_vi": "Google DeepMind giới thiệu Lyria 4 cho phép tạo nhạc bằng AI bắt đầu từ một dàn ý cấu trúc bài hát rõ ràng. Công cụ hỗ trợ biến các mẫu âm thanh thành bài hát hoàn chỉnh với các tùy chọn chỉnh sửa chi tiết.",
       "hot_level": 4,
-      "hot_reason": "Tính năng hữu ích thực tế từ đối thủ lớn của ChatGPT trên cả hai nền tảng di động phổ biến",
-      "source": "Neowin",
-      "url": "https://www.neowin.net/news/you-can-now-ask-claude-to-build-widgets-for-your-phones-home-screen/?utm_source=rss",
-      "source_title": "You can now ask Claude to build widgets for your phone's home screen",
+      "hot_reason": "Sản phẩm AI tạo sinh mới từ Google được cộng đồng và nhiều trang công nghệ quan tâm.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+      "source_title": "Google’s Lyria 4 lays out a song’s structure before generating it",
       "related_urls": [
-        "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
-        "https://9to5mac.com/2026/12/14/claude-custom-iphone-home-screen-widgets/"
+        "https://www.androidauthority.com/google-lyria-4-released-flow-music-3746731/"
       ],
       "signals": {
         "outlets": [
-          "9to5Mac",
-          "Engadget",
-          "Neowin"
-        ],
-        "techmeme": true,
-        "hn_points": 0,
-        "trends": [],
-        "score": 8.0
-      }
-    },
-    {
-      "rank": 4,
-      "title_vi": "Apple phát hành macOS Golden Gate 27.3 với Safari tab dọc và Live Activities",
-      "summary_vi": "Bản cập nhật macOS Golden Gate 27.3 chính thức đến tay người dùng máy Mac, bổ sung tính năng Live Activities và bố cục tab dọc trên trình duyệt Safari. Bản cập nhật cũng đi kèm các tùy chọn mới nhằm quản lý quyền riêng tư cho các tính năng AI.",
-      "hot_level": 4,
-      "hot_reason": "Cập nhật tính năng trực quan mới cho hệ điều hành máy tính macOS được đông đảo người dùng quan tâm",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/12/14/apple-releases-macos-27-3/",
-      "source_title": "Apple Releases macOS Golden Gate 27.3 With Live Activities, Safari Vertical Tabs, AI Privacy Controls and More",
-      "related_urls": [
-        "https://9to5mac.com/2026/12/14/apple-releases-macos-27-3-golden-gate-heres-everything-new/",
-        "https://9to5mac.com/2026/12/14/apple-releases-ipados-27-3-heres-everything-new-for-ipad/"
-      ],
-      "signals": {
-        "outlets": [
-          "9to5Mac",
-          "MacRumors"
+          "Android Authority",
+          "The Verge"
         ],
         "techmeme": true,
         "hn_points": 0,
@@ -106,46 +76,68 @@
       }
     },
     {
-      "rank": 5,
-      "title_vi": "Apple hoãn ra mắt Siri Recap và Live Rewind trên Apple Watch do lo ngại quyền riêng tư",
-      "summary_vi": "Apple đã quyết định loại bỏ hai tính năng ghi nhận âm thanh thông minh Siri Recap và Live Rewind khỏi bản cập nhật watchOS 27.3 chính thức. Hãng cho biết cần thêm thời gian tinh chỉnh sau khi vấp phải phản ứng gay gắt từ người dùng về nguy cơ thiết bị luôn ở trạng thái nghe lén.",
+      "rank": 4,
+      "title_vi": "Samsung có thể tạm hoãn kế hoạch triển khai gói cước trả phí Galaxy AI Premium",
+      "summary_vi": "Samsung dường như đang xem xét lại kế hoạch thu phí một số tính năng Galaxy AI thông qua gói cao cấp. Các giới hạn số lượng video và mô tả cao cấp đã bị gỡ bỏ trong các bản dựng gần đây.",
       "hot_level": 4,
-      "hot_reason": "Sự cố liên quan đến tính năng AI và quyền riêng tư người dùng trên dòng thiết bị đeo Apple Watch",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/12/14/apple-watch-siri-recap-delayed/",
-      "source_title": "Apple Watch's Siri Recap and Live Rewind Delayed After Privacy Backlash",
+      "hot_reason": "Tin tức liên quan đến thương hiệu Samsung và tính năng AI rất được người dùng Việt Nam chú ý.",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/samsung_may_be_putting_its_paid_galaxy_ai_premium_plan_on_hold-news-75920.php",
+      "source_title": "Samsung may be putting its paid Galaxy AI Premium plan on hold",
       "related_urls": [
-        "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/",
-        "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
-      ],
-      "signals": {
-        "outlets": [
-          "Engadget",
-          "MacRumors",
-          "TechCrunch"
-        ],
-        "techmeme": true,
-        "hn_points": 0,
-        "trends": [],
-        "score": 8.0
-      }
-    },
-    {
-      "rank": 6,
-      "title_vi": "Google ra mắt Gemini Agent miễn phí cạnh tranh đối thủ",
-      "summary_vi": "Google chính thức giới thiệu Gemini Agent dành cho người dùng cá nhân trong ứng dụng Gemini, cung cấp trải nghiệm trò chuyện liên tục và chủ động gửi thông báo. Công cụ này được phát hành tại Mỹ, Canada, Úc và Hàn Quốc nhằm cạnh tranh trực tiếp với các trợ lý AI từ OpenAI và Anthropic.",
-      "hot_level": 4,
-      "hot_reason": "Google trực tiếp tham chiến mảng AI agent cá nhân miễn phí đối đầu các đối thủ lớn",
-      "source": "Android Authority",
-      "url": "https://www.androidauthority.com/google-gemini-agent-launch-3746276/",
-      "source_title": "Google takes on ChatGPT Dots and Claude Duet with its free Gemini Agent",
-      "related_urls": [
-        "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+        "https://www.androidauthority.com/samsung-galaxy-ai-premium-plan-on-hold-leak-3746551/"
       ],
       "signals": {
         "outlets": [
           "Android Authority",
-          "TechCrunch"
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 5,
+      "title_vi": "Rò rỉ thông tin iPhone 20 Pro có thể dùng khung camera bằng titan và chỉ hỗ trợ eSIM",
+      "summary_vi": "Các tin đồn mới cho biết dòng iPhone 20 Pro cao cấp sắp tới có thể trang bị khu vực camera làm bằng titan kết hợp thiết kế trong suốt bên trong. Toàn bộ dòng sản phẩm này cũng được cho là sẽ loại bỏ khe cắm thẻ SIM vật lý.",
+      "hot_level": 4,
+      "hot_reason": "Thông tin rò rỉ sớm về dòng iPhone thế hệ mới luôn thu hút lượng lớn người đọc.",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/iphone_20_pro_may_get_a_titanium_camera_plateau_with_ceramic_used_only_on_the_inside-news-75921.php",
+      "source_title": "iPhone 20 Pro may get a titanium camera plateau, with ceramic used only on the inside",
+      "related_urls": [
+        "https://www.macrumors.com/2026/12/15/iphone-20-pro-titanium-camera-plateau/",
+        "https://www.gsmarena.com/entire_iphone_20_pro_lineup_tipped_to_be_esim_only-news-75913.php"
+      ],
+      "signals": {
+        "outlets": [
+          "GSMArena",
+          "MacRumors"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 6,
+      "title_vi": "Trợ lý AI Muse của Meta chính thức ra mắt ứng dụng độc lập trên Windows 11",
+      "summary_vi": "Trợ lý ảo cá nhân Muse của Meta đã có mặt trên Microsoft Store dưới dạng ứng dụng đầy đủ cho Windows 10 và Windows 11. Ứng dụng hỗ trợ cả kiến trúc x64 lẫn Arm64 với các tính năng tự động hóa mạnh mẽ.",
+      "hot_level": 4,
+      "hot_reason": "Sự xuất hiện của công cụ AI từ Meta trên nền tảng Windows thu hút sự quan tâm lớn của giới công nghệ.",
+      "source": "Windows Central",
+      "url": "https://www.windowscentral.com/artificial-intelligence/metas-impressive-muse-ai-is-finally-available-for-windows-11-and-microsoft-should-be-paying-attention",
+      "source_title": "Meta's Muse AI finally arrives on Windows 11",
+      "related_urls": [
+        "https://www.neowin.net/news/meta-brings-its-popular-muse-personal-ai-agent-to-windows/?utm_source=rss"
+      ],
+      "signals": {
+        "outlets": [
+          "Neowin",
+          "Windows Central"
         ],
         "techmeme": false,
         "hn_points": 0,
@@ -155,20 +147,20 @@
     },
     {
       "rank": 7,
-      "title_vi": "Rò rỉ Apple sẽ khai tử màn hình Mini-LED trên MacBook Pro từ năm 2027",
-      "summary_vi": "Nguồn tin từ Mark Gurman cho biết Apple có thể ngừng trang bị tấm nền Mini-LED trên các dòng MacBook Pro cao cấp từ mùa thu năm sau. Hãng dự kiến sẽ làm mới danh mục máy tính xách tay với ba mẫu MacBook Pro mới trong kế hoạch nâng cấp công nghệ hiển thị tiếp theo.",
-      "hot_level": 3,
-      "hot_reason": "Thông tin định hướng phần cứng và công nghệ màn hình tương lai của dòng máy Mac cao cấp",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/12/14/apple-to-discontinue-mini-led-macbook-pro-in-2027/",
-      "source_title": "Apple Could Discontinue Mini-LED MacBook Pro Models in 2027",
+      "title_vi": "Microsoft thông báo loại bỏ hoàn toàn hỗ trợ BIOS cũ trên các phiên bản Windows tương lai",
+      "summary_vi": "Microsoft xác định giao diện UEFI sẽ trở thành yêu cầu bắt buộc cứng đối với các phiên bản Windows tiếp theo. Các hệ thống máy tính dùng chuẩn khởi động BIOS từ thập niên 1980 sẽ không thể khởi động được nữa.",
+      "hot_level": 4,
+      "hot_reason": "Thay đổi lớn về cấu hình yêu cầu hệ điều hành Windows ảnh hưởng trực tiếp đến người dùng máy tính.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/software/windows/microsoft-removes-1980s-era-legacy-bios-support-in-windows-11-27h2-moving-to-uefi-only-to-support-modern-boot-protections",
+      "source_title": "Microsoft removes 1980's-era legacy BIOS support in Windows 11 27H2",
       "related_urls": [
-        "https://9to5mac.com/2026/12/14/new-macbook-pros-coming-next-year-details/"
+        "https://www.windowscentral.com/microsoft/windows-11/microsoft-warns-that-the-next-version-of-windows-will-no-longer-boot-on-pcs-with-a-legacy-bios-uefi-firmware-now-a-hard-requirement-from-2027"
       ],
       "signals": {
         "outlets": [
-          "9to5Mac",
-          "MacRumors"
+          "Tom's Hardware",
+          "Windows Central"
         ],
         "techmeme": false,
         "hn_points": 0,
@@ -178,63 +170,65 @@
     },
     {
       "rank": 8,
-      "title_vi": "Giải pháp mã nguồn mở ghép bộ nhớ VRAM trực tiếp giữa card đồ họa Nvidia và AMD",
-      "summary_vi": "Một lập trình viên độc lập đã phát triển phần mềm VRAMShare cho phép các mẫu card đồ họa Nvidia và AMD Radeon trên cùng một máy chạy Linux chia sẻ bộ nhớ VRAM trực tiếp mà không qua RAM hệ thống. Giải pháp này giúp tăng 20% hiệu năng huấn luyện mô hình AI khi tận dụng hai mẫu card đời cũ.",
-      "hot_level": 3,
-      "hot_reason": "Đột phá kỹ thuật phần cứng PC giúp kết hợp linh kiện đồ họa từ hai đối thủ truyền kiếp",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/pc-components/gpus/devs-open-source-program-lets-nvidia-and-amd-gpus-share-vram-directly-in-one-pc-rtx-3080-and-radeon-rx-6800-xt-train-an-ai-model-20-percent-faster-by-skipping-system-ram-using-vramshare",
-      "source_title": "Dev's open-source program lets Nvidia and AMD GPUs share VRAM directly in one PC",
-      "related_urls": [
-        "https://wccftech.com/developer-gets-nvidia-and-amd-gpus-to-share-vram-directly-boosting-ai-training-performance-by-20-with-two-older-gaming-gpus/"
-      ],
+      "title_vi": "Mô hình AI DeepSeek V4.1 Flash có thể chạy cục bộ trên card đồ họa phổ thông",
+      "summary_vi": "Nhờ công cụ mã nguồn mở, các nhà phát triển đã có thể chạy mô hình DeepSeek V4.1 Flash mới ra mắt ngay trên phần cứng chơi game cá nhân như card đồ họa RTX 3090 và RTX 5090.",
+      "hot_level": 4,
+      "hot_reason": "Tin tức về mô hình AI mới chạy mượt mà trên phần cứng phổ thông nhận được điểm số Hacker News cao.",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/deepseeks-latest-v4-1-flash-ai-model-can-already-run-on-a-single-rtx-3090-hits-27-tokens-per-second-on-an-rtx-5090-thanks-to-open-source-tool/",
+      "source_title": "DeepSeek’s Latest V4.1 Flash AI Model Can Already Run On A Single RTX 3090, Hits 27 Tokens Per Second On An RTX 5090 Thanks To Open-Source Tool",
+      "related_urls": [],
       "signals": {
         "outlets": [
-          "Tom's Hardware",
           "Wccftech"
         ],
         "techmeme": false,
-        "hn_points": 0,
+        "hn_points": 185,
         "trends": [],
-        "score": 3.0
+        "score": 2.85
       }
     },
     {
       "rank": 9,
-      "title_vi": "CPU Intel Nova Lake hỗ trợ chuẩn RAM DDR5-8000 mặc định",
-      "summary_vi": "Sơ đồ bo mạch chủ rò rỉ cho thấy thế hệ vi xử lý máy bàn Intel Nova Lake tiếp theo sẽ hỗ trợ chuẩn bộ nhớ DDR5-8000 ngay từ thiết lập mặc định. Tuy nhiên, mức giá các bộ nhớ RAM 32GB tốc độ cao này hiện khởi điểm ở mức rất đắt đỏ, có thể vượt cả giá của CPU đầu bảng.",
+      "title_vi": "Apple bắt đầu giao những chiếc máy tính Mac mini lắp ráp trực tiếp tại Mỹ cho khách hàng",
+      "summary_vi": "Apple thông báo những chiếc máy tính Mac mini đầu tiên được lắp ráp tại cơ sở ở Houston thuộc tiểu bang Texas đã bắt đầu xuất xưởng. Khách hàng sẽ nhận được sản phẩm từ tuần tới.",
       "hot_level": 3,
-      "hot_reason": "Thông tin rò rỉ quan trọng về thế hệ vi xử lý máy bàn tiếp theo của Intel và chuẩn RAM cao cấp",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/pc-components/cpus/intel-nova-lake-cpus-unlock-native-ddr5-8000-your-ram-could-cost-more-than-the-cpu",
-      "source_title": "Intel Nova Lake CPUs unlock native DDR5-8000, but 32GB kits start at $710",
-      "related_urls": [],
+      "hot_reason": "Sự kiện đánh dấu bước dịch chuyển chuỗi cung ứng phần cứng quan trọng của Apple tại Mỹ.",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2346689/apple-starts-shipping-mac-minis-assembled-at-its-houston-campus/",
+      "source_title": "Apple starts shipping Mac minis assembled at its Houston campus",
+      "related_urls": [
+        "https://9to5mac.com/2026/12/15/mac-mini-made-in-the-us-shipping-customers/",
+        "https://www.macrumors.com/2026/12/15/apple-begins-shipping-mac-minis-assembled-in-texas/"
+      ],
       "signals": {
         "outlets": [
-          "Tom's Hardware"
+          "9to5Mac",
+          "Engadget",
+          "MacRumors"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 1.0
+        "score": 5.0
       }
     },
     {
       "rank": 10,
-      "title_vi": "Motorola hé lộ mẫu điện thoại màn hình gập Razr Flex cạnh tranh dòng Galaxy Z Fold",
-      "summary_vi": "Motorola vừa công bố đoạn teaser chuẩn bị cho sự kiện CES, hé lộ tên gọi của mẫu điện thoại màn hình gập dạng quyển sách Razr Flex 27. Thiết bị này được xem là đối thủ cạnh tranh trực tiếp với các dòng điện thoại gập kích thước lớn của Samsung trên thị trường.",
+      "title_vi": "Ứng dụng Xbox trên máy tính được viết lại bằng ngôn ngữ Rust giúp giảm mạnh mức tiêu thụ RAM",
+      "summary_vi": "Bản thử nghiệm ứng dụng Xbox viết lại bằng Rust giúp giảm lượng RAM tiêu thụ tới 70 phần trăm và rút ngắn thời gian khởi động xuống chỉ còn 1.7 giây. Người dùng thuộc chương trình thử nghiệm đã có thể bắt đầu trải nghiệm.",
       "hot_level": 3,
-      "hot_reason": "Thiết bị màn hình gập mới chuẩn bị ra mắt hứa hẹn gia tăng cạnh tranh ở phân khúc cao cấp",
-      "source": "Android Authority",
-      "url": "https://www.androidauthority.com/motorola-razr-flex-ces-teaser-3746228/",
-      "source_title": "Motorola CES teaser drops a major clue about the Razr Flex 27 name",
+      "hot_reason": "Cải tiến lớn về hiệu năng phần mềm hệ thống từ Microsoft thu hút sự quan tâm của game thủ.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/software/windows/microsoft-rewrites-xbox-pc-app-in-rust-cutting-start-up-time-to-1-7-seconds-and-ram-usage-by-up-to-70-percent-experimental-preview-build-now-live-for-xbox-insiders-to-begin-testing",
+      "source_title": "Microsoft rewrites Xbox PC app in Rust, cutting start-up time to 1.7 seconds and RAM usage by up to 70%",
       "related_urls": [
-        "https://www.gsmarena.com/motorola_razr_27_has_its_name_confirmed_by_a_new_certification-news-75903.php"
+        "https://www.neowin.net/news/xbox-pc-app-rewritten-in-rust-cuts-ram-use-by-70-heres-how-to-try-it/?utm_source=rss"
       ],
       "signals": {
         "outlets": [
-          "Android Authority",
-          "GSMArena"
+          "Neowin",
+          "Tom's Hardware"
         ],
         "techmeme": false,
         "hn_points": 0,
