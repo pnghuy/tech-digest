@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T04:54:01.428073+07:00",
+  "items": [
+    {
+      "rank": 1,
+      "title_vi": "Trợ lý ảo Muse chính thức cập bến kính thông minh Meta AI tại Mỹ",
+      "summary_vi": "Người dùng kính thông minh Meta tại Mỹ hiện có thể kích hoạt trợ lý Muse bằng câu lệnh tùy chỉnh, duy trì cuộc trò chuyện xuyên suốt các thiết bị và truy cập các ứng dụng liên kết.",
+      "hot_level": 5,
+      "hot_reason": "Tính năng AI mới được triển khai thực tế trên dòng kính thông minh Meta và được nhiều trang báo công nghệ lớn đồng loạt đưa tin.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "source_title": "Muse arrives on Meta AI glasses in the US",
+      "related_urls": [
+        "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/",
+        "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+      ],
+      "signals": {
+        "outlets": [
+          "Engadget",
+          "TechCrunch",
+          "The Verge"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 5.0
+      }
+    },
+    {
+      "rank": 2,
+      "title_vi": "Google cho phép các trường học tắt tính năng AI trong công cụ tìm kiếm sau thỏa thuận 1 tỷ USD",
+      "summary_vi": "Google đã thay đổi chính sách để cho phép các cơ sở giáo dục tắt tính năng tóm tắt AI trên công cụ tìm kiếm, sau thỏa thuận dàn xếp với Ủy ban Thương mại Liên bang Mỹ (FTC).",
+      "hot_level": 5,
+      "hot_reason": "Sự kiện pháp lý lớn liên quan đến FTC với giá trị phạt 1 tỷ USD và ảnh hưởng trực tiếp đến người dùng công cụ Google Search.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "source_title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "TechCrunch"
+        ],
+        "techmeme": false,
+        "hn_points": 491,
+        "trends": [],
+        "score": 5.0
+      }
+    },
+    {
+      "rank": 3,
+      "title_vi": "Chuyên gia bảo mật công bố lỗ hổng zero-day nguy hiểm ảnh hưởng từ iOS 15 đến iOS 27.3",
+      "summary_vi": "Lỗ hổng mang tên hotd0g cho phép thoát khỏi môi trường sandbox trên hàng loạt phiên bản iOS từ 15 đến 27.3 đã bị chuyên gia bảo mật công khai sau khi quá trình báo cáo tới Apple bị đình trệ.",
+      "hot_level": 5,
+      "hot_reason": "Lỗ hổng zero-day nghiêm trọng đe dọa trực tiếp người dùng iPhone với lượng quan tâm và thảo luận cực lớn.",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/15/ios-zero-day-exploit-shared/",
+      "source_title": "Frustrated Researcher Shares iOS Exploit Apple Hasn't Fixed",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "MacRumors"
+        ],
+        "techmeme": false,
+        "hn_points": 2470,
+        "trends": [],
+        "score": 4.0
+      }
+    },
+    {
+      "rank": 4,
+      "title_vi": "Apple Vision Pro cạn hàng tại phần lớn Apple Store ở Mỹ, dấy lên nghi vấn bị khai tử",
+      "summary_vi": "Hầu hết các cửa hàng Apple Store tại Mỹ đã ngừng cho phép nhận máy trực tiếp, làm dấy lên thông tin Apple đang thu hẹp quy mô sản xuất mẫu kính 3.699 USD để chuyển hướng sang kính thông minh.",
+      "hot_level": 4,
+      "hot_reason": "Thiết bị thực tế ảo cao cấp nhất của Apple gặp vấn đề lớn về doanh số và có nguy cơ dừng kinh doanh.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+      "source_title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+      "related_urls": [
+        "https://www.macrumors.com/2026/12/16/vision-pro-in-store-sales-dead/"
+      ],
+      "signals": {
+        "outlets": [
+          "MacRumors",
+          "The Verge"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 5,
+      "title_vi": "Lộ điểm benchmark Intel Core Ultra 7 4850K vượt mặt thế hệ trước 10%",
+      "summary_vi": "Dữ liệu hiệu năng đa nhân rò rỉ từ Geekbench cho thấy vi xử lý Nova Lake Core Ultra 7 4850K của Intel vượt qua Core Ultra 7 270K Plus khoảng 10%, dù phiên bản Core Ultra 5 4650KF vẫn chưa đạt phong độ tốt nhất.",
+      "hot_level": 4,
+      "hot_reason": "Dòng CPU thế hệ tiếp theo Nova Lake của Intel luôn là tâm điểm chú ý đối với cộng đồng người dùng PC và phần cứng.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/cpus/core-ultra-7-4850k-tops-270k-plus-by-10-percent-in-leaked-multi-core-test-yet-core-ultra-5-4650kf-sample-stumbles",
+      "source_title": "Intel's upcoming Nova Lake Core Ultra 7 4850K beats last-gen flagship 270K Plus by 10% in leaked multi-core test",
+      "related_urls": [
+        "https://wccftech.com/intel-core-ultra-5-4650kf-posts-17-higher-multi-core-score-in-geekbench-7-but-single-core-drops-30/"
+      ],
+      "signals": {
+        "outlets": [
+          "Tom's Hardware",
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 6,
+      "title_vi": "Apple ký thỏa thuận 8,5 tỷ USD mua bộ nhớ sản xuất tại Mỹ từ Micron từ năm 2028",
+      "summary_vi": "Apple sẽ thu mua bộ nhớ LPDDR5X sản xuất nội địa từ Micron bắt đầu từ năm 2028 cho modem di động và các thiết bị khác, kéo dài qua mốc năm 2030.",
+      "hot_level": 4,
+      "hot_reason": "Hợp đồng cung ứng bán dẫn giá trị lớn của Apple nhằm nội địa hóa chuỗi cung ứng phần cứng.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal",
+      "source_title": "Apple to procure American-made memory from Micron starting in 2028 and beyond 2030",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 369,
+        "trends": [],
+        "score": 4.69
+      }
+    },
+    {
+      "rank": 7,
+      "title_vi": "Apple phát hành bản thử nghiệm iOS 27.4 Beta 1 với tính năng tìm kiếm bằng hình ảnh trên Safari",
+      "summary_vi": "Bản cập nhật iOS 27.4 Beta 1 dành cho nhà phát triển bổ sung biểu tượng máy ảnh trong thanh tìm kiếm Safari để tải ảnh tra cứu trực tiếp, cùng với nhiều tinh chỉnh hệ thống.",
+      "hot_level": 4,
+      "hot_reason": "Bản beta mới của hệ điều hành iOS dành cho iPhone luôn thu hút lượng người dùng công nghệ theo dõi và trải nghiệm rất đông đảo.",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/guide/ios-27-4-beta-features/",
+      "source_title": "Everything New in iOS 27.4 Beta 1",
+      "related_urls": [
+        "https://9to5mac.com/2026/12/15/everything-new-in-ios-27-4-beta-1-so-far/",
+        "https://www.macrumors.com/2026/12/15/ios-27-4-safari-image-search/"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Mac",
+          "MacRumors"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 2.0
+      }
+    },
+    {
+      "rank": 8,
+      "title_vi": "Google ra mắt Gemini Titanium: Mô hình AI phòng thủ và tấn công an ninh mạng chuyên sâu",
+      "summary_vi": "Google DeepMind vừa công bố mô hình Gemini Titanium được thiết kế riêng cho các tác vụ an ninh mạng phức tạp, vượt qua các đối thủ như Claude Mythos và GPT Astra trên nhiều bài kiểm tra bảo mật.",
+      "hot_level": 4,
+      "hot_reason": "Mô hình AI bảo mật thế hệ mới của Google DeepMind cạnh tranh trực tiếp với OpenAI và Anthropic.",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/google-unveils-gemini-titanium-its-most-powerful-cybersecurity-ai-yet-beating-claude-mythos-and-gpt-astra-in-key-security-benchmarks/",
+      "source_title": "Google Unveils Gemini Titanium, Its Most Powerful Cybersecurity AI Model Yet, Beating Claude Mythos And GPT Astra In Key Security Benchmarks",
+      "related_urls": [
+        "https://www.neowin.net/news/google-unveils-gemini-titanium-its-most-powerful-ai-cybersecurity-model-yet/?utm_source=rss"
+      ],
+      "signals": {
+        "outlets": [
+          "Neowin",
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 9,
+      "title_vi": "Google tung ra mô hình âm thanh Gemini Live 1 và Gemini Live Duplex 1",
+      "summary_vi": "Google đã nâng cấp mô hình tương tác thoại với Gemini Live 1, đồng thời giới thiệu mô hình song công Gemini Live Duplex 1 có khả năng nhìn, nghe và nói chuyện trực tiếp.",
+      "hot_level": 3,
+      "hot_reason": "Bước nâng cấp lớn về khả năng tương tác thoại và xử lý đa phương thức thời gian thực của Google Gemini.",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/",
+      "source_title": "Google launches upgraded ‘Gemini Live 1’ just 14 days after its last audio model",
+      "related_urls": [
+        "https://9to5google.com/2026/12/16/gemini-titanium/"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Google"
+        ],
+        "techmeme": false,
+        "hn_points": 121,
+        "trends": [],
+        "score": 2.21
+      }
+    },
+    {
+      "rank": 10,
+      "title_vi": "Google Home cập nhật tính năng trả lời ngắn gọn và hiển thị trực quan hơn nhờ Gemini",
+      "summary_vi": "Bản cập nhật mới của Google Home bổ sung tùy chọn câu trả lời cô đọng hơn cho trợ lý Gemini trên các thiết bị gia đình, đồng thời cải tiến giao diện hiển thị câu trả lời trên màn hình thông minh Nest Hub.",
+      "hot_level": 3,
+      "hot_reason": "Cải tiến hữu ích giải quyết điểm khó chịu về độ dài dòng khi tương tác với trợ lý AI trên các thiết bị nhà thông minh.",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/16/gemini-for-home-concise/",
+      "source_title": "Gemini for Home adding concise responses, more visual Nest Hub answers, & Santa",
+      "related_urls": [
+        "https://www.androidauthority.com/google-home-smart-display-dec-update-3747361/"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Google",
+          "Android Authority"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    }
+  ]
+}
