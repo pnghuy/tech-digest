@@ -1,88 +1,87 @@
 {
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T04:54:01.428073+07:00",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T04:54:03.981049+07:00",
   "items": [
     {
       "rank": 1,
-      "title_vi": "Trợ lý ảo Muse chính thức cập bến kính thông minh Meta AI tại Mỹ",
-      "summary_vi": "Người dùng kính thông minh Meta tại Mỹ hiện có thể kích hoạt trợ lý Muse bằng câu lệnh tùy chỉnh, duy trì cuộc trò chuyện xuyên suốt các thiết bị và truy cập các ứng dụng liên kết.",
+      "title_vi": "TikTok bị EU phạt 2 tỷ USD vì thiết kế gây nghiện",
+      "summary_vi": "Liên minh châu Âu vừa ra quyết định xử phạt TikTok số tiền kỷ lục 2 tỷ USD theo Đạo luật Dịch vụ Kỹ thuật số (DSA) do các tính năng thiết kế gây nghiện cho người dùng. TikTok cho biết họ dự định sẽ kháng cáo phán quyết này.",
       "hot_level": 5,
-      "hot_reason": "Tính năng AI mới được triển khai thực tế trên dòng kính thông minh Meta và được nhiều trang báo công nghệ lớn đồng loạt đưa tin.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-      "source_title": "Muse arrives on Meta AI glasses in the US",
+      "hot_reason": "Mức phạt kỷ lục của EU đối với mạng xã hội phổ biến toàn cầu thu hút sự chú ý rất lớn từ cộng đồng công nghệ.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+      "source_title": "TikTok fined $2 billion—largest yet under strict EU tech law",
       "related_urls": [
-        "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/",
-        "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+        "https://www.engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/"
       ],
       "signals": {
         "outlets": [
-          "Engadget",
-          "TechCrunch",
-          "The Verge"
+          "Ars Technica",
+          "Engadget"
         ],
         "techmeme": false,
-        "hn_points": 0,
+        "hn_points": 186,
         "trends": [],
-        "score": 5.0
+        "score": 4.86
       }
     },
     {
       "rank": 2,
-      "title_vi": "Google cho phép các trường học tắt tính năng AI trong công cụ tìm kiếm sau thỏa thuận 1 tỷ USD",
-      "summary_vi": "Google đã thay đổi chính sách để cho phép các cơ sở giáo dục tắt tính năng tóm tắt AI trên công cụ tìm kiếm, sau thỏa thuận dàn xếp với Ủy ban Thương mại Liên bang Mỹ (FTC).",
-      "hot_level": 5,
-      "hot_reason": "Sự kiện pháp lý lớn liên quan đến FTC với giá trị phạt 1 tỷ USD và ảnh hưởng trực tiếp đến người dùng công cụ Google Search.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-      "source_title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "title_vi": "Người dùng biến mô hình GPT-6.3 Astra của OpenAI thành công cụ giám sát",
+      "summary_vi": "Mô hình mới nhất GPT-6.3 Astra của OpenAI gây sốt khi thể hiện khả năng đọc khẩu hình, đoán mã PIN và phục hồi tài liệu bị cắt nhỏ. Khả năng giải mã thông tin ấn tượng này đang làm dấy lên nhiều lo ngại về quyền riêng tư.",
+      "hot_level": 4,
+      "hot_reason": "Đột phá và khả năng giật mình của mô hình AI hàng đầu từ OpenAI luôn là chủ đề cực nóng trên Techmeme và mạng xã hội.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "source_title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
       "related_urls": [],
       "signals": {
         "outlets": [
-          "TechCrunch"
+          "The Verge"
         ],
-        "techmeme": false,
-        "hn_points": 491,
+        "techmeme": true,
+        "hn_points": 0,
         "trends": [],
-        "score": 5.0
+        "score": 4.0
       }
     },
     {
       "rank": 3,
-      "title_vi": "Chuyên gia bảo mật công bố lỗ hổng zero-day nguy hiểm ảnh hưởng từ iOS 15 đến iOS 27.3",
-      "summary_vi": "Lỗ hổng mang tên hotd0g cho phép thoát khỏi môi trường sandbox trên hàng loạt phiên bản iOS từ 15 đến 27.3 đã bị chuyên gia bảo mật công khai sau khi quá trình báo cáo tới Apple bị đình trệ.",
-      "hot_level": 5,
-      "hot_reason": "Lỗ hổng zero-day nghiêm trọng đe dọa trực tiếp người dùng iPhone với lượng quan tâm và thảo luận cực lớn.",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/12/15/ios-zero-day-exploit-shared/",
-      "source_title": "Frustrated Researcher Shares iOS Exploit Apple Hasn't Fixed",
+      "title_vi": "Anthropic cập nhật tính năng dịch trực tiếp và mở rộng giọng nói cho Claude",
+      "summary_vi": "Anthropic vừa bổ sung tính năng dịch trực tiếp cho các cuộc trò chuyện đối mặt trên iPhone và cho phép nhập liệu bằng giọng nói trên hầu hết ứng dụng Mac. Người dùng cũng có thể trò chuyện với Claude bằng nhiều ngôn ngữ hơn.",
+      "hot_level": 4,
+      "hot_reason": "Cập nhật tính năng trực tiếp cho ứng dụng Claude trên iPhone và máy Mac thu hút đông đảo người dùng AI.",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2349667/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/",
+      "source_title": "Anthropic adds live translation and more voice controls to its AI chatbot",
       "related_urls": [],
       "signals": {
         "outlets": [
-          "MacRumors"
+          "Engadget"
         ],
-        "techmeme": false,
-        "hn_points": 2470,
+        "techmeme": true,
+        "hn_points": 0,
         "trends": [],
         "score": 4.0
       }
     },
     {
       "rank": 4,
-      "title_vi": "Apple Vision Pro cạn hàng tại phần lớn Apple Store ở Mỹ, dấy lên nghi vấn bị khai tử",
-      "summary_vi": "Hầu hết các cửa hàng Apple Store tại Mỹ đã ngừng cho phép nhận máy trực tiếp, làm dấy lên thông tin Apple đang thu hẹp quy mô sản xuất mẫu kính 3.699 USD để chuyển hướng sang kính thông minh.",
+      "title_vi": "Google phát hành bản thử nghiệm Android 18 Beta 2 cho điện thoại Pixel",
+      "summary_vi": "Google tiếp tục lịch trình cập nhật định kỳ hai tuần một lần khi tung ra bản Android 18 Beta 2 cho các thiết bị Pixel. Đây là bản xem trước cuối cùng được hãng gửi tới người dùng thử nghiệm trước kỳ nghỉ lễ.",
       "hot_level": 4,
-      "hot_reason": "Thiết bị thực tế ảo cao cấp nhất của Apple gặp vấn đề lớn về doanh số và có nguy cơ dừng kinh doanh.",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
-      "source_title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+      "hot_reason": "Hệ điều hành Android phiên bản mới nhất luôn là tâm điểm chú ý của đông đảo tín đồ công nghệ Việt Nam.",
+      "source": "Android Authority",
+      "url": "https://www.androidauthority.com/android-18-beta-2-3747909/",
+      "source_title": "Google releases Android 18 Beta 2 for Pixel phones",
       "related_urls": [
-        "https://www.macrumors.com/2026/12/16/vision-pro-in-store-sales-dead/"
+        "https://9to5google.com/2026/12/17/android-18-beta-2-pixel/",
+        "https://9to5google.com/2026/12/16/android-17-qpr3-beta-6-pixel/"
       ],
       "signals": {
         "outlets": [
-          "MacRumors",
-          "The Verge"
+          "9to5Google",
+          "Android Authority"
         ],
         "techmeme": false,
         "hn_points": 0,
@@ -92,20 +91,20 @@
     },
     {
       "rank": 5,
-      "title_vi": "Lộ điểm benchmark Intel Core Ultra 7 4850K vượt mặt thế hệ trước 10%",
-      "summary_vi": "Dữ liệu hiệu năng đa nhân rò rỉ từ Geekbench cho thấy vi xử lý Nova Lake Core Ultra 7 4850K của Intel vượt qua Core Ultra 7 270K Plus khoảng 10%, dù phiên bản Core Ultra 5 4650KF vẫn chưa đạt phong độ tốt nhất.",
+      "title_vi": "Nghiên cứu Stanford: Samsung Galaxy Watch phát hiện 94% ca ngưng thở khi ngủ",
+      "summary_vi": "Nghiên cứu lâm sàng kéo dài một năm do Đại học Y Stanford dẫn đầu cho thấy tính năng trên Galaxy Watch phát hiện được 94% dấu hiệu ngưng thở khi ngủ từ mức độ vừa đến nặng. Đây được đánh giá là công cụ cảnh báo sớm đầy hứa hẹn cho người dùng.",
       "hot_level": 4,
-      "hot_reason": "Dòng CPU thế hệ tiếp theo Nova Lake của Intel luôn là tâm điểm chú ý đối với cộng đồng người dùng PC và phần cứng.",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/pc-components/cpus/core-ultra-7-4850k-tops-270k-plus-by-10-percent-in-leaked-multi-core-test-yet-core-ultra-5-4650kf-sample-stumbles",
-      "source_title": "Intel's upcoming Nova Lake Core Ultra 7 4850K beats last-gen flagship 270K Plus by 10% in leaked multi-core test",
+      "hot_reason": "Tính năng sức khỏe thiết thực trên dòng đồng hồ thông minh phổ biến của Samsung nhận được sự quan tâm lớn.",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/galaxy_watch_sleep_apnea_detection_put_to_the_test_in_yearlong_stanford_medicine_study-news-75954.php",
+      "source_title": "Galaxy Watch sleep apnea detection put to the test in year-long Stanford study",
       "related_urls": [
-        "https://wccftech.com/intel-core-ultra-5-4650kf-posts-17-higher-multi-core-score-in-geekbench-7-but-single-core-drops-30/"
+        "https://www.androidauthority.com/samsung-galaxy-watch-sleep-apnea-study-results-3747842/"
       ],
       "signals": {
         "outlets": [
-          "Tom's Hardware",
-          "Wccftech"
+          "Android Authority",
+          "GSMArena"
         ],
         "techmeme": false,
         "hn_points": 0,
@@ -115,36 +114,15 @@
     },
     {
       "rank": 6,
-      "title_vi": "Apple ký thỏa thuận 8,5 tỷ USD mua bộ nhớ sản xuất tại Mỹ từ Micron từ năm 2028",
-      "summary_vi": "Apple sẽ thu mua bộ nhớ LPDDR5X sản xuất nội địa từ Micron bắt đầu từ năm 2028 cho modem di động và các thiết bị khác, kéo dài qua mốc năm 2030.",
+      "title_vi": "Apple đưa iPhone XS Max và iPhone 6s Plus vào danh sách thiết bị lỗi thời",
+      "summary_vi": "Apple vừa cập nhật danh mục sản phẩm cổ điển và lỗi thời, chính thức đánh dấu iPhone XS Max cùng iPhone 6s Plus là thiết bị lỗi thời. Những sản phẩm này sẽ không còn đủ điều kiện để nhận dịch vụ sửa chữa chính hãng từ Apple.",
       "hot_level": 4,
-      "hot_reason": "Hợp đồng cung ứng bán dẫn giá trị lớn của Apple nhằm nội địa hóa chuỗi cung ứng phần cứng.",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal",
-      "source_title": "Apple to procure American-made memory from Micron starting in 2028 and beyond 2030",
-      "related_urls": [],
-      "signals": {
-        "outlets": [
-          "Tom's Hardware"
-        ],
-        "techmeme": false,
-        "hn_points": 369,
-        "trends": [],
-        "score": 4.69
-      }
-    },
-    {
-      "rank": 7,
-      "title_vi": "Apple phát hành bản thử nghiệm iOS 27.4 Beta 1 với tính năng tìm kiếm bằng hình ảnh trên Safari",
-      "summary_vi": "Bản cập nhật iOS 27.4 Beta 1 dành cho nhà phát triển bổ sung biểu tượng máy ảnh trong thanh tìm kiếm Safari để tải ảnh tra cứu trực tiếp, cùng với nhiều tinh chỉnh hệ thống.",
-      "hot_level": 4,
-      "hot_reason": "Bản beta mới của hệ điều hành iOS dành cho iPhone luôn thu hút lượng người dùng công nghệ theo dõi và trải nghiệm rất đông đảo.",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/guide/ios-27-4-beta-features/",
-      "source_title": "Everything New in iOS 27.4 Beta 1",
+      "hot_reason": "iPhone XS Max là mẫu máy từng rất phổ biến tại Việt Nam nên việc Apple dừng hỗ trợ sửa chữa tạo traffic lớn.",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/17/apple-says-iphone-xs-max-is-now-obsolete/",
+      "source_title": "Apple says iPhone XS Max is now obsolete",
       "related_urls": [
-        "https://9to5mac.com/2026/12/15/everything-new-in-ios-27-4-beta-1-so-far/",
-        "https://www.macrumors.com/2026/12/15/ios-27-4-safari-image-search/"
+        "https://www.macrumors.com/2026/12/17/iphone-6s-plus-xs-max-obsolete/"
       ],
       "signals": {
         "outlets": [
@@ -154,25 +132,48 @@
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 2.0
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 7,
+      "title_vi": "Samsung Galaxy Z TriFold 2 rò rỉ thiết kế màn hình rộng và ngắn hơn",
+      "summary_vi": "Các nguồn tin rò rỉ cho biết mẫu smartphone gập ba thế hệ tiếp theo Galaxy Z TriFold 2 sẽ sở hữu tỷ lệ màn hình rộng và ngắn hơn thế hệ đầu. Samsung cũng được cho là giữ lại thiết kế gập vào trong để đảm bảo độ bền thay vì gập dạng chữ Z.",
+      "hot_level": 4,
+      "hot_reason": "Tin đồn và nâng cấp thiết kế của dòng điện thoại màn hình gập ba từ Samsung rất thu hút người yêu công nghệ.",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/report_galaxy_z_trifold_2_will_bring_shorter_and_wider_display-news-75945.php",
+      "source_title": "Report: Galaxy Z TriFold 2 will bring shorter and wider display",
+      "related_urls": [
+        "https://www.androidauthority.com/samsung-galaxy-z-trifold-2-inward-folding-wider-screen-leak-3747548/"
+      ],
+      "signals": {
+        "outlets": [
+          "Android Authority",
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
       }
     },
     {
       "rank": 8,
-      "title_vi": "Google ra mắt Gemini Titanium: Mô hình AI phòng thủ và tấn công an ninh mạng chuyên sâu",
-      "summary_vi": "Google DeepMind vừa công bố mô hình Gemini Titanium được thiết kế riêng cho các tác vụ an ninh mạng phức tạp, vượt qua các đối thủ như Claude Mythos và GPT Astra trên nhiều bài kiểm tra bảo mật.",
-      "hot_level": 4,
-      "hot_reason": "Mô hình AI bảo mật thế hệ mới của Google DeepMind cạnh tranh trực tiếp với OpenAI và Anthropic.",
-      "source": "Wccftech",
-      "url": "https://wccftech.com/google-unveils-gemini-titanium-its-most-powerful-cybersecurity-ai-yet-beating-claude-mythos-and-gpt-astra-in-key-security-benchmarks/",
-      "source_title": "Google Unveils Gemini Titanium, Its Most Powerful Cybersecurity AI Model Yet, Beating Claude Mythos And GPT Astra In Key Security Benchmarks",
+      "title_vi": "Microsoft nhượng bộ người dùng, kéo dài hỗ trợ Outlook Classic đến năm 2035",
+      "summary_vi": "Microsoft đã hoãn kế hoạch bắt buộc chuyển đổi sang ứng dụng mới và xác nhận tiếp tục hỗ trợ Outlook Classic ít nhất đến năm 2035. Quyết định này giúp các doanh nghiệp và người dùng không phải gấp rút thay đổi vào năm 2027 như dự kiến trước đó.",
+      "hot_level": 3,
+      "hot_reason": "Phần mềm làm việc văn phòng quan trọng của Microsoft thay đổi chính sách hỗ trợ tác động trực tiếp đến hàng triệu người dùng.",
+      "source": "PCWorld",
+      "url": "https://www.pcworld.com/article/3316348/microsoft-backs-down-classic-outlook-will-remain-in-use-until-2035.html",
+      "source_title": "Classic Outlook isn’t dead yet. Microsoft extends support to 2035",
       "related_urls": [
-        "https://www.neowin.net/news/google-unveils-gemini-titanium-its-most-powerful-ai-cybersecurity-model-yet/?utm_source=rss"
+        "https://www.windowscentral.com/microsoft/windows-11/classic-outlook-support-at-least-2035-microsoft"
       ],
       "signals": {
         "outlets": [
-          "Neowin",
-          "Wccftech"
+          "PCWorld",
+          "Windows Central"
         ],
         "techmeme": false,
         "hn_points": 0,
@@ -182,42 +183,43 @@
     },
     {
       "rank": 9,
-      "title_vi": "Google tung ra mô hình âm thanh Gemini Live 1 và Gemini Live Duplex 1",
-      "summary_vi": "Google đã nâng cấp mô hình tương tác thoại với Gemini Live 1, đồng thời giới thiệu mô hình song công Gemini Live Duplex 1 có khả năng nhìn, nghe và nói chuyện trực tiếp.",
+      "title_vi": "Spotify cho phép người dùng tải nhạc cá nhân lên để nghe trên nhiều thiết bị",
+      "summary_vi": "Spotify vừa nâng cấp tính năng Local Files cho phép người dùng tải lên và phát các tệp âm thanh cá nhân xuyên suốt trên nhiều thiết bị. Bản cập nhật này cũng cho phép chia sẻ các tập tin nhạc đã tải lên cho tối đa 10 người khác.",
       "hot_level": 3,
-      "hot_reason": "Bước nâng cấp lớn về khả năng tương tác thoại và xử lý đa phương thức thời gian thực của Google Gemini.",
-      "source": "9to5Google",
-      "url": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/",
-      "source_title": "Google launches upgraded ‘Gemini Live 1’ just 14 days after its last audio model",
+      "hot_reason": "Tính năng mới được mong chờ từ lâu trên nền tảng nghe nhạc trực tuyến phổ biến nhất tại Việt Nam.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/",
+      "source_title": "Spotify now lets users upload and stream their own audio across devices",
       "related_urls": [
-        "https://9to5google.com/2026/12/16/gemini-titanium/"
+        "https://www.engadget.com/2349286/spotify-will-let-you-stream-imported-audio-files-on-other-devices/"
       ],
       "signals": {
         "outlets": [
-          "9to5Google"
+          "Engadget",
+          "TechCrunch"
         ],
         "techmeme": false,
-        "hn_points": 121,
+        "hn_points": 0,
         "trends": [],
-        "score": 2.21
+        "score": 3.0
       }
     },
     {
       "rank": 10,
-      "title_vi": "Google Home cập nhật tính năng trả lời ngắn gọn và hiển thị trực quan hơn nhờ Gemini",
-      "summary_vi": "Bản cập nhật mới của Google Home bổ sung tùy chọn câu trả lời cô đọng hơn cho trợ lý Gemini trên các thiết bị gia đình, đồng thời cải tiến giao diện hiển thị câu trả lời trên màn hình thông minh Nest Hub.",
+      "title_vi": "Giá ổ cứng SSD gắn ngoài giảm mạnh tới 60% tại Nhật Bản",
+      "summary_vi": "Hãng thiết bị lưu trữ Buffalo vừa giảm giá hàng loạt mẫu SSD di động tại thị trường Nhật Bản với mức giảm lên đến 60% do giá chip nhớ NAND trên toàn cầu đang hạ nhiệt. Đây được coi là tín hiệu cho thấy giá SSD tiêu dùng sắp bước vào đợt điều chỉnh giảm diện rộng.",
       "hot_level": 3,
-      "hot_reason": "Cải tiến hữu ích giải quyết điểm khó chịu về độ dài dòng khi tương tác với trợ lý AI trên các thiết bị nhà thông minh.",
-      "source": "9to5Google",
-      "url": "https://9to5google.com/2026/12/16/gemini-for-home-concise/",
-      "source_title": "Gemini for Home adding concise responses, more visual Nest Hub answers, & Santa",
+      "hot_reason": "Biến động giảm giá mạnh của linh kiện và ổ cứng SSD là tin tức phần cứng được cộng đồng ráp PC và công nghệ săn đón.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/ssds/consumer-ssd-prices-finally-start-falling-in-asia-japanese-brand-buffalo-slashes-external-drive-prices-by-up-to-60-percent-as-nand-pricing-falls-globally",
+      "source_title": "Consumer external SSD prices plunge by up to 60% in Japan",
       "related_urls": [
-        "https://www.androidauthority.com/google-home-smart-display-dec-update-3747361/"
+        "https://wccftech.com/buffalo-slashes-external-ssd-prices-by-up-to-60-1-in-japan/"
       ],
       "signals": {
         "outlets": [
-          "9to5Google",
-          "Android Authority"
+          "Tom's Hardware",
+          "Wccftech"
         ],
         "techmeme": false,
         "hn_points": 0,
