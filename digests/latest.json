@@ -1,179 +1,191 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T04:54:03.981049+07:00",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T04:54:00.622403+07:00",
   "items": [
     {
       "rank": 1,
-      "title_vi": "TikTok bị EU phạt 2 tỷ USD vì thiết kế gây nghiện",
-      "summary_vi": "Liên minh châu Âu vừa ra quyết định xử phạt TikTok số tiền kỷ lục 2 tỷ USD theo Đạo luật Dịch vụ Kỹ thuật số (DSA) do các tính năng thiết kế gây nghiện cho người dùng. TikTok cho biết họ dự định sẽ kháng cáo phán quyết này.",
+      "title_vi": "Google ra mắt mô hình AI Gemini Helium thay thế hoàn toàn Hydrogen",
+      "summary_vi": "Google vừa chính thức giới thiệu Gemini Helium nhằm thay thế phiên bản Gemini 4 Hydrogen chỉ sau một tháng ra mắt. Mô hình mới mang lại hiệu năng vượt trội, chi phí thấp hơn và tiêu tốn ít token hơn cho các tác vụ phức tạp.",
       "hot_level": 5,
-      "hot_reason": "Mức phạt kỷ lục của EU đối với mạng xã hội phổ biến toàn cầu thu hút sự chú ý rất lớn từ cộng đồng công nghệ.",
+      "hot_reason": "Bước đi bất ngờ của Google trong cuộc đua mô hình AI thế hệ mới được 4 trang lớn đồng loạt đăng tải.",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
-      "source_title": "TikTok fined $2 billion—largest yet under strict EU tech law",
+      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "source_title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
       "related_urls": [
-        "https://www.engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/"
-      ],
-      "signals": {
-        "outlets": [
-          "Ars Technica",
-          "Engadget"
-        ],
-        "techmeme": false,
-        "hn_points": 186,
-        "trends": [],
-        "score": 4.86
-      }
-    },
-    {
-      "rank": 2,
-      "title_vi": "Người dùng biến mô hình GPT-6.3 Astra của OpenAI thành công cụ giám sát",
-      "summary_vi": "Mô hình mới nhất GPT-6.3 Astra của OpenAI gây sốt khi thể hiện khả năng đọc khẩu hình, đoán mã PIN và phục hồi tài liệu bị cắt nhỏ. Khả năng giải mã thông tin ấn tượng này đang làm dấy lên nhiều lo ngại về quyền riêng tư.",
-      "hot_level": 4,
-      "hot_reason": "Đột phá và khả năng giật mình của mô hình AI hàng đầu từ OpenAI luôn là chủ đề cực nóng trên Techmeme và mạng xã hội.",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "source_title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "related_urls": [],
-      "signals": {
-        "outlets": [
-          "The Verge"
-        ],
-        "techmeme": true,
-        "hn_points": 0,
-        "trends": [],
-        "score": 4.0
-      }
-    },
-    {
-      "rank": 3,
-      "title_vi": "Anthropic cập nhật tính năng dịch trực tiếp và mở rộng giọng nói cho Claude",
-      "summary_vi": "Anthropic vừa bổ sung tính năng dịch trực tiếp cho các cuộc trò chuyện đối mặt trên iPhone và cho phép nhập liệu bằng giọng nói trên hầu hết ứng dụng Mac. Người dùng cũng có thể trò chuyện với Claude bằng nhiều ngôn ngữ hơn.",
-      "hot_level": 4,
-      "hot_reason": "Cập nhật tính năng trực tiếp cho ứng dụng Claude trên iPhone và máy Mac thu hút đông đảo người dùng AI.",
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2349667/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/",
-      "source_title": "Anthropic adds live translation and more voice controls to its AI chatbot",
-      "related_urls": [],
-      "signals": {
-        "outlets": [
-          "Engadget"
-        ],
-        "techmeme": true,
-        "hn_points": 0,
-        "trends": [],
-        "score": 4.0
-      }
-    },
-    {
-      "rank": 4,
-      "title_vi": "Google phát hành bản thử nghiệm Android 18 Beta 2 cho điện thoại Pixel",
-      "summary_vi": "Google tiếp tục lịch trình cập nhật định kỳ hai tuần một lần khi tung ra bản Android 18 Beta 2 cho các thiết bị Pixel. Đây là bản xem trước cuối cùng được hãng gửi tới người dùng thử nghiệm trước kỳ nghỉ lễ.",
-      "hot_level": 4,
-      "hot_reason": "Hệ điều hành Android phiên bản mới nhất luôn là tâm điểm chú ý của đông đảo tín đồ công nghệ Việt Nam.",
-      "source": "Android Authority",
-      "url": "https://www.androidauthority.com/android-18-beta-2-3747909/",
-      "source_title": "Google releases Android 18 Beta 2 for Pixel phones",
-      "related_urls": [
-        "https://9to5google.com/2026/12/17/android-18-beta-2-pixel/",
-        "https://9to5google.com/2026/12/16/android-17-qpr3-beta-6-pixel/"
+        "https://www.androidauthority.com/google-introduces-gemini-helium-3748410/",
+        "https://9to5google.com/2026/12/18/gemini-helium/",
+        "https://9to5google.com/2026/12/18/gemini-helium/"
       ],
       "signals": {
         "outlets": [
           "9to5Google",
-          "Android Authority"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 3.0
-      }
-    },
-    {
-      "rank": 5,
-      "title_vi": "Nghiên cứu Stanford: Samsung Galaxy Watch phát hiện 94% ca ngưng thở khi ngủ",
-      "summary_vi": "Nghiên cứu lâm sàng kéo dài một năm do Đại học Y Stanford dẫn đầu cho thấy tính năng trên Galaxy Watch phát hiện được 94% dấu hiệu ngưng thở khi ngủ từ mức độ vừa đến nặng. Đây được đánh giá là công cụ cảnh báo sớm đầy hứa hẹn cho người dùng.",
-      "hot_level": 4,
-      "hot_reason": "Tính năng sức khỏe thiết thực trên dòng đồng hồ thông minh phổ biến của Samsung nhận được sự quan tâm lớn.",
-      "source": "GSMArena",
-      "url": "https://www.gsmarena.com/galaxy_watch_sleep_apnea_detection_put_to_the_test_in_yearlong_stanford_medicine_study-news-75954.php",
-      "source_title": "Galaxy Watch sleep apnea detection put to the test in year-long Stanford study",
-      "related_urls": [
-        "https://www.androidauthority.com/samsung-galaxy-watch-sleep-apnea-study-results-3747842/"
-      ],
-      "signals": {
-        "outlets": [
+          "9to5Mac",
           "Android Authority",
-          "GSMArena"
+          "Ars Technica"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 3.0
+        "score": 7.0
       }
     },
     {
-      "rank": 6,
-      "title_vi": "Apple đưa iPhone XS Max và iPhone 6s Plus vào danh sách thiết bị lỗi thời",
-      "summary_vi": "Apple vừa cập nhật danh mục sản phẩm cổ điển và lỗi thời, chính thức đánh dấu iPhone XS Max cùng iPhone 6s Plus là thiết bị lỗi thời. Những sản phẩm này sẽ không còn đủ điều kiện để nhận dịch vụ sửa chữa chính hãng từ Apple.",
-      "hot_level": 4,
-      "hot_reason": "iPhone XS Max là mẫu máy từng rất phổ biến tại Việt Nam nên việc Apple dừng hỗ trợ sửa chữa tạo traffic lớn.",
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/17/apple-says-iphone-xs-max-is-now-obsolete/",
-      "source_title": "Apple says iPhone XS Max is now obsolete",
+      "rank": 2,
+      "title_vi": "OpenAI đưa trợ lý ChatGPT Dots lên Apple Watch và tích hợp sâu vào iOS",
+      "summary_vi": "OpenAI bổ sung 3 tính năng mới cho trợ lý AI cá nhân Dots trên iPhone, Mac và Apple Watch. Ứng dụng ChatGPT độc lập nay đã có mặt trên watchOS giúp người dùng truy cập trực tiếp từ mặt đồng hồ.",
+      "hot_level": 5,
+      "hot_reason": "Sự kết hợp giữa ứng dụng AI hot nhất hiện nay và hệ sinh thái thiết bị Apple thu hút lượng lớn bạn đọc.",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/18/chatgpt-dots-new-iphone-mac-apple-watch-features/",
+      "source_title": "ChatGPT Dots Get Three New Features on iPhone, Mac, and Apple Watch",
       "related_urls": [
-        "https://www.macrumors.com/2026/12/17/iphone-6s-plus-xs-max-obsolete/"
+        "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/",
+        "https://www.neowin.net/news/chatgpt-dots-come-to-apple-watch-and-gain-support-for-native-iphone-apps/?utm_source=rss",
+        "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/",
+        "https://www.macrumors.com/2026/12/17/apple-sports-app-updated-with-these-new-features/"
       ],
       "signals": {
         "outlets": [
           "9to5Mac",
-          "MacRumors"
+          "Engadget",
+          "MacRumors",
+          "Neowin"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 3.0
+        "score": 7.0
+      }
+    },
+    {
+      "rank": 3,
+      "title_vi": "ChatGPT nâng cấp tính năng trò chuyện video trực tiếp với GPT-Live-1.2",
+      "summary_vi": "OpenAI cập nhật mô hình giọng nói GPT-Live-1.2 cho phép người dùng chia sẻ màn hình và truyền video trực tiếp qua camera điện thoại. ChatGPT có thể quan sát không gian xung quanh để trả lời các câu hỏi trong thời gian thực.",
+      "hot_level": 4,
+      "hot_reason": "Tính năng đa phương thức trực tiếp quan trọng của ChatGPT nhận tương tác cực cao trên Hacker News.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source_title": "OpenAI adds live video chat to ChatGPT",
+      "related_urls": [
+        "https://www.neowin.net/news/openai-ups-chatgpts-voice-model-game-with-gptlive12/?utm_source=rss"
+      ],
+      "signals": {
+        "outlets": [
+          "Neowin",
+          "TechCrunch"
+        ],
+        "techmeme": false,
+        "hn_points": 344,
+        "trends": [],
+        "score": 6.44
+      }
+    },
+    {
+      "rank": 4,
+      "title_vi": "Lộ diện thông số Pixel 11a với chip Tensor G6 và pin dung lượng lớn hơn",
+      "summary_vi": "Bảng thông tin tại một chuỗi bán lẻ điện máy ở Úc đã làm rò rỉ chi tiết mẫu smartphone tầm trung Pixel 11a sắp ra mắt của Google. Thiết bị dự kiến sở hữu vi xử lý Tensor G6, màn hình sáng hơn và thời lượng pin được cải thiện đáng kể.",
+      "hot_level": 4,
+      "hot_reason": "Rò rỉ cấu hình dòng smartphone tầm trung được người dùng Android và cộng đồng công nghệ Việt Nam rất quan tâm.",
+      "source": "Android Authority",
+      "url": "https://www.androidauthority.com/google-pixel-11a-retail-leak-specs-3748143/",
+      "source_title": "Google Pixel 11a leak reveals Tensor G6, brighter display, and better battery life",
+      "related_urls": [
+        "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+        "https://9to5google.com/2026/12/18/pixel-11a-may-have-just-been-leaked-by-an-australian-electronics-store/"
+      ],
+      "signals": {
+        "outlets": [
+          "9to5Google",
+          "Android Authority",
+          "The Verge"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 5.0
+      }
+    },
+    {
+      "rank": 5,
+      "title_vi": "Lỗi Windows Update nghiêm trọng buộc người dùng Windows 11 phải cài lại hệ điều hành",
+      "summary_vi": "Microsoft cảnh báo sự cố cập nhật bảo mật kéo dài trên Windows 11 có thể khiến một số người dùng phải cài đặt lại hệ điều hành để khắc phục. Hãng cho biết người dùng có thể tận dụng công cụ tích hợp sẵn để cài lại mà không bị mất file hay ứng dụng.",
+      "hot_level": 4,
+      "hot_reason": "Sự cố cập nhật ảnh hưởng trực tiếp đến đông đảo người dùng Windows 11 tại Việt Nam.",
+      "source": "Windows Central",
+      "url": "https://www.windowscentral.com/microsoft/windows-11/microsoft-has-a-fix-for-windows-11-update-errors-reinstall-the-os-but-its-not-as-bad-as-it-sounds",
+      "source_title": "Microsoft says to reinstall Windows 11 if Windows Update is broken",
+      "related_urls": [
+        "https://wccftech.com/microsoft-says-some-windows-11-users-may-have-to-reinstall-the-operating-system-just-to-get-security-updates-working-again/",
+        "https://www.neowin.net/news/microsoft-offers-mitigation-for-windows-11-update-install-failures/?utm_source=rss"
+      ],
+      "signals": {
+        "outlets": [
+          "Neowin",
+          "Wccftech",
+          "Windows Central"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 5.0
+      }
+    },
+    {
+      "rank": 6,
+      "title_vi": "Mistral hợp tác cùng Nvidia ra mắt mô hình AI mã nguồn mở Mistral 5",
+      "summary_vi": "Mistral cùng Nvidia giới thiệu hai mô hình AI Flash và Nano với điểm số ấn tượng trên bảng xếp hạng Artificial Analysis. Phiên bản Nano 95B có thể chạy gọn gàng trên một chip H100 duy nhất nhưng vẫn đánh bại mô hình 1T tiền nhiệm.",
+      "hot_level": 4,
+      "hot_reason": "Mô hình AI mã nguồn mở tối ưu phần cứng của Nvidia đạt điểm thảo luận kỷ lục trên Hacker News.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/mistral-5-flash-vies-for-the-crown-as-top-open-ai-model-outside-china-with-nvidias-help-smaller-95b-nano-fits-on-a-single-h100-and-beats-mistrals-own-1t-flagship",
+      "source_title": "Mistral 5 Flash vies for the crown as top open AI model outside China with Nvidia’s help",
+      "related_urls": [],
+      "signals": {
+        "outlets": [
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 1634,
+        "trends": [],
+        "score": 5.0
       }
     },
     {
       "rank": 7,
-      "title_vi": "Samsung Galaxy Z TriFold 2 rò rỉ thiết kế màn hình rộng và ngắn hơn",
-      "summary_vi": "Các nguồn tin rò rỉ cho biết mẫu smartphone gập ba thế hệ tiếp theo Galaxy Z TriFold 2 sẽ sở hữu tỷ lệ màn hình rộng và ngắn hơn thế hệ đầu. Samsung cũng được cho là giữ lại thiết kế gập vào trong để đảm bảo độ bền thay vì gập dạng chữ Z.",
-      "hot_level": 4,
-      "hot_reason": "Tin đồn và nâng cấp thiết kế của dòng điện thoại màn hình gập ba từ Samsung rất thu hút người yêu công nghệ.",
-      "source": "GSMArena",
-      "url": "https://www.gsmarena.com/report_galaxy_z_trifold_2_will_bring_shorter_and_wider_display-news-75945.php",
-      "source_title": "Report: Galaxy Z TriFold 2 will bring shorter and wider display",
-      "related_urls": [
-        "https://www.androidauthority.com/samsung-galaxy-z-trifold-2-inward-folding-wider-screen-leak-3747548/"
-      ],
+      "title_vi": "Hội đồng quản trị Nvidia điều trần trước Quốc hội Mỹ sau vụ từ chức của Jensen Huang",
+      "summary_vi": "Hội đồng quản trị Nvidia gửi thư lên Quốc hội Mỹ xác nhận đã liên hệ với chính quyền ngay sau khi Jensen Huang nộp đơn từ chức CEO. Động thái bổ nhiệm lại ông Huang xuất phát từ lo ngại công ty không có nhân sự đủ năng lực thay thế.",
+      "hot_level": 3,
+      "hot_reason": "Biến động nhân sự cấp cao tại gã khổng lồ chip bán dẫn Nvidia lên trang chủ Techmeme.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-reinstated-jensen-huang-because-it-was-worried-about-the-companys-future-a-letter-to-congress-shows-it-had-no-other-replacement",
+      "source_title": "Nvidia's board tells Congress it spoke with Trump admin a day after Jensen Huang resigned",
+      "related_urls": [],
       "signals": {
         "outlets": [
-          "Android Authority",
-          "GSMArena"
+          "Tom's Hardware"
         ],
-        "techmeme": false,
+        "techmeme": true,
         "hn_points": 0,
         "trends": [],
-        "score": 3.0
+        "score": 4.0
       }
     },
     {
       "rank": 8,
-      "title_vi": "Microsoft nhượng bộ người dùng, kéo dài hỗ trợ Outlook Classic đến năm 2035",
-      "summary_vi": "Microsoft đã hoãn kế hoạch bắt buộc chuyển đổi sang ứng dụng mới và xác nhận tiếp tục hỗ trợ Outlook Classic ít nhất đến năm 2035. Quyết định này giúp các doanh nghiệp và người dùng không phải gấp rút thay đổi vào năm 2027 như dự kiến trước đó.",
+      "title_vi": "Samsung bắt tay Nvidia mang chuẩn HDR10+ Gaming lên dịch vụ đám mây GeForce Now",
+      "summary_vi": "Samsung và Nvidia đang hợp tác để đưa chuẩn hình ảnh HDR10+ Gaming cùng HDR10+ Adaptive lên nền tảng GeForce Now vào nửa đầu năm 2027. Tính năng này cho phép tinh chỉnh hình ảnh từng khung cảnh trong các tựa game đám mây được hỗ trợ.",
       "hot_level": 3,
-      "hot_reason": "Phần mềm làm việc văn phòng quan trọng của Microsoft thay đổi chính sách hỗ trợ tác động trực tiếp đến hàng triệu người dùng.",
-      "source": "PCWorld",
-      "url": "https://www.pcworld.com/article/3316348/microsoft-backs-down-classic-outlook-will-remain-in-use-until-2035.html",
-      "source_title": "Classic Outlook isn’t dead yet. Microsoft extends support to 2035",
+      "hot_reason": "Cái bắt tay công nghệ hình ảnh đáng chú ý giữa hai tên tuổi quen thuộc với giới game thủ Việt Nam.",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/samsung_and_nvidia_team_up_to_bring_hdr10_gaming_to_the_cloud-news-75975.php",
+      "source_title": "Samsung and Nvidia team up to bring HDR10+ Gaming to the cloud",
       "related_urls": [
-        "https://www.windowscentral.com/microsoft/windows-11/classic-outlook-support-at-least-2035-microsoft"
+        "https://www.neowin.net/news/nvidia-geforce-now-is-getting-a-cloud-gaming-first-with-hdr10-gaming/?utm_source=rss"
       ],
       "signals": {
         "outlets": [
-          "PCWorld",
-          "Windows Central"
+          "GSMArena",
+          "Neowin"
         ],
         "techmeme": false,
         "hn_points": 0,
@@ -183,20 +195,20 @@
     },
     {
       "rank": 9,
-      "title_vi": "Spotify cho phép người dùng tải nhạc cá nhân lên để nghe trên nhiều thiết bị",
-      "summary_vi": "Spotify vừa nâng cấp tính năng Local Files cho phép người dùng tải lên và phát các tệp âm thanh cá nhân xuyên suốt trên nhiều thiết bị. Bản cập nhật này cũng cho phép chia sẻ các tập tin nhạc đã tải lên cho tối đa 10 người khác.",
+      "title_vi": "iFixit mổ xẻ iPad mini màn hình OLED: Thiết kế dễ sửa chữa hơn nhưng pin nhỏ lại",
+      "summary_vi": "Bài mổ xẻ mới nhất của iFixit cho thấy iPad mini 2026 sở hữu tấm nền OLED và màn hình âm thanh mới, đi kèm cấu trúc bên trong gọn gàng hơn giúp việc sửa chữa dễ dàng hơn. Dù vậy, dung lượng pin của máy đã bị thu nhỏ so với thế hệ trước.",
       "hot_level": 3,
-      "hot_reason": "Tính năng mới được mong chờ từ lâu trên nền tảng nghe nhạc trực tuyến phổ biến nhất tại Việt Nam.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/",
-      "source_title": "Spotify now lets users upload and stream their own audio across devices",
+      "hot_reason": "Đánh giá chi tiết nội thất và độ bền thiết bị tablet Apple được nhiều tín đồ công nghệ chú ý.",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/17/oled-ipad-mini-teardown/",
+      "source_title": "OLED iPad Mini Teardown Reveals Smaller Battery, Easier Repairs",
       "related_urls": [
-        "https://www.engadget.com/2349286/spotify-will-let-you-stream-imported-audio-files-on-other-devices/"
+        "https://www.gsmarena.com/ipad_mini_2026_teardown_reveals_moderately_repairable_design_-news-75969.php"
       ],
       "signals": {
         "outlets": [
-          "Engadget",
-          "TechCrunch"
+          "GSMArena",
+          "MacRumors"
         ],
         "techmeme": false,
         "hn_points": 0,
@@ -206,25 +218,22 @@
     },
     {
       "rank": 10,
-      "title_vi": "Giá ổ cứng SSD gắn ngoài giảm mạnh tới 60% tại Nhật Bản",
-      "summary_vi": "Hãng thiết bị lưu trữ Buffalo vừa giảm giá hàng loạt mẫu SSD di động tại thị trường Nhật Bản với mức giảm lên đến 60% do giá chip nhớ NAND trên toàn cầu đang hạ nhiệt. Đây được coi là tín hiệu cho thấy giá SSD tiêu dùng sắp bước vào đợt điều chỉnh giảm diện rộng.",
+      "title_vi": "Phát hiện mã khai thác lỗ hổng 'Dirty Wrap' nguy hiểm tồn tại 8 năm trên Linux",
+      "summary_vi": "Một lỗ hổng bảo mật nghiêm trọng trong nhân Linux mang tên Dirty Wrap vừa bị khai thác thành công. Lỗ hổng này cho phép người dùng thông thường không có đặc quyền có thể nhanh chóng chiếm quyền root trên hệ thống.",
       "hot_level": 3,
-      "hot_reason": "Biến động giảm giá mạnh của linh kiện và ổ cứng SSD là tin tức phần cứng được cộng đồng ráp PC và công nghệ săn đón.",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/pc-components/ssds/consumer-ssd-prices-finally-start-falling-in-asia-japanese-brand-buffalo-slashes-external-drive-prices-by-up-to-60-percent-as-nand-pricing-falls-globally",
-      "source_title": "Consumer external SSD prices plunge by up to 60% in Japan",
-      "related_urls": [
-        "https://wccftech.com/buffalo-slashes-external-ssd-prices-by-up-to-60-1-in-japan/"
-      ],
+      "hot_reason": "Lỗ hổng bảo mật nhân Linux nghiêm trọng tác động trực tiếp tới giới quản trị hệ thống và người dùng kỹ thuật.",
+      "source": "PCWorld",
+      "url": "https://www.pcworld.com/article/3316359/dirty-wrap-linux-security-vulnerability-grants-users-root-privileges.html",
+      "source_title": "A ‘dirty’ 8-year-old Linux bug just got a working root exploit",
+      "related_urls": [],
       "signals": {
         "outlets": [
-          "Tom's Hardware",
-          "Wccftech"
+          "PCWorld"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 3.0
+        "score": 1.0
       }
     }
   ]
