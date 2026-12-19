@@ -328,7 +328,7 @@ Tin đã gửi trong {HISTORY_DAYS} ngày gần đây (KHÔNG chọn lại cùng
 {recent_txt}
 
 ---
-Nhiệm vụ: với MỖI mảng dưới đây, chọn tối đa {PER_CATEGORY} sự kiện HOT NHẤT (tổng tối đa {PER_CATEGORY * len(CATEGORIES)} tin).
+Nhiệm vụ: với MỖI mảng dưới đây, chọn ĐÚNG {PER_CATEGORY} sự kiện HOT NHẤT (tổng {PER_CATEGORY * len(CATEGORIES)} tin).
 Hot là tin sốt dẻo, nhiều người tìm kiếm và bàn tán, độc giả công nghệ Việt Nam muốn đọc ngay.
 
 - "Android": điện thoại/máy tính bảng/đồng hồ Android, bản cập nhật Android/One UI/HyperOS…, Google Pixel, Samsung Galaxy,
@@ -342,7 +342,11 @@ Hot là tin sốt dẻo, nhiều người tìm kiếm và bàn tán, độc gi�
 Tin không thuộc 4 mảng này (Apple/iOS/macOS thuần, mạng xã hội, game/console, phim ảnh, xe điện…) thì KHÔNG chọn, dù có hot.
 
 Cách chọn:
-- Chỉ chọn tin thật sự hot (hot_level từ {MIN_HOT_LEVEL} trở lên). Mảng nào không đủ {PER_CATEGORY} tin hot thì trả ít hơn, KHÔNG chọn tin nhạt cho đủ số.
+- Mỗi mảng phải đủ {PER_CATEGORY} tin, lấy các tin hot nhất có được (hot_level từ {MIN_HOT_LEVEL} trở lên). Chỉ trả ít hơn {PER_CATEGORY} khi trong danh sách
+  thật sự không còn tin nào của mảng đó đáng đọc. Có nhiều cụm hơn mức cần, hãy xem hết danh sách trước khi kết luận thiếu.
+- Xếp mảng theo CHỦ ĐỀ CHÍNH của tin, không theo nền tảng phụ: mô hình/sản phẩm AI luôn là "AI" (kể cả khi chạy trên GPU hay Windows);
+  "Linh kiện PC" là tin về chính phần cứng (GPU, CPU, RAM, SSD…); "Android" là tin về điện thoại/thiết bị/phần mềm Android, không phải mọi tin có Samsung;
+  "Windows" là tin về chính Windows hoặc Microsoft với Windows, ứng dụng bên thứ ba chỉ là "Windows" khi thay đổi cách dùng Windows đáng kể.
 - Tín hiệu độ hot là căn cứ chính (nhiều trang cùng đăng + Techmeme + Trends quan trọng hơn HN), sau đó đến mức độ quan tâm của độc giả công nghệ Việt Nam.
 - KHÔNG lặp tin đã gửi (danh sách trên, và các cụm có ghi "GIỐNG TIN ĐÃ GỬI"). Chỉ chọn lại nếu có diễn biến mới rõ ràng
   (ra mắt chính thức sau tin đồn, có giá/ngày bán, bản vá cho lỗi đã đưa…), khi đó title_vi phải nói rõ điểm mới.
@@ -419,7 +423,7 @@ def send_telegram(text: str) -> bool:
     if buf: chunks.append(buf)
 
     for chunk in chunks:
-        for parse_mode in ["Markdown", None]:
+        for parse_mode in [None]:          # bản tin là chữ thường, không dùng Markdown
             payload = {"chat_id": TELEGRAM_CHAT_ID, "text": chunk, "disable_web_page_preview": True}
             if parse_mode: payload["parse_mode"] = parse_mode
             resp = requests.post(url, json=payload, timeout=15)
