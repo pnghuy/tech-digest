@@ -1,239 +1,280 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19T04:54:00.622403+07:00",
+  "generated_at": "2026-12-19T21:29:09.929235+07:00",
   "items": [
     {
       "rank": 1,
-      "title_vi": "Google ra mắt mô hình AI Gemini Helium thay thế hoàn toàn Hydrogen",
-      "summary_vi": "Google vừa chính thức giới thiệu Gemini Helium nhằm thay thế phiên bản Gemini 4 Hydrogen chỉ sau một tháng ra mắt. Mô hình mới mang lại hiệu năng vượt trội, chi phí thấp hơn và tiêu tốn ít token hơn cho các tác vụ phức tạp.",
-      "hot_level": 5,
-      "hot_reason": "Bước đi bất ngờ của Google trong cuộc đua mô hình AI thế hệ mới được 4 trang lớn đồng loạt đăng tải.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-      "source_title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-      "related_urls": [
-        "https://www.androidauthority.com/google-introduces-gemini-helium-3748410/",
-        "https://9to5google.com/2026/12/18/gemini-helium/",
-        "https://9to5google.com/2026/12/18/gemini-helium/"
-      ],
-      "signals": {
-        "outlets": [
-          "9to5Google",
-          "9to5Mac",
-          "Android Authority",
-          "Ars Technica"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 7.0
-      }
-    },
-    {
-      "rank": 2,
-      "title_vi": "OpenAI đưa trợ lý ChatGPT Dots lên Apple Watch và tích hợp sâu vào iOS",
-      "summary_vi": "OpenAI bổ sung 3 tính năng mới cho trợ lý AI cá nhân Dots trên iPhone, Mac và Apple Watch. Ứng dụng ChatGPT độc lập nay đã có mặt trên watchOS giúp người dùng truy cập trực tiếp từ mặt đồng hồ.",
-      "hot_level": 5,
-      "hot_reason": "Sự kết hợp giữa ứng dụng AI hot nhất hiện nay và hệ sinh thái thiết bị Apple thu hút lượng lớn bạn đọc.",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/12/18/chatgpt-dots-new-iphone-mac-apple-watch-features/",
-      "source_title": "ChatGPT Dots Get Three New Features on iPhone, Mac, and Apple Watch",
-      "related_urls": [
-        "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/",
-        "https://www.neowin.net/news/chatgpt-dots-come-to-apple-watch-and-gain-support-for-native-iphone-apps/?utm_source=rss",
-        "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/",
-        "https://www.macrumors.com/2026/12/17/apple-sports-app-updated-with-these-new-features/"
-      ],
-      "signals": {
-        "outlets": [
-          "9to5Mac",
-          "Engadget",
-          "MacRumors",
-          "Neowin"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 7.0
-      }
-    },
-    {
-      "rank": 3,
-      "title_vi": "ChatGPT nâng cấp tính năng trò chuyện video trực tiếp với GPT-Live-1.2",
-      "summary_vi": "OpenAI cập nhật mô hình giọng nói GPT-Live-1.2 cho phép người dùng chia sẻ màn hình và truyền video trực tiếp qua camera điện thoại. ChatGPT có thể quan sát không gian xung quanh để trả lời các câu hỏi trong thời gian thực.",
+      "category": "Android",
+      "rank_in_category": 1,
+      "title_vi": "Samsung hợp tác với Nvidia đưa công nghệ HDR10+ Gaming lên GeForce Now",
+      "summary_vi": "Samsung và Nvidia bắt tay đưa hai chuẩn HDR10+ Gaming và HDR10+ Adaptive lên nền tảng chơi game đám mây GeForce Now. Tính năng này dự kiến ra mắt trong nửa đầu năm tới, cho phép tinh chỉnh hình ảnh theo từng khung cảnh mà không cần PC đắt tiền.",
       "hot_level": 4,
-      "hot_reason": "Tính năng đa phương thức trực tiếp quan trọng của ChatGPT nhận tương tác cực cao trên Hacker News.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "source_title": "OpenAI adds live video chat to ChatGPT",
+      "hot_reason": "Cái bắt tay lớn giữa hai ông lớn Samsung và Nvidia mang công nghệ hiển thị cao cấp lên cloud gaming",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/samsung_and_nvidia_team_up_to_bring_hdr10_gaming_to_the_cloud-news-75975.php",
+      "source_title": "Samsung and Nvidia team up to bring HDR10+ Gaming to the cloud",
       "related_urls": [
-        "https://www.neowin.net/news/openai-ups-chatgpts-voice-model-game-with-gptlive12/?utm_source=rss"
+        "https://www.techpowerup.com/355935/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now",
+        "https://www.neowin.net/news/nvidia-geforce-now-is-getting-a-cloud-gaming-first-with-hdr10-gaming/?utm_source=rss"
       ],
       "signals": {
+        "cats_guess": [
+          "Android",
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
         "outlets": [
+          "GSMArena",
           "Neowin",
-          "TechCrunch"
+          "TechPowerUp"
         ],
         "techmeme": false,
-        "hn_points": 344,
-        "trends": [],
-        "score": 6.44
-      }
-    },
-    {
-      "rank": 4,
-      "title_vi": "Lộ diện thông số Pixel 11a với chip Tensor G6 và pin dung lượng lớn hơn",
-      "summary_vi": "Bảng thông tin tại một chuỗi bán lẻ điện máy ở Úc đã làm rò rỉ chi tiết mẫu smartphone tầm trung Pixel 11a sắp ra mắt của Google. Thiết bị dự kiến sở hữu vi xử lý Tensor G6, màn hình sáng hơn và thời lượng pin được cải thiện đáng kể.",
-      "hot_level": 4,
-      "hot_reason": "Rò rỉ cấu hình dòng smartphone tầm trung được người dùng Android và cộng đồng công nghệ Việt Nam rất quan tâm.",
-      "source": "Android Authority",
-      "url": "https://www.androidauthority.com/google-pixel-11a-retail-leak-specs-3748143/",
-      "source_title": "Google Pixel 11a leak reveals Tensor G6, brighter display, and better battery life",
-      "related_urls": [
-        "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
-        "https://9to5google.com/2026/12/18/pixel-11a-may-have-just-been-leaked-by-an-australian-electronics-store/"
-      ],
-      "signals": {
-        "outlets": [
-          "9to5Google",
-          "Android Authority",
-          "The Verge"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 5.0
-      }
-    },
-    {
-      "rank": 5,
-      "title_vi": "Lỗi Windows Update nghiêm trọng buộc người dùng Windows 11 phải cài lại hệ điều hành",
-      "summary_vi": "Microsoft cảnh báo sự cố cập nhật bảo mật kéo dài trên Windows 11 có thể khiến một số người dùng phải cài đặt lại hệ điều hành để khắc phục. Hãng cho biết người dùng có thể tận dụng công cụ tích hợp sẵn để cài lại mà không bị mất file hay ứng dụng.",
-      "hot_level": 4,
-      "hot_reason": "Sự cố cập nhật ảnh hưởng trực tiếp đến đông đảo người dùng Windows 11 tại Việt Nam.",
-      "source": "Windows Central",
-      "url": "https://www.windowscentral.com/microsoft/windows-11/microsoft-has-a-fix-for-windows-11-update-errors-reinstall-the-os-but-its-not-as-bad-as-it-sounds",
-      "source_title": "Microsoft says to reinstall Windows 11 if Windows Update is broken",
-      "related_urls": [
-        "https://wccftech.com/microsoft-says-some-windows-11-users-may-have-to-reinstall-the-operating-system-just-to-get-security-updates-working-again/",
-        "https://www.neowin.net/news/microsoft-offers-mitigation-for-windows-11-update-install-failures/?utm_source=rss"
-      ],
-      "signals": {
-        "outlets": [
-          "Neowin",
-          "Wccftech",
-          "Windows Central"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 5.0
-      }
-    },
-    {
-      "rank": 6,
-      "title_vi": "Mistral hợp tác cùng Nvidia ra mắt mô hình AI mã nguồn mở Mistral 5",
-      "summary_vi": "Mistral cùng Nvidia giới thiệu hai mô hình AI Flash và Nano với điểm số ấn tượng trên bảng xếp hạng Artificial Analysis. Phiên bản Nano 95B có thể chạy gọn gàng trên một chip H100 duy nhất nhưng vẫn đánh bại mô hình 1T tiền nhiệm.",
-      "hot_level": 4,
-      "hot_reason": "Mô hình AI mã nguồn mở tối ưu phần cứng của Nvidia đạt điểm thảo luận kỷ lục trên Hacker News.",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/mistral-5-flash-vies-for-the-crown-as-top-open-ai-model-outside-china-with-nvidias-help-smaller-95b-nano-fits-on-a-single-h100-and-beats-mistrals-own-1t-flagship",
-      "source_title": "Mistral 5 Flash vies for the crown as top open AI model outside China with Nvidia’s help",
-      "related_urls": [],
-      "signals": {
-        "outlets": [
-          "Tom's Hardware"
-        ],
-        "techmeme": false,
-        "hn_points": 1634,
-        "trends": [],
-        "score": 5.0
-      }
-    },
-    {
-      "rank": 7,
-      "title_vi": "Hội đồng quản trị Nvidia điều trần trước Quốc hội Mỹ sau vụ từ chức của Jensen Huang",
-      "summary_vi": "Hội đồng quản trị Nvidia gửi thư lên Quốc hội Mỹ xác nhận đã liên hệ với chính quyền ngay sau khi Jensen Huang nộp đơn từ chức CEO. Động thái bổ nhiệm lại ông Huang xuất phát từ lo ngại công ty không có nhân sự đủ năng lực thay thế.",
-      "hot_level": 3,
-      "hot_reason": "Biến động nhân sự cấp cao tại gã khổng lồ chip bán dẫn Nvidia lên trang chủ Techmeme.",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-reinstated-jensen-huang-because-it-was-worried-about-the-companys-future-a-letter-to-congress-shows-it-had-no-other-replacement",
-      "source_title": "Nvidia's board tells Congress it spoke with Trump admin a day after Jensen Huang resigned",
-      "related_urls": [],
-      "signals": {
-        "outlets": [
-          "Tom's Hardware"
-        ],
-        "techmeme": true,
         "hn_points": 0,
         "trends": [],
         "score": 4.0
       }
     },
     {
-      "rank": 8,
-      "title_vi": "Samsung bắt tay Nvidia mang chuẩn HDR10+ Gaming lên dịch vụ đám mây GeForce Now",
-      "summary_vi": "Samsung và Nvidia đang hợp tác để đưa chuẩn hình ảnh HDR10+ Gaming cùng HDR10+ Adaptive lên nền tảng GeForce Now vào nửa đầu năm 2027. Tính năng này cho phép tinh chỉnh hình ảnh từng khung cảnh trong các tựa game đám mây được hỗ trợ.",
+      "rank": 2,
+      "category": "Android",
+      "rank_in_category": 2,
+      "title_vi": "Lộ ảnh thực tế và giá bán của mẫu màn hình gập Motorola Razr Flex 27",
+      "summary_vi": "Hình ảnh thực tế mới nhất của Motorola Razr Flex 27 vừa xuất hiện trên mạng xã hội trước thềm ra mắt ngày 6 tháng 1. Thông tin rò rỉ cũng hé lộ mức giá bán của thiết bị tại thị trường Mỹ.",
       "hot_level": 3,
-      "hot_reason": "Cái bắt tay công nghệ hình ảnh đáng chú ý giữa hai tên tuổi quen thuộc với giới game thủ Việt Nam.",
+      "hot_reason": "Sản phẩm điện thoại gập mới lộ diện thực tế cận kề ngày ra mắt chính thức tại CES",
       "source": "GSMArena",
-      "url": "https://www.gsmarena.com/samsung_and_nvidia_team_up_to_bring_hdr10_gaming_to_the_cloud-news-75975.php",
-      "source_title": "Samsung and Nvidia team up to bring HDR10+ Gaming to the cloud",
+      "url": "https://www.gsmarena.com/motorola_razr_flex_27_live_images_usa_price-news-75991.php",
+      "source_title": "Motorola Razr Flex 27's new live images give us our best look at it yet, US price surfaces",
       "related_urls": [
-        "https://www.neowin.net/news/nvidia-geforce-now-is-getting-a-cloud-gaming-first-with-hdr10-gaming/?utm_source=rss"
+        "https://www.androidauthority.com/motorola-razr-flex-27-real-life-images-leak-3748405/"
       ],
       "signals": {
+        "cats_guess": [
+          "Android"
+        ],
+        "seen_before": [],
         "outlets": [
-          "GSMArena",
+          "Android Authority",
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 3,
+      "category": "Windows",
+      "rank_in_category": 1,
+      "title_vi": "Tính năng điều khiển máy tính bằng giọng nói Skydive của ChatGPT chính thức có mặt trên Windows",
+      "summary_vi": "OpenAI đã nhanh chóng đưa tính năng Skydive lên ứng dụng ChatGPT desktop dành cho Windows chỉ vài ngày sau macOS. Công cụ cho phép người dùng ra lệnh bằng giọng nói để AI trực tiếp thao tác trên máy tính.",
+      "hot_level": 4,
+      "hot_reason": "Tính năng AI agent điều khiển máy tính rất được mong chờ nay đã hỗ trợ trực tiếp người dùng Windows",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "source_title": "ChatGPT’s Skydive voice control is now on Windows",
+      "related_urls": [
+        "https://www.neowin.net/news/openai-brings-chatgpts-skydive-to-windows-offers-free-access-to-plus-users/?utm_source=rss"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Windows",
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Neowin",
+          "The Verge"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 4,
+      "category": "Windows",
+      "rank_in_category": 2,
+      "title_vi": "Windows 11 đổi cơ chế ngủ đông giúp laptop thức dậy nhanh hơn và ít sụt pin",
+      "summary_vi": "Bản cập nhật mới của Microsoft mang đến chính sách ngủ đông thích ứng để thay thế quy tắc cố định cũ vốn hoạt động kém hiệu quả. Thay đổi này giúp laptop Windows 11 khởi động lại nhanh hơn và hạn chế tình trạng cạn pin đột ngột trong lúc ngủ.",
+      "hot_level": 3,
+      "hot_reason": "Giải quyết trực tiếp vấn đề hao pin và đánh thức máy chậm phiền toái trên laptop Windows 11",
+      "source": "Windows Latest",
+      "url": "https://www.windowslatest.com/2026/12/19/windows-11-laptops-now-wake-up-faster-and-are-less-likely-to-die-in-sleep-as-microsoft-says-its-old-hibernate-rule-wasnt-serving-people-well/",
+      "source_title": "Windows 11 laptops now wake up faster and are less likely to die in sleep, as Microsoft says its old hibernate rule “wasn’t serving people well”",
+      "related_urls": [
+        "https://www.windowscentral.com/microsoft/windows-11/microsoft-has-a-fix-for-windows-11-update-errors-reinstall-the-os-but-its-not-as-bad-as-it-sounds"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Windows"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Windows Central",
+          "Windows Latest"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 5,
+      "category": "Linh kiện PC",
+      "rank_in_category": 1,
+      "title_vi": "Meta ra mắt mô hình AI Muse Glimmer 1.5 chạy mượt trên một GPU gaming",
+      "summary_vi": "Meta công bố mô hình AI mã nguồn mở Muse Glimmer 1.5 với 30 tỷ tham số, vượt qua Qwen 4 của Alibaba trong cùng phân khúc. Mô hình này được tối ưu hóa ấn tượng để có thể chạy trực tiếp chỉ trên một card đồ họa chơi game thông thường.",
+      "hot_level": 5,
+      "hot_reason": "Thu hút sự quan tâm khổng lồ trên Hacker News với khả năng chạy mô hình AI thông minh cao trên phần cứng GPU tiêu dùng",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/metas-new-muse-glimmer-1-5-dethrones-alibabas-qwen-4-as-the-most-intelligent-open-weight-ai-model-in-its-class-runs-on-a-single-gaming-gpu/",
+      "source_title": "Meta’s New Muse Glimmer 1.5 Dethrones Alibaba’s Qwen 4 As The Most Intelligent Open-Weight AI Model In Its Class, Runs On A Single Gaming GPU",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC",
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 632,
+        "trends": [],
+        "score": 5.0
+      }
+    },
+    {
+      "rank": 6,
+      "category": "Linh kiện PC",
+      "rank_in_category": 2,
+      "title_vi": "Nvidia GeForce RTX 3070 Ti bất ngờ tái xuất dùng chip tận dụng từ RTX 3080 Ti",
+      "summary_vi": "Các mẫu card đồ họa Nvidia GeForce RTX 3070 Ti đang được mở bán trở lại tại thị trường Trung Quốc với số lượng giới hạn. Phiên bản tái sinh này sử dụng trực tiếp các đế chip GA102 tái chế từ dòng RTX 3080 Ti cao cấp hơn.",
+      "hot_level": 3,
+      "hot_reason": "Động thái lạ của Nvidia khi mở bán lại card kiến trúc Ampere với die chip tái chế từ dòng cao",
+      "source": "TechPowerUp",
+      "url": "https://www.techpowerup.com/355947/nvidias-geforce-rtx-3070-ti-returns-to-chinese-stores-with-repurposed-rtx-3080-ti-dies",
+      "source_title": "NVIDIA's GeForce RTX 3070 Ti Returns to Chinese Stores With Repurposed RTX 3080 Ti Dies",
+      "related_urls": [
+        "https://wccftech.com/nvidia-geforce-rtx-3070-ti-returns-at-544-in-china-cheaper-than-rtx-5060-ti-but-pricier-than-rtx-5060/"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "TechPowerUp",
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 2.0
+      }
+    },
+    {
+      "rank": 7,
+      "category": "AI",
+      "rank_in_category": 1,
+      "title_vi": "Google ra mắt mô hình Gemini Helium nhanh hơn và tiết kiệm chi phí hơn",
+      "summary_vi": "Google vừa chính thức giới thiệu Gemini Helium nhằm thay thế phiên bản Hydrogen chỉ sau một tháng ra mắt. Mô hình mới được tối ưu cho các tác vụ khối lượng lớn với độ trễ thấp hơn và giá thành rẻ hơn nhiều.",
+      "hot_level": 5,
+      "hot_reason": "Google liên tục tung mô hình AI thế hệ mới với hiệu năng vượt trội và chi phí rẻ được nhiều trang báo lớn đưa tin",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/google_introduces_gemini_helium_a_faster_and_cheaper_model_for_heavy_workloads-news-75990.php",
+      "source_title": "Google introduces Gemini Helium, a faster and cheaper model for heavy workloads",
+      "related_urls": [
+        "https://www.androidauthority.com/google-introduces-gemini-helium-3748410/",
+        "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+        "https://9to5google.com/2026/12/18/gemini-helium/",
+        "https://9to5google.com/2026/12/18/gemini-helium/"
+      ],
+      "signals": {
+        "cats_guess": [
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "9to5Google",
+          "9to5Mac",
+          "Android Authority",
+          "Ars Technica",
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 9.0
+      }
+    },
+    {
+      "rank": 8,
+      "category": "AI",
+      "rank_in_category": 2,
+      "title_vi": "OpenAI nâng cấp ChatGPT Voice với mô hình GPT-Live-1.2 hỗ trợ video trực tiếp",
+      "summary_vi": "OpenAI vừa công bố mô hình giọng nói GPT-Live-1.2 cho phép ChatGPT vừa nhìn, vừa lắng nghe và trò chuyện cùng một lúc. Người dùng có thể truyền trực tiếp video từ camera để trợ lý AI tương tác theo thời gian thực cùng 15 giọng nói mới.",
+      "hot_level": 4,
+      "hot_reason": "Bản nâng cấp lớn của ChatGPT Voice mang lại khả năng thị giác và đàm thoại đồng thời theo thời gian thực",
+      "source": "Android Authority",
+      "url": "https://www.androidauthority.com/chatgpt-gpt-live-1-2-full-duplex-video-3748446/",
+      "source_title": "ChatGPT’s new voice model can see, listen, and talk to you at the same time",
+      "related_urls": [
+        "https://www.macrumors.com/2026/12/18/chatgpt-voice-live-video/",
+        "https://www.engadget.com/2350512/chatgpts-voice-mode-can-see-now-too/",
+        "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+      ],
+      "signals": {
+        "cats_guess": [
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Android Authority",
+          "Engadget",
+          "MacRumors",
+          "TechCrunch"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 6.0
+      }
+    },
+    {
+      "rank": 9,
+      "category": "AI",
+      "rank_in_category": 3,
+      "title_vi": "ChatGPT Dots cập bến Apple Watch và mở rộng tính năng trên hệ sinh thái Apple",
+      "summary_vi": "OpenAI phát hành ứng dụng ChatGPT dành riêng cho Apple Watch đồng thời bổ sung thêm nhiều tiện ích cho trợ lý thường trực Dots. Người dùng giờ đây có thể tương tác trực tiếp với Dot từ mặt đồng hồ thông minh hoặc thanh menu trên máy Mac.",
+      "hot_level": 3,
+      "hot_reason": "Trợ lý AI thường trực của OpenAI mở rộng hỗ trợ đồng hồ thông minh và tích hợp sâu vào hệ sinh thái thiết bị",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/18/chatgpt-dots-new-iphone-mac-apple-watch-features/",
+      "source_title": "ChatGPT Dots Get Three New Features on iPhone, Mac, and Apple Watch",
+      "related_urls": [
+        "https://www.neowin.net/news/chatgpt-dots-come-to-apple-watch-and-gain-support-for-native-iphone-apps/?utm_source=rss",
+        "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/"
+      ],
+      "signals": {
+        "cats_guess": [
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "9to5Mac",
+          "MacRumors",
           "Neowin"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 3.0
-      }
-    },
-    {
-      "rank": 9,
-      "title_vi": "iFixit mổ xẻ iPad mini màn hình OLED: Thiết kế dễ sửa chữa hơn nhưng pin nhỏ lại",
-      "summary_vi": "Bài mổ xẻ mới nhất của iFixit cho thấy iPad mini 2026 sở hữu tấm nền OLED và màn hình âm thanh mới, đi kèm cấu trúc bên trong gọn gàng hơn giúp việc sửa chữa dễ dàng hơn. Dù vậy, dung lượng pin của máy đã bị thu nhỏ so với thế hệ trước.",
-      "hot_level": 3,
-      "hot_reason": "Đánh giá chi tiết nội thất và độ bền thiết bị tablet Apple được nhiều tín đồ công nghệ chú ý.",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/12/17/oled-ipad-mini-teardown/",
-      "source_title": "OLED iPad Mini Teardown Reveals Smaller Battery, Easier Repairs",
-      "related_urls": [
-        "https://www.gsmarena.com/ipad_mini_2026_teardown_reveals_moderately_repairable_design_-news-75969.php"
-      ],
-      "signals": {
-        "outlets": [
-          "GSMArena",
-          "MacRumors"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 3.0
-      }
-    },
-    {
-      "rank": 10,
-      "title_vi": "Phát hiện mã khai thác lỗ hổng 'Dirty Wrap' nguy hiểm tồn tại 8 năm trên Linux",
-      "summary_vi": "Một lỗ hổng bảo mật nghiêm trọng trong nhân Linux mang tên Dirty Wrap vừa bị khai thác thành công. Lỗ hổng này cho phép người dùng thông thường không có đặc quyền có thể nhanh chóng chiếm quyền root trên hệ thống.",
-      "hot_level": 3,
-      "hot_reason": "Lỗ hổng bảo mật nhân Linux nghiêm trọng tác động trực tiếp tới giới quản trị hệ thống và người dùng kỹ thuật.",
-      "source": "PCWorld",
-      "url": "https://www.pcworld.com/article/3316359/dirty-wrap-linux-security-vulnerability-grants-users-root-privileges.html",
-      "source_title": "A ‘dirty’ 8-year-old Linux bug just got a working root exploit",
-      "related_urls": [],
-      "signals": {
-        "outlets": [
-          "PCWorld"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 1.0
+        "score": 4.0
       }
     }
   ]
