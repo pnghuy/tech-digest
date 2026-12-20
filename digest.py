@@ -22,6 +22,7 @@ from google import genai
 from google.genai import types
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
+from brands import fix_brands, brand_rule_text
 
 DRY_RUN            = os.environ.get("DRY_RUN", "").lower() in ("1", "true", "yes")
 TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "") if DRY_RUN else os.environ["TELEGRAM_BOT_TOKEN"]
@@ -338,7 +339,7 @@ Hot là tin sốt dẻo, nhiều người tìm kiếm và bàn tán, độc gi�
 - "Linh kiện PC": GPU, CPU, RAM, SSD (và bo mạch chủ, nguồn, tản nhiệt, màn hình máy tính), tin ra mắt, tin đồn, rò rỉ, sự cố/lỗi
   phần cứng, giá linh kiện, và mẹo/thủ thuật (tips & tricks) hữu ích cho người dùng PC.
 - "AI": thứ đang trend và đang hot trong AI, tin rò rỉ, ra mắt hoặc giới thiệu công nghệ AI gây chấn động (OpenAI, Google Gemini,
-  Anthropic, Meta, Microsoft, xAI, DeepSeek, Mistral, Nvidia…).
+  Anthropic, Meta, Microsoft, xAI, DeepSeek, Mistral, NVIDIA…).
 Tin không thuộc 4 mảng này (Apple/iOS/macOS thuần, mạng xã hội, game/console, phim ảnh, xe điện…) thì KHÔNG chọn, dù có hot.
 
 Cách chọn:
@@ -351,7 +352,7 @@ Cách chọn:
 - KHÔNG lặp tin đã gửi (danh sách trên, và các cụm có ghi "GIỐNG TIN ĐÃ GỬI"). Chỉ chọn lại nếu có diễn biến mới rõ ràng
   (ra mắt chính thức sau tin đồn, có giá/ngày bán, bản vá cho lỗi đã đưa…), khi đó title_vi phải nói rõ điểm mới.
 - Mẹo/thủ thuật chỉ chọn cho mảng "Linh kiện PC". Loại bỏ: khuyến mãi/deal, best-of, review dài, bài ý kiến, crypto, chứng khoán, chính trị, tội phạm.
-- Thương hiệu có mặt ở Việt Nam (Samsung, Xiaomi, OPPO, vivo, ASUS, MSI, Acer, Lenovo, Dell, HP, Gigabyte…) được cộng điểm.
+- Thương hiệu có mặt ở Việt Nam (Samsung, Xiaomi, OPPO, vivo, ASUS, MSI, Acer, Lenovo, Dell, HP, GIGABYTE…) được cộng điểm.
 - Mỗi sự kiện chỉ chọn 1 lần, cho 1 mảng phù hợp nhất. Trong mỗi mảng, sắp xếp từ HOT nhất xuống.
 
 Với mỗi tin, trả về:
@@ -364,6 +365,7 @@ Với mỗi tin, trả về:
 - hot_reason: 1 câu ngắn giải thích vì sao hot
 
 Quy tắc chữ: dùng "nhân" thay "lõi" (CPU/GPU/vi xử lý), "tốc độ làm tươi" thay "tần số quét". Không dùng dấu chấm phẩy.
+{brand_rule_text()}
 Chỉ trả về JSON dạng {{"items": [{{"cluster": 0, "article": 0, "category": "AI", "title_vi": "", "summary_vi": "", "hot_level": 5, "hot_reason": ""}}]}}"""
 
 
@@ -511,10 +513,10 @@ def main():
         by_cat[cat].append({
             "category": cat,
             "rank_in_category": len(by_cat[cat]) + 1,
-            "title_vi": it.get("title_vi", "").strip(),
-            "summary_vi": it.get("summary_vi", "").strip(),
+            "title_vi": fix_brands(it.get("title_vi", "").strip()),
+            "summary_vi": fix_brands(it.get("summary_vi", "").strip()),
             "hot_level": hot,
-            "hot_reason": it.get("hot_reason", "").strip(),
+            "hot_reason": fix_brands(it.get("hot_reason", "").strip()),
             "source": a["source"], "url": a["url"], "source_title": a["title"],
             "related_urls": [x["url"] for x in c["arts"] if x["url"] != a["url"]][:4],
             "signals": {"cats_guess": c["cats"], "seen_before": c["seen"], "outlets": c["outlets"],
