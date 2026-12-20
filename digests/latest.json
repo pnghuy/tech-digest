@@ -1,45 +1,18 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T04:54:03.771740+07:00",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T04:54:13.476024+07:00",
   "items": [
     {
       "rank": 1,
       "category": "Android",
       "rank_in_category": 1,
-      "title_vi": "Trợ lý Bixby sắp có khả năng tự động đặt hàng và thanh toán trực tuyến",
-      "summary_vi": "Samsung đang thử nghiệm tính năng cho phép Bixby kết hợp với Samsung Wallet để mua sắm và thanh toán thay cho người dùng. Động thái này giúp trợ lý ảo của Samsung theo kịp xu hướng các AI agent tự động hoá giao dịch hiện nay.",
+      "title_vi": "Motorola Razr Flex lộ toàn bộ thông số, giá bán và ngày phát hành chính thức tại Mỹ",
+      "summary_vi": "Mẫu smartphone gập nhỏ gọn Motorola Razr Flex vừa lộ diện chi tiết thông số kỹ thuật, giá bán cũng như ngày phát hành chính thức tại thị trường Mỹ. Thiết bị cũng được đặt lên bàn cân so sánh trực tiếp với thiết bị gập đối thủ.",
       "hot_level": 4,
-      "hot_reason": "Tính năng AI agent thanh toán tự động rất đáng chú ý trên hệ sinh thái Galaxy phổ biến tại Việt Nam.",
-      "source": "Neowin",
-      "url": "https://www.neowin.net/news/bixby-would-soon-be-able-to-order-stuff-online-and-pay-on-your-behalf/?utm_source=rss",
-      "source_title": "Bixby would soon be able to order stuff online and pay on your behalf",
-      "related_urls": [],
-      "signals": {
-        "cats_guess": [
-          "Android",
-          "AI"
-        ],
-        "seen_before": [],
-        "outlets": [
-          "Neowin"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 1.0
-      }
-    },
-    {
-      "rank": 2,
-      "category": "Android",
-      "rank_in_category": 2,
-      "title_vi": "Android 18 thử nghiệm gom nhóm các ứng dụng hệ thống theo dịch vụ",
-      "summary_vi": "Bản phân tích mã nguồn cho thấy Android 18 có thể tự động gom cụm các ứng dụng hệ thống liên quan dựa trên dịch vụ mà chúng cung cấp. Thay đổi này giúp người dùng dễ dàng theo dõi và quản lý tài nguyên hệ thống hơn.",
-      "hot_level": 3,
-      "hot_reason": "Những thay đổi sâu trong giao diện và quản lý của Android 18 luôn thu hút người dùng công nghệ.",
-      "source": "Android Authority",
-      "url": "https://www.androidauthority.com/android-18-related-system-apps-apk-teardown-3748451/",
-      "source_title": "Android 18 could make it easier to see which system apps work together",
+      "hot_reason": "Dòng máy gập mới của Motorola thu hút sự quan tâm lớn từ người dùng yêu thích thiết bị màn hình gập.",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/20/motorola-razr-flex-price-release-date-iphone-duo/",
+      "source_title": "Motorola Razr Flex gets US release date & price, specs, and iPhone Duo comparison [Gallery]",
       "related_urls": [],
       "signals": {
         "cats_guess": [
@@ -47,7 +20,34 @@
         ],
         "seen_before": [],
         "outlets": [
-          "Android Authority"
+          "9to5Google",
+          "9to5Mac"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 2,
+      "category": "Android",
+      "rank_in_category": 2,
+      "title_vi": "Xiaomi Redmi Note 18 series rò rỉ toàn bộ thông số trước ngày ra mắt",
+      "summary_vi": "Toàn bộ thông tin cấu hình và thiết kế của dòng Redmi Note 18 vừa bị rò rỉ hoàn toàn trước thềm sự kiện ra mắt chính thức vào ngày 22 tháng 12. Đây là dòng máy tầm trung chủ lực của Xiaomi thu hút lượng người dùng rất lớn tại châu Á.",
+      "hot_level": 4,
+      "hot_reason": "Dòng Redmi Note là sản phẩm quốc dân được người dùng công nghệ Việt Nam đặc biệt quan tâm trước ngày ra mắt.",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/xiaomi_redmi_note_18_series_leaks_in_full-news-75992.php",
+      "source_title": "Xiaomi Redmi Note 18 series leaks in full",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Android"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "GSMArena"
         ],
         "techmeme": false,
         "hn_points": 0,
@@ -59,13 +59,13 @@
       "rank": 3,
       "category": "Android",
       "rank_in_category": 3,
-      "title_vi": "Samsung Galaxy Store bổ sung cảnh báo bảo mật mới cho ứng dụng từ nhà phát triển chưa xác minh",
-      "summary_vi": "Samsung chuẩn bị cập nhật thông báo phân định rõ ràng giữa việc chặn tải xuống và chặn cập nhật với ứng dụng chưa xác minh nguồn gốc. Động thái này nhằm tăng cường bảo mật cho thiết bị Galaxy trước các mã độc tiềm ẩn.",
+      "title_vi": "Samsung chuẩn bị ra mắt Galaxy Studio và Galaxy Buds Active sau khi đạt chứng nhận Bluetooth",
+      "summary_vi": "Hai thiết bị mới của Samsung gồm Galaxy Studio và tai nghe không dây Galaxy Buds Active vừa chính thức đạt chứng nhận từ Bluetooth SIG. Động thái này cho thấy thời điểm công bố các thiết bị đeo và phần cứng mới của hãng đã rất gần kề.",
       "hot_level": 3,
-      "hot_reason": "Thay đổi chính sách bảo mật trực tiếp ảnh hưởng đến người dùng kho ứng dụng Galaxy Store.",
-      "source": "Android Authority",
-      "url": "https://www.androidauthority.com/samsung-galaxy-store-unverified-developer-messages-3748487/",
-      "source_title": "Samsung prepares fresh Galaxy Store warnings for apps from unverified developers",
+      "hot_reason": "Phần cứng hệ sinh thái Galaxy mới của Samsung luôn nhận được sự chú ý lớn từ thị trường.",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/samsung_galaxy_studio_galaxy_buds_active_bluetooth_sig_certified-news-75994.php",
+      "source_title": "Samsung Galaxy Studio and Galaxy Buds Active get a step closer to launch as they get Bluetooth certified",
       "related_urls": [],
       "signals": {
         "cats_guess": [
@@ -73,25 +73,51 @@
         ],
         "seen_before": [],
         "outlets": [
-          "Android Authority"
+          "GSMArena"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 0.0
+        "score": 1.0
       }
     },
     {
       "rank": 4,
       "category": "Android",
       "rank_in_category": 4,
-      "title_vi": "Lộ diện thông tin thương mại đầu tiên về Samsung Galaxy S27 FE",
-      "summary_vi": "Dữ liệu vận chuyển thương mại vừa ghi nhận những dấu vết đầu tiên được cho là của mẫu máy Galaxy S27 FE. Dù thông số chi tiết vẫn chưa được tiết lộ, sự tồn tại của thiết bị đã dần rõ ràng hơn.",
+      "title_vi": "Samsung khắc phục lỗi gián đoạn Android Auto trên One UI 9",
+      "summary_vi": "Samsung đang phát hành bản cập nhật sửa lỗi nghiêm trọng khiến một số dòng máy Galaxy không thể kết nối hoặc dùng ổn định Android Auto trên giao diện One UI 9. Bản vá này giúp người dùng kết nối xe hơi bình thường trở lại.",
       "hot_level": 3,
-      "hot_reason": "Dòng Galaxy FE của Samsung là phân khúc cận cao cấp được người dùng Việt Nam rất quan tâm.",
+      "hot_reason": "Lỗi phần mềm trên giao diện mới của Samsung ảnh hưởng trực tiếp tới trải nghiệm lái xe hàng ngày của nhiều người.",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2343091/samsung-one-ui-9-android-auto-issue-fixed/",
+      "source_title": "A Samsung One UI 9 issue that broke Android Auto has been fixed",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Android"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Engadget"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 5,
+      "category": "Android",
+      "rank_in_category": 5,
+      "title_vi": "Tính năng phát sóng âm thanh Auracast trên Android mở rộng khả năng chia sẻ Bluetooth",
+      "summary_vi": "Công nghệ Auracast cho phép người dùng smartphone Android phát âm thanh Bluetooth đồng thời tới nhiều thiết bị nhận mà không cần ghép nối truyền thống. Tính năng này đang được mở rộng trên nhiều dòng điện thoại và địa điểm công cộng.",
+      "hot_level": 3,
+      "hot_reason": "Chuẩn phát Bluetooth thế hệ mới đang được các hãng Android triển khai đồng loạt.",
       "source": "Android Authority",
-      "url": "https://www.androidauthority.com/galaxy-s27-fe-trade-records-3748470/",
-      "source_title": "Possible Samsung Galaxy S27 FE evidence surfaces, but details are still a mystery",
+      "url": "https://www.androidauthority.com/how-to-use-auracast-features-compatible-android-devices-3743534/",
+      "source_title": "Auracast explained: How to broadcast Bluetooth audio from your Android phone",
       "related_urls": [],
       "signals": {
         "cats_guess": [
@@ -104,55 +130,29 @@
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 0.0
-      }
-    },
-    {
-      "rank": 5,
-      "category": "Android",
-      "rank_in_category": 5,
-      "title_vi": "Google Pixel 11a bất ngờ lộ diện qua danh sách của nhà bán lẻ",
-      "summary_vi": "Một hệ thống bán lẻ điện tử tại Úc đã để lộ thông tin về mẫu Pixel 11a với thiết kế gần giống thế hệ trước nhưng được nâng cấp vi xử lý. Điểm thay đổi đáng chú ý nằm ở viền bảo vệ cụm camera phía sau.",
-      "hot_level": 3,
-      "hot_reason": "Rò rỉ thiết bị mới của dòng máy tầm trung Pixel luôn thu hút cộng đồng yêu Android.",
-      "source": "9to5Google",
-      "url": "https://9to5google.com/2026/12/18/pixel-11a-may-have-just-been-leaked-by-an-australian-electronics-store/",
-      "source_title": "Pixel 11a may have just been leaked by an Australian electronics store",
-      "related_urls": [],
-      "signals": {
-        "cats_guess": [
-          "Android"
-        ],
-        "seen_before": [],
-        "outlets": [
-          "9to5Google"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 0.0
+        "score": 1.0
       }
     },
     {
       "rank": 6,
       "category": "Windows",
       "rank_in_category": 1,
-      "title_vi": "Microsoft nâng yêu cầu CPU của .NET 11 tương đương các bản Windows 11 mới",
-      "summary_vi": "Microsoft quyết định nâng mức cấu hình vi xử lý bắt buộc cho .NET 11 nhằm đồng bộ với Windows 11 từ phiên bản 24H2 trở lên. Quyết định này có thể khiến các hệ thống phần cứng đời cũ không còn được hỗ trợ nền tảng lập trình mới.",
-      "hot_level": 4,
-      "hot_reason": "Ảnh hưởng trực tiếp đến giới lập trình viên và khả năng tương thích phần cứng cũ trên Windows 11.",
-      "source": "Neowin",
-      "url": "https://www.neowin.net/news/microsoft-net-11-cpu-requirement-raised-to-match-windows-11-26h2-25h2-24h2/?utm_source=rss",
-      "source_title": "Microsoft: .NET 11 CPU requirement raised to match Windows 11 26H2, 25H2, 24H2",
+      "title_vi": "Lãnh đạo Microsoft lên tiếng bảo vệ C# giữa làn sóng chuyển dịch sang Rust trên Windows",
+      "summary_vi": "Trước làn sóng viết lại nhiều thành phần hệ thống và ứng dụng bằng Rust, một phó chủ tịch Microsoft khẳng định C# kết hợp Native AOT vẫn đạt hiệu năng tương đương Rust. Dẫu vậy, các kỹ sư GitHub và nhiều dịch vụ nội bộ vẫn ưu tiên Rust cho các dự án nâng cấp lớn.",
+      "hot_level": 3,
+      "hot_reason": "Cuộc tranh luận nội bộ tại Microsoft về ngôn ngữ lập trình cho hệ sinh thái Windows thu hút giới lập trình viên và người dùng kỹ thuật.",
+      "source": "Windows Latest",
+      "url": "https://www.windowslatest.com/2026/12/21/a-ton-of-the-planet-runs-c-counters-a-microsoft-vp-but-rust-gets-the-big-rewrites-and-teams-and-outlook-are-still-web-apps-on-windows/",
+      "source_title": "“A ton of the planet runs C#,” counters a Microsoft VP, but Rust gets the big rewrites, and Teams and Outlook are still web apps on Windows",
       "related_urls": [],
       "signals": {
         "cats_guess": [
           "Windows",
-          "Linh kiện PC"
+          "AI"
         ],
         "seen_before": [],
         "outlets": [
-          "Neowin"
+          "Windows Latest"
         ],
         "techmeme": false,
         "hn_points": 0,
@@ -164,39 +164,40 @@
       "rank": 7,
       "category": "Windows",
       "rank_in_category": 2,
-      "title_vi": "Microsoft cảnh báo một số người dùng Windows 11 có thể phải cài lại hệ điều hành để nhận bản vá bảo mật",
-      "summary_vi": "Do các sự cố cập nhật kéo dài, Microsoft thông báo một số máy tính chạy Windows 11 có thể cần cài đặt lại toàn bộ hệ điều hành thì mới cập nhật bảo mật bình thường được. Sự cố này tiếp tục nối dài chuỗi trục trặc cập nhật gần đây của nền tảng.",
-      "hot_level": 4,
-      "hot_reason": "Lỗi cập nhật nghiêm trọng buộc người dùng phải cài lại hệ điều hành Windows 11.",
-      "source": "Wccftech",
-      "url": "https://wccftech.com/microsoft-says-some-windows-11-users-may-have-to-reinstall-the-operating-system-just-to-get-security-updates-working-again/",
-      "source_title": "Microsoft Says Some Windows 11 Users May Have To Reinstall The Operating System Just To Get Security Updates Working Again",
+      "title_vi": "Microsoft quảng cáo laptop Windows 11 với 8GB RAM đa nhiệm nhanh hơn 40%, gây nhiều tranh cãi",
+      "summary_vi": "Microsoft đang quảng bá các mẫu laptop Windows 11 trang bị 8GB RAM có thể xử lý đa nhiệm nhanh hơn tới 40% dựa trên thử nghiệm nội bộ. Tuyên bố này vấp phải phản ứng hoài nghi từ cộng đồng khi mức 8GB RAM vốn bị coi là quá ít cho nhu cầu hiện nay.",
+      "hot_level": 3,
+      "hot_reason": "Vấn đề dung lượng RAM tối thiểu chạy Windows 11 mượt mà luôn là đề tài thảo luận sôi nổi của cộng đồng công nghệ.",
+      "source": "Windows Latest",
+      "url": "https://www.windowslatest.com/2026/12/20/what-is-this-2014-era-microsoft-is-pitching-8gb-windows-11-laptops-as-up-to-40-faster-at-multitasking-and-many-users-arent-buying-it/",
+      "source_title": "“What is this 2014 era?”: Microsoft is pitching 8GB Windows 11 laptops as up to 40% faster at multitasking, and many users aren’t buying it",
       "related_urls": [],
       "signals": {
         "cats_guess": [
-          "Windows"
+          "Windows",
+          "Linh kiện PC"
         ],
         "seen_before": [],
         "outlets": [
-          "Wccftech"
+          "Windows Latest"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 0.0
+        "score": 1.0
       }
     },
     {
       "rank": 8,
       "category": "Windows",
       "rank_in_category": 3,
-      "title_vi": "Microsoft đẩy sớm lộ trình chuyển đổi mã hoá hậu lượng tử lên cuối năm 2027",
-      "summary_vi": "Sau cảnh báo từ NSA về việc tăng tốc bảo mật trước mối đe dọa điện toán lượng tử, Microsoft đã rút ngắn hạn chót chuyển đổi từ năm 2029 về cuối năm 2027. Kế hoạch này sẽ yêu cầu các giải pháp doanh nghiệp và hệ điều hành nâng cấp bảo mật sớm hơn hai năm.",
+      "title_vi": "Gói Microsoft 365 Personal tăng giá ngang gói gia đình trước đây dù bị cắt giảm tiện ích",
+      "summary_vi": "Mức giá 9,99 USD mỗi tháng từng dành cho gói Microsoft 365 Family sáu người dùng nay chỉ còn áp dụng cho tài khoản cá nhân. Đáng chú ý gói dịch vụ này còn bị lược bỏ các tính năng đi kèm như Defender VPN, số phút gọi Skype và ứng dụng Publisher.",
       "hot_level": 3,
-      "hot_reason": "Bước đi quan trọng của Microsoft trong chiến lược bảo mật hạ tầng và dữ liệu toàn cầu.",
-      "source": "Neowin",
-      "url": "https://www.neowin.net/news/microsoft-accelerates-its-post-quantum-cryptography-transition-by-two-years/?utm_source=rss",
-      "source_title": "Microsoft accelerates its post-quantum cryptography transition by two years",
+      "hot_reason": "Chính sách giá gói bản quyền văn phòng Microsoft 365 ảnh hưởng tới đông đảo người dùng máy tính.",
+      "source": "Windows Latest",
+      "url": "https://www.windowslatest.com/2026/12/19/microsoft-365-personal-now-costs-what-the-whole-family-plan-did-in-2024-but-it-has-since-lost-the-defender-vpn-skype-minutes-and-publisher/",
+      "source_title": "$9.99 a month got six people Microsoft 365 in 2024, but now it covers just you, without the Defender VPN, Skype minutes or Publisher",
       "related_urls": [],
       "signals": {
         "cats_guess": [
@@ -204,7 +205,7 @@
         ],
         "seen_before": [],
         "outlets": [
-          "Neowin"
+          "Windows Latest"
         ],
         "techmeme": false,
         "hn_points": 0,
@@ -216,21 +217,22 @@
       "rank": 9,
       "category": "Windows",
       "rank_in_category": 4,
-      "title_vi": "Bộ Ngoại giao Mỹ ngắt kết nối hệ thống để điều tra sau khi lỗ hổng Windows bị khai thác",
-      "summary_vi": "Bộ Ngoại giao Mỹ buộc phải tạm thời vô hiệu hoá một số hệ thống để điều tra an ninh mạng sau khi một lỗ hổng nghiêm trọng trên Windows bị tấn công ngoài thực tế. Vụ việc phản ánh rủi ro an ninh mạng cấp bách liên quan đến hạ tầng Windows trong các cơ quan chính phủ.",
+      "title_vi": "Microsoft hợp tác cải tạo 347 kho tự quản thành trung tâm dữ liệu AI thu nhỏ",
+      "summary_vi": "Nhà vận hành kho bãi lớn nhất nước Mỹ đã bắt tay với Microsoft để chuyển đổi 347 cơ sở tự quản thành các trung tâm dữ liệu AI quy mô nhỏ nhằm phục vụ cộng đồng địa phương. Động thái này nhằm tối ưu hóa hạ tầng đám mây cho các dịch vụ thông minh của Microsoft.",
       "hot_level": 3,
-      "hot_reason": "Sự cố an ninh mạng nghiêm trọng khai thác trực tiếp lỗ hổng bảo mật của Windows.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
-      "source_title": "State Department takes systems offline amid cybersecurity investigation",
+      "hot_reason": "Bước đi mở rộng hạ tầng AI độc lạ của Microsoft vào các khu dân cư đang thu hút sự chú ý lớn.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community",
+      "source_title": "Firm plans to turn 347 self-storage sites into tiny AI data centers with Microsoft partnership",
       "related_urls": [],
       "signals": {
         "cats_guess": [
-          "Windows"
+          "Windows",
+          "AI"
         ],
         "seen_before": [],
         "outlets": [
-          "Ars Technica"
+          "Tom's Hardware"
         ],
         "techmeme": false,
         "hn_points": 0,
@@ -242,13 +244,13 @@
       "rank": 10,
       "category": "Windows",
       "rank_in_category": 5,
-      "title_vi": "Microsoft dừng tính năng chèn video cũ trên Office 2016",
-      "summary_vi": "Người dùng ứng dụng Word và PowerPoint thuộc bộ Office 2016 sẽ không còn sử dụng được tính năng chèn video cũ do Microsoft đã chính thức ngừng hỗ trợ. Hãng khuyến khích người dùng chuyển sang các phiên bản hiện đại hơn như Microsoft 365 để không bị ảnh hưởng.",
+      "title_vi": "Nguồn be quiet! Dark Power Pro 14 IO 1600W tích hợp bảng điều khiển phần cứng ngay trên Windows",
+      "summary_vi": "Bộ nguồn máy tính cao cấp be quiet! Dark Power Pro 14 IO công suất 1600W chuẩn Titanium vừa ra mắt, hỗ trợ chế độ không quạt đến 800W. Thiết bị đi kèm phần mềm IO Center cho phép người dùng giám sát và can thiệp đường điện, tốc độ quạt trực tiếp từ Windows.",
       "hot_level": 3,
-      "hot_reason": "Office 2016 vẫn còn lượng lớn người dùng văn phòng tại Việt Nam sử dụng hàng ngày.",
-      "source": "Neowin",
-      "url": "https://www.neowin.net/news/microsoft-retires-legacy-feature-in-office-2016-forcing-users-to-consider-an-upgrade/?utm_source=rss",
-      "source_title": "Microsoft retires legacy feature in Office 2016, forcing users to consider an upgrade",
+      "hot_reason": "Dòng nguồn cao cấp tích hợp điều khiển sâu trong Windows dành cho dân đam mê phần cứng máy tính.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/power-supplies/be-quiet-dark-power-pro-14-io-1600w-power-supply-review",
+      "source_title": "be quiet! Dark Power Pro 14 IO 1600W power supply review: Pricey, but reasonable for its class",
       "related_urls": [],
       "signals": {
         "cats_guess": [
@@ -256,7 +258,7 @@
         ],
         "seen_before": [],
         "outlets": [
-          "Neowin"
+          "Tom's Hardware"
         ],
         "techmeme": false,
         "hn_points": 0,
@@ -268,50 +270,43 @@
       "rank": 11,
       "category": "Linh kiện PC",
       "rank_in_category": 1,
-      "title_vi": "Samsung hợp tác Nvidia mang chuẩn HDR10+ Gaming lên dịch vụ GeForce NOW",
-      "summary_vi": "Samsung và Nvidia công bố hợp tác để tích hợp hai chuẩn hình ảnh HDR10+ Gaming và HDR10+ Adaptive vào nền tảng chơi game đám mây GeForce NOW trong nửa đầu năm tới. Động thái này giúp đồng bộ độ tương phản từng khung cảnh chân thực ngay cả khi người dùng không sở hữu card đồ hoạ cao cấp.",
+      "title_vi": "Cách kiểm tra và ngăn chặn driver đồ họa NVIDIA ghi dữ liệu quá mức làm hại ổ cứng SSD",
+      "summary_vi": "Nhiều người dùng phát hiện driver GPU NVIDIA GeForce âm thầm ghi hàng chục gigabyte dữ liệu rác vào ổ SSD ngay cả khi máy tính đang ở trạng thái nghỉ. Hướng dẫn này giúp người dùng kiểm tra lượng dữ liệu bị ghi bất thường và vô hiệu hóa tiến trình để bảo vệ tuổi thọ ổ cứng.",
       "hot_level": 4,
-      "hot_reason": "Cái bắt tay giữa hai ông lớn đồ hoạ và tấm nền hiển thị mở rộng chuẩn HDR cho game thủ.",
-      "source": "TechPowerUp",
-      "url": "https://www.techpowerup.com/355935/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now",
-      "source_title": "(PR) Samsung and NVIDIA Collaborate to Bring HDR10+ GAMING to NVIDIA GeForce NOW",
-      "related_urls": [
-        "https://www.gsmarena.com/samsung_and_nvidia_team_up_to_bring_hdr10_gaming_to_the_cloud-news-75975.php",
-        "https://www.neowin.net/news/nvidia-geforce-now-is-getting-a-cloud-gaming-first-with-hdr10-gaming/?utm_source=rss"
-      ],
+      "hot_reason": "Thủ thuật cực kỳ hữu ích giúp người dùng bảo vệ tuổi thọ ổ SSD trước lỗi ghi dữ liệu của driver card NVIDIA.",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/how-to/how-to-check-and-stop-nvidia-drivers-from-excessively-writing-to-your-ssd/",
+      "source_title": "How To Check And Stop NVIDIA Drivers From Excessively Writing To Your SSD",
+      "related_urls": [],
       "signals": {
         "cats_guess": [
-          "Android",
           "Linh kiện PC"
         ],
         "seen_before": [],
         "outlets": [
-          "GSMArena",
-          "Neowin",
-          "TechPowerUp"
+          "Wccftech"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 4.0
+        "score": 1.0
       }
     },
     {
       "rank": 12,
       "category": "Linh kiện PC",
       "rank_in_category": 2,
-      "title_vi": "HP hé lộ dải laptop mới trang bị chip Intel Core Ultra thế hệ 4 Nova Lake và AMD Ryzen AI 500",
-      "summary_vi": "HP giới thiệu các dòng laptop EliteBook X và ZBook Ultra thế hệ mới sử dụng vi xử lý Intel Nova Lake với NPU đạt 85 TOPS cùng RAM hỗ trợ bus 9600 MT/s. Bên cạnh đó, phiên bản chạy AMD Ryzen AI 500 cũng được lên lịch phát hành vào tháng 3 tới.",
-      "hot_level": 4,
-      "hot_reason": "Thông tin cấu hình phần cứng thế hệ mới với bộ vi xử lý Intel Nova Lake và Ryzen AI 500.",
+      "title_vi": "Giá card đồ họa AMD Radeon RX 9000 giữ nguyên trước đợt tăng giá chip nhớ GDDR6 vào đầu năm 2027",
+      "summary_vi": "Các đối tác sản xuất bo mạch của AMD quyết định giữ nguyên giá bán dòng card đồ họa Radeon RX 9000 trong tháng này nhằm xả hàng tồn kho. Dự kiến giá bán sẽ điều chỉnh tăng vào đầu năm tới do chi phí cung ứng mô đun nhớ GDDR6 bị đội lên.",
+      "hot_level": 3,
+      "hot_reason": "Biến động giá card màn hình chơi game luôn là thông tin người dùng PC theo dõi sát sao.",
       "source": "Wccftech",
-      "url": "https://wccftech.com/hp-next-gen-elitebook-x-intel-core-ultra-series-4-zbook-ultra-amd-ryzen-ai-500-laptops/",
-      "source_title": "HP Unveils Next-Gen EliteBook X “Intel Core Ultra Series 4” & ZBook Ultra “AMD Ryzen AI 500” Laptops: Nova Lake With Up To 85 TOPS NPU, 9600 MT/s Memory, Launches In March",
+      "url": "https://wccftech.com/amd-board-partners-reportedly-put-a-hold-on-radeon-rx-9000-series-price-hike-temporarily/",
+      "source_title": "AMD Radeon RX 9000 GPU Prices Hold Steady This Month As Board Partners Reportedly Clear Inventory Before A January 2027 Hike Tied To GDDR6",
       "related_urls": [],
       "signals": {
         "cats_guess": [
-          "Linh kiện PC",
-          "AI"
+          "Linh kiện PC"
         ],
         "seen_before": [],
         "outlets": [
@@ -327,13 +322,39 @@
       "rank": 13,
       "category": "Linh kiện PC",
       "rank_in_category": 3,
-      "title_vi": "Khủng hoảng bộ nhớ khiến PC chơi game xuất xưởng với RAM tân trang",
-      "summary_vi": "Nhà lắp ráp Unitcom tại Nhật Bản đã ra mắt dòng PC chơi game sử dụng một thanh RAM DDR4-3200 16GB tân trang đi kèm chip Ryzen 7 5700X do tình trạng khan hiếm linh kiện nhớ. Giải pháp này phản ánh áp lực lớn về chi phí và nguồn cung DRAM hiện nay trên thị trường máy tính.",
-      "hot_level": 4,
-      "hot_reason": "Hiện tượng lạ lùng phản ánh mức độ thiếu hụt linh kiện nhớ ảnh hưởng trực tiếp đến người mua máy.",
+      "title_vi": "Driver AMD Adrenalin 26.12.1 gây lỗi giật hình khi xem video trên dòng card Radeon RX 7000",
+      "summary_vi": "Nhiều chủ sở hữu card đồ họa Radeon RX 7000 phản ánh hiện tượng video YouTube bị giật lag và lặp hình sau khi cài bản driver Adrenalin 26.12.1. Lỗi này bắt nguồn từ việc tính năng giải mã phần cứng video gặp trục trặc trên phiên bản mới.",
+      "hot_level": 3,
+      "hot_reason": "Lỗi driver đồ họa ảnh hưởng trực tiếp đến nhu cầu giải trí cơ bản của đông đảo người dùng card AMD.",
+      "source": "TechPowerUp",
+      "url": "https://www.techpowerup.com/355971/amd-adrenalin-26-12-1-bug-makes-videos-stutter-and-loop-on-radeon-rx-7000-cards",
+      "source_title": "AMD Adrenalin 26.12.1 Bug Makes Videos Stutter and Loop on Radeon RX 7000 Cards",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "TechPowerUp"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 0.0
+      }
+    },
+    {
+      "rank": 14,
+      "category": "Linh kiện PC",
+      "rank_in_category": 4,
+      "title_vi": "Bộ mã hóa mã nguồn mở AV2 do Intel hỗ trợ bắt đầu được phát hành thử nghiệm",
+      "summary_vi": "Tổ chức AOMedia đã chính thức phát hành bộ mã hóa mở SVT-AV2 với sự hậu thuẫn từ Intel để các nhà phát triển đánh giá hiệu năng. Chuẩn nén thế hệ mới AV2 được công bố là tiết kiệm băng thông và tối ưu hiệu quả xử lý hơn 30% so với AV1 hiện tại.",
+      "hot_level": 3,
+      "hot_reason": "Bước tiến quan trọng về chuẩn nén video phần cứng trên các thế hệ vi xử lý và card đồ họa tương lai.",
       "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112",
-      "source_title": "Memory shortage pushes brand-new gaming PCs to ship with used RAM",
+      "url": "https://www.tomshardware.com/service-providers/streaming/intel-backed-open-source-av2-encoder-is-now-available-for-testing-aomedia-claims-av2-is-typically-30-percent-more-efficient-than-av1",
+      "source_title": "Intel-backed open-source AV2 encoder is now available for testing",
       "related_urls": [],
       "signals": {
         "cats_guess": [
@@ -350,16 +371,90 @@
       }
     },
     {
-      "rank": 14,
+      "rank": 15,
       "category": "Linh kiện PC",
-      "rank_in_category": 4,
-      "title_vi": "Nvidia siết quy định buộc các dịch vụ đám mây phải theo dõi danh tính người thuê GPU AI",
-      "summary_vi": "Nvidia ban hành quy định mới buộc các đối tác cung cấp hạ tầng đám mây phải chịu trách nhiệm giám sát và xác minh danh tính người dùng thuê card đồ hoạ AI. Biện pháp nhằm ngăn chặn các hành vi truy cập trái phép và lách lệnh kiểm soát xuất khẩu phần cứng.",
-      "hot_level": 4,
-      "hot_reason": "Chính sách quản lý sử dụng GPU AI gắt gao của Nvidia tác động lớn tới chuỗi cung ứng toàn cầu.",
+      "rank_in_category": 5,
+      "title_vi": "FSP ra mắt bộ nguồn máy tính tích hợp pin dự phòng, chống sập nguồn khi mất điện",
+      "summary_vi": "Hãng FSP vừa giới thiệu dòng nguồn máy tính EnerXCube được trang bị sẵn cụm pin LiFePO4 bên trong giúp hệ thống hoạt động liên tục khi xảy ra sự cố điện lưới. Bộ nguồn có thể duy trì dàn máy 550W chạy thêm 10 phút và cấp điện cho màn hình qua cổng USB-PD 65W.",
+      "hot_level": 3,
+      "hot_reason": "Ý tưởng tích hợp UPS trực tiếp vào bộ nguồn PC độc đáo và thiết thực cho người dùng máy bàn.",
       "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays",
-      "source_title": "Nvidia’s new rules force AI clouds to track who really rents their AI GPUs",
+      "url": "https://www.tomshardware.com/pc-components/power-supplies/new-pc-power-supplies-include-a-built-in-battery-to-keep-your-pc-running-during-outages-and-blackouts-65w-usb-pd-port-keeps-your-display-on-during-blackouts-batteries-can-keep-a-550w-system-running-an-extra-10-minutes-after-the-lights-go-out",
+      "source_title": "New PC power supplies include a built-in battery to keep your PC running during outages and blackouts",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [],
+        "seen_before": [],
+        "outlets": [
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 16,
+      "category": "AI",
+      "rank_in_category": 1,
+      "title_vi": "Thượng viện Mỹ thông qua quy định kiểm soát xuất khẩu chip AI mới",
+      "summary_vi": "Thượng viện Mỹ vừa chính thức thông qua dự luật tăng cường kiểm soát xuất khẩu đối với các dòng vi xử lý trí tuệ nhân tạo tiên tiến trước khi chuyển sang Hạ viện. Động thái này tiếp tục siết chặt chuỗi cung ứng phần cứng AI toàn cầu.",
+      "hot_level": 4,
+      "hot_reason": "Chính sách quản lý xuất khẩu vi xử lý AI định hình toàn bộ thị trường bán dẫn và hạ tầng trí tuệ nhân tạo.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source_title": "US Senate passes new chip export controls",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [],
+        "seen_before": [],
+        "outlets": [
+          "TechCrunch"
+        ],
+        "techmeme": true,
+        "hn_points": 0,
+        "trends": [],
+        "score": 4.0
+      }
+    },
+    {
+      "rank": 17,
+      "category": "AI",
+      "rank_in_category": 2,
+      "title_vi": "OpenAI tuyên bố giải thành công thêm một bài toán Thiên niên kỷ bằng trí tuệ nhân tạo",
+      "summary_vi": "OpenAI vừa công bố mô hình AI của hãng đã tìm ra lời giải cho một bài toán nằm trong danh sách bài toán Thiên niên kỷ của toán học thế giới. Nếu được cộng đồng khoa học kiểm chứng độc lập, đây sẽ là cột mốc lịch sử đối với năng lực suy luận toán học của trí tuệ nhân tạo.",
+      "hot_level": 4,
+      "hot_reason": "Thành tựu mang tính đột phá về năng lực giải toán học trừu tượng của các mô hình tư duy từ OpenAI.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "source_title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "The Verge"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 18,
+      "category": "AI",
+      "rank_in_category": 3,
+      "title_vi": "AMD chạy thành công mô hình DeepSeek 763 tỷ tham số trên một vi xử lý Ryzen 192GB",
+      "summary_vi": "AMD chứng minh vi xử lý Ryzen AI Max+ PRO 495 dung lượng 192GB có thể chạy trực tiếp mô hình DeepSeek V4.1 Flash quy mô 763 tỷ tham số với tốc độ lên đến 32 token mỗi giây. Giải pháp này kết hợp lưu trữ bảng tra cứu 135GB trên ổ SSD giúp giảm mạnh rào cản phần cứng chạy mô hình lớn.",
+      "hot_level": 4,
+      "hot_reason": "Kỹ thuật tối ưu đột phá cho phép chạy các mô hình AI khổng lồ của DeepSeek trên phần cứng vi xử lý PC đơn lẻ.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter",
+      "source_title": "AMD runs DeepSeek’s 763-billion-parameter AI model on a single 192GB Ryzen chip",
       "related_urls": [],
       "signals": {
         "cats_guess": [
@@ -377,120 +472,16 @@
       }
     },
     {
-      "rank": 15,
-      "category": "Linh kiện PC",
-      "rank_in_category": 5,
-      "title_vi": "Mẹo dùng đèn soi và bài kiểm tra bộ nhớ phát hiện GPU trâu cày qua mặt FurMark",
-      "summary_vi": "Các xưởng đào coin hiện có thể chỉnh sửa để GPU xuống cấp vẫn vượt qua bài kiểm tra tải nặng FurMark đánh lừa người mua đồ cũ. Một người dùng đã chia sẻ kinh nghiệm tránh bẫy khi mua RTX 4090 nhờ việc soi kỹ bo mạch bằng đèn pin và dùng công cụ kiểm tra lỗi bộ nhớ chuyên dụng.",
-      "hot_level": 3,
-      "hot_reason": "Thủ thuật hữu ích cho người dùng Việt Nam khi mua card đồ hoạ cũ trên thị trường.",
-      "source": "Wccftech",
-      "url": "https://wccftech.com/used-rtx-4090-furmark-trap-memtest-vulkan/",
-      "source_title": "Compute Farms Can Disguise Worn Out GPUs As Regular Second-Hand Parts That Pass FurMark; One Buyer Saved $2,000 On An RTX 4090 With A Flashlight & 3-Minute Memory Test",
-      "related_urls": [],
-      "signals": {
-        "cats_guess": [
-          "Linh kiện PC"
-        ],
-        "seen_before": [],
-        "outlets": [
-          "Wccftech"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 0.0
-      }
-    },
-    {
-      "rank": 16,
-      "category": "AI",
-      "rank_in_category": 1,
-      "title_vi": "Google phát hành Gemini Decision 2 với tốc độ và độ chính xác vượt trội",
-      "summary_vi": "Google chính thức trình làng mô hình AI Gemini Decision 2 tập trung vào tác vụ suy luận và ra quyết định phức tạp. Phiên bản mới mang lại tốc độ xử lý nhanh hơn đáng kể đồng thời giảm thiểu sai sót so với thế hệ đầu tiên.",
-      "hot_level": 4,
-      "hot_reason": "Bước tiến mới trong mảng mô hình AI ra quyết định và lý luận chuyên sâu của Google.",
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2351398/google-released-gemini-decision-2-whats-new-better/",
-      "source_title": "Google released Gemini Decision 2 — here's what's new and better than before",
-      "related_urls": [],
-      "signals": {
-        "cats_guess": [
-          "AI"
-        ],
-        "seen_before": [],
-        "outlets": [
-          "Engadget"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 1.0
-      }
-    },
-    {
-      "rank": 17,
-      "category": "AI",
-      "rank_in_category": 2,
-      "title_vi": "Grok Build hỗ trợ chạy Xcode trên máy Mac ảo để tự lập trình ứng dụng iPhone",
-      "summary_vi": "Nền tảng Grok Build của xAI vừa cấp quyền cho các AI agent khả năng tương tác với Xcode trên môi trường macOS ảo để tự động lập trình và kiểm thử ứng dụng iOS. Lập trình viên cũng có thể trực tiếp giành quyền điều khiển máy ảo để thử nghiệm phần mềm ngay lập tức.",
-      "hot_level": 4,
-      "hot_reason": "Khả năng AI tự thao tác trực tiếp trên môi trường lập trình Mac là bước tiến ấn tượng của xAI.",
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/19/grok-build-virtual-mac-iphone-apps/",
-      "source_title": "Grok Build can now run Xcode on a virtual Mac",
-      "related_urls": [],
-      "signals": {
-        "cats_guess": [
-          "AI"
-        ],
-        "seen_before": [],
-        "outlets": [
-          "9to5Mac"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 1.0
-      }
-    },
-    {
-      "rank": 18,
-      "category": "AI",
-      "rank_in_category": 3,
-      "title_vi": "Perplexity for Mac hỗ trợ nhập trực tiếp dự án từ Codex và Claude Code",
-      "summary_vi": "Sau khi ra mắt agent lập trình riêng, Perplexity trên macOS bổ sung tính năng đồng bộ và nhập dữ liệu cấu hình từ OpenAI Codex lẫn Anthropic Claude Code. Tính năng này giúp người dùng dễ dàng chuyển đổi môi trường làm việc mà không cần thiết lập lại từ đầu.",
-      "hot_level": 3,
-      "hot_reason": "Cuộc đua công cụ hỗ trợ lập trình bằng AI đang diễn ra rất gay gắt giữa các ông lớn.",
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code/",
-      "source_title": "Perplexity for Mac can now import your Codex and Claude Code setup",
-      "related_urls": [],
-      "signals": {
-        "cats_guess": [
-          "AI"
-        ],
-        "seen_before": [],
-        "outlets": [
-          "9to5Mac"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 1.0
-      }
-    },
-    {
       "rank": 19,
       "category": "AI",
       "rank_in_category": 4,
-      "title_vi": "Meta dùng nội dung trò chuyện với trợ lý Muse AI để nhắm mục tiêu quảng cáo",
-      "summary_vi": "Meta bắt đầu triển khai kết nối sở thích từ trợ lý ảo Muse AI để chia sẻ tóm tắt thói quen mua sắm của người dùng sang hệ thống quảng cáo trên Facebook và Instagram. Thay đổi này đang làm dấy lên những lo ngại mới về quyền riêng tư trong các cuộc trò chuyện với chatbot.",
+      "title_vi": "Các nhà nghiên cứu phát triển mô hình ngôn ngữ giảm 96% năng lượng, chỉ tốn 2,5W điện",
+      "summary_vi": "Một nhóm nghiên cứu đã tạo ra mô hình ngôn ngữ lớn loại bỏ phép nhân ma trận truyền thống và thay bằng các phép tính số học cơ bản. Phương pháp này giúp cắt giảm tới 96% điện năng tiêu thụ, tạo ra 100 từ mỗi giây mà chỉ ngốn khoảng 2,5 watt mà không cần card đồ họa chuyên dụng.",
       "hot_level": 3,
-      "hot_reason": "Chính sách khai thác dữ liệu trò chuyện AI để chạy quảng cáo gây tranh cãi lớn của Meta.",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/",
-      "source_title": "Meta to Use Muse AI Chats for Facebook and Instagram Ads",
+      "hot_reason": "Bước tiến công nghệ giúp giải quyết bài toán tiêu thụ điện năng khổng lồ của các trung tâm dữ liệu AI.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus",
+      "source_title": "Researchers develop an energy-efficient LLM that cuts energy use 96% and uses only2.5 watts to produce 100 words per second",
       "related_urls": [],
       "signals": {
         "cats_guess": [
@@ -498,25 +489,25 @@
         ],
         "seen_before": [],
         "outlets": [
-          "MacRumors"
+          "Tom's Hardware"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 0.0
+        "score": 1.0
       }
     },
     {
       "rank": 20,
       "category": "AI",
       "rank_in_category": 5,
-      "title_vi": "Anthropic lập quỹ 100 triệu USD hỗ trợ giới khoa học giải mã sinh học bằng Claude",
-      "summary_vi": "Anthropic công bố chương trình tài trợ lên tới 100 triệu USD dành cho các nhà nghiên cứu nhằm kiểm chứng những phỏng đoán khoa học do mô hình Claude gợi mở. Mục tiêu của dự án là thúc đẩy ứng dụng của mô hình ngôn ngữ lớn trong nghiên cứu sinh học và y khoa đột phá.",
+      "title_vi": "Nhóm phát triển Siri của Apple tuyển dụng kỹ sư xây dựng hệ thống tác nhân AI thế hệ mới",
+      "summary_vi": "Nhóm phát triển Siri tại Apple vừa đăng tuyển các vị trí mới nhằm thiết kế thế hệ tác nhân AI có khả năng hoạt động trực tiếp trên thiết bị như iPhone. Động thái này nhằm thúc đẩy khả năng tự động xử lý tác vụ thông minh cục bộ mà không phụ thuộc vào máy chủ đám mây.",
       "hot_level": 3,
-      "hot_reason": "Khoản đầu tư quy mô lớn từ Anthropic thúc đẩy ứng dụng AI sâu vào khoa học đời sống.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "source_title": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "hot_reason": "Chiến lược AI chạy cục bộ thế hệ mới của Apple dành cho Siri nhận được sự quan tâm rất lớn.",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device/",
+      "source_title": "Apple says its Siri team is building the ‘next generation of agents’",
       "related_urls": [],
       "signals": {
         "cats_guess": [
@@ -524,7 +515,7 @@
         ],
         "seen_before": [],
         "outlets": [
-          "Ars Technica"
+          "9to5Mac"
         ],
         "techmeme": false,
         "hn_points": 0,
