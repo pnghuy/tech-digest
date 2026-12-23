@@ -1,0 +1,557 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T04:54:06.055966+07:00",
+  "items": [
+    {
+      "rank": 1,
+      "category": "Android",
+      "rank_in_category": 1,
+      "title_vi": "Gemini trên Android tích hợp sâu vào Google Messages để tìm kiếm và tóm tắt tin nhắn",
+      "summary_vi": "Google đang triển khai tính năng kết nối mới cho phép trợ lý Gemini tìm kiếm và tóm tắt trực tiếp các tin nhắn trong ứng dụng Google Messages trên Android. Tính năng hiện đang thử nghiệm giới hạn dạng beta tại Mỹ bằng tiếng Anh.",
+      "hot_level": 4,
+      "hot_reason": "Tính năng AI tích hợp thẳng vào ứng dụng nhắn tin mặc định của Android được nhiều người dùng quan tâm.",
+      "source": "Android Authority",
+      "url": "https://www.androidauthority.com/google-messages-gemini-connector-search-summarize-3749582/",
+      "source_title": "Gemini’s new Google Messages integration can search and summarize your texts",
+      "related_urls": [
+        "https://9to5google.com/2026/12/22/gemini-integration-google-messages-android/"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Android",
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "9to5Google",
+          "Android Authority"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 2,
+      "category": "Android",
+      "rank_in_category": 2,
+      "title_vi": "YouTube Music bổ sung ảnh bìa toàn màn hình và tính năng ghim thư viện",
+      "summary_vi": "Sau giao diện Now Playing dạng chia đôi màn hình, YouTube Music tiếp tục cập nhật hiển thị ảnh bìa album toàn màn hình cùng tùy chọn ghim các mục yêu thích trong Thư viện.",
+      "hot_level": 3,
+      "hot_reason": "Thay đổi giao diện trực tiếp ảnh hưởng đến trải nghiệm nghe nhạc hàng ngày của lượng lớn người dùng.",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/23/youtube-music-fullscreen-art-library-pins/",
+      "source_title": "YouTube Music rolling out fullscreen cover art, Library pinning",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Android"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "9to5Google",
+          "9to5Mac"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 3,
+      "category": "Android",
+      "rank_in_category": 3,
+      "title_vi": "OPPO Find N7 rò rỉ thiết kế màn hình gập rộng mới, ra mắt toàn cầu đầu năm 2027",
+      "summary_vi": "Mẫu điện thoại gập tiếp theo OPPO Find N7 được tiết lộ sẽ phát hành trên thị trường quốc tế vào đầu năm sau với tỷ lệ màn hình gập rộng rãi hơn.",
+      "hot_level": 3,
+      "hot_reason": "Dòng máy gập đầu bảng của OPPO luôn thu hút sự quan tâm lớn của người dùng công nghệ tại Việt Nam.",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/23/oppo-find-n7-launch-date-wide-shape-report/",
+      "source_title": "Oppo Find N7 reportedly launches globally in early 2027 with wide Fold 8 and iPhone Duo shape",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Android"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "9to5Google"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 4,
+      "category": "Android",
+      "rank_in_category": 4,
+      "title_vi": "Galaxy S27 series có thể hỗ trợ quay video chế độ Ocean Mode qua Expert RAW",
+      "summary_vi": "Samsung được cho là đang phát triển phiên bản Expert RAW mới nhằm mang đến khả năng quay video dưới nước thông qua tính năng Ocean Mode trên thế hệ Galaxy S27.",
+      "hot_level": 3,
+      "hot_reason": "Thông tin rò rỉ về tính năng quay phim mới trên dòng flagship Galaxy S27 của Samsung.",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/galaxy_s27_series_may_support_ocean_mode_video_recording_in_expert_raw-news-76037.php",
+      "source_title": "Galaxy S27 series may support Ocean Mode video recording in Expert RAW",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Android"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 5,
+      "category": "Android",
+      "rank_in_category": 5,
+      "title_vi": "vivo rò rỉ kế hoạch phát triển smartphone sở hữu viên pin khủng 15.000mAh",
+      "summary_vi": "vivo được cho là đang nghiên cứu phát triển một mẫu điện thoại tích hợp viên pin dung lượng lên tới 15.000mAh, gấp ba lần mức pin thông thường trên các mẫu flagship hiện nay.",
+      "hot_level": 3,
+      "hot_reason": "Mức dung lượng pin đột biến trên smartphone vivo tạo sự tò mò lớn với người dùng.",
+      "source": "Android Authority",
+      "url": "https://www.androidauthority.com/vivo-15000mah-battery-phone-leak-3749587/",
+      "source_title": "vivo could be working on a phone with a massive 15,000mAh battery, 3x that of the Galaxy S26 Ultra",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Android"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Android Authority"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 6,
+      "category": "Windows",
+      "rank_in_category": 1,
+      "title_vi": "Microsoft đưa loạt mô hình GPT-6.3 Astra và Claude Opus 5.6 lên nền tảng Copilot",
+      "summary_vi": "Microsoft cập nhật nhanh chóng các mô hình tiên tiến nhất từ OpenAI và Anthropic vào Microsoft Foundry, GitHub Copilot cùng Copilot trên Windows. Người dùng Copilot giờ đây có thể lựa chọn trải nghiệm trực tiếp Claude Opus 5.6 và Sonnet 5.6.",
+      "hot_level": 4,
+      "hot_reason": "Động thái nâng cấp quan trọng bổ sung các mô hình AI đỉnh cao vào hệ sinh thái Windows và Copilot.",
+      "source": "Neowin",
+      "url": "https://www.neowin.net/news/microsoft-brings-gpt-ada-gpt-63-astra-and-claude-opus-56-to-its-ai-platforms/?utm_source=rss",
+      "source_title": "Microsoft brings GPT-Ada, GPT-6.3 Astra, and Claude Opus 5.6 to its AI platforms",
+      "related_urls": [
+        "https://www.neowin.net/news/claude-opus-56-and-sonnet-56-are-now-available-in-microsoft-copilot/?utm_source=rss"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Windows",
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Neowin"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [
+          "claude ai (VN, ~100 lượt tìm)"
+        ],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 7,
+      "category": "Windows",
+      "rank_in_category": 2,
+      "title_vi": "Lỗi NVIDIA App trên Windows khiến ổ SSD bị ghi hàng terabyte dữ liệu sau khi chụp ảnh màn hình",
+      "summary_vi": "Một sự cố trong tính năng overlay của NVIDIA App khiến phần mềm liên tục lập chỉ mục lại toàn bộ thư viện ảnh chụp màn hình, ghi một tệp tin 5.3MB tới 30.000 lần. Lỗi này dẫn đến việc Windows ghi nhận gần 7TB dữ liệu bị ghi vào ổ SSD chỉ sau vài tuần sử dụng.",
+      "hot_level": 4,
+      "hot_reason": "Sự cố phần mềm nghiêm trọng đe dọa độ bền ổ cứng SSD của hàng triệu người dùng Windows dùng card NVIDIA.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks",
+      "source_title": "Nvidia App reportedly rewrites one 5.3MB file about 30,000 times after a single screenshot — Windows logged nearly 7 terabytes of overlay writes in seven weeks",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Windows",
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 8,
+      "category": "Windows",
+      "rank_in_category": 3,
+      "title_vi": "Microsoft tiếp tục kế hoạch loại bỏ phần mềm bên thứ ba khỏi nhân hệ điều hành Windows",
+      "summary_vi": "Nhằm tăng cường độ ổn định và giảm thiểu sự cố sập hệ thống, Microsoft đang đẩy mạnh lộ trình đưa các phần mềm bảo mật ra khỏi nhân Windows kernel và chuyển sang giải pháp thay thế an toàn hơn.",
+      "hot_level": 3,
+      "hot_reason": "Chính sách thay đổi kiến trúc nhân Windows ảnh hưởng sâu rộng tới các hãng phần mềm bảo mật và người dùng.",
+      "source": "TechPowerUp",
+      "url": "https://www.techpowerup.com/356075/microsoft-continues-drive-to-remove-third-party-software-from-windows-kernel",
+      "source_title": "Microsoft Continues Drive To Remove Third-Party Software From Windows Kernel",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Windows"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "TechPowerUp"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 9,
+      "category": "Windows",
+      "rank_in_category": 4,
+      "title_vi": "Microsoft xác nhận sửa lỗi ứng dụng WinUI ngốn nhiều RAM khi thay đổi kích thước cửa sổ trên Windows 11",
+      "summary_vi": "Microsoft thừa nhận các ứng dụng native sử dụng giao diện WinUI trên Windows 11 gặp lỗi tiêu tốn nhiều bộ nhớ RAM khi người dùng co giãn cửa sổ và hiện đang tiến hành phát hành các bản sửa lỗi.",
+      "hot_level": 3,
+      "hot_reason": "Lỗi tiêu thụ tài nguyên phần cứng trực tiếp trên các ứng dụng mặc định của Windows 11 được cộng đồng người dùng theo dõi sát sao.",
+      "source": "Windows Latest",
+      "url": "https://www.windowslatest.com/2026/12/23/microsoft-confirms-winui-bugs-as-windows-11s-native-apps-can-eat-more-ram-when-you-resize-them-and-its-now-fixing-them/",
+      "source_title": "“There’s a lot of bugs,” Microsoft says of WinUI, as Windows 11’s native apps can eat more RAM when you resize them, and it’s now fixing them",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Windows",
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Windows Latest"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 10,
+      "category": "Windows",
+      "rank_in_category": 5,
+      "title_vi": "Microsoft thử nghiệm biến Windows Search thành công cụ tìm kiếm đa năng tất cả trong một",
+      "summary_vi": "Bản xem trước mới của Windows cho thấy Microsoft đang mở rộng giao diện tìm kiếm Windows Search quen thuộc thành một công cụ đa năng tích hợp sâu nhiều tiện ích.",
+      "hot_level": 3,
+      "hot_reason": "Thay đổi tính năng cốt lõi được hàng triệu người sử dụng mỗi ngày trên hệ điều hành Windows.",
+      "source": "Neowin",
+      "url": "https://www.neowin.net/news/microsoft-seems-to-be-turning-windows-search-into-an-all-in-one-tool/?utm_source=rss",
+      "source_title": "Microsoft seems to be turning Windows Search into an all-in-one tool",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Windows"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Neowin"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 0.0
+      }
+    },
+    {
+      "rank": 11,
+      "category": "Linh kiện PC",
+      "rank_in_category": 1,
+      "title_vi": "TrendForce dự báo bộ nhớ NAND thừa cung nhẹ và giá RAM DRAM sẽ hạ nhiệt trong năm 2027",
+      "summary_vi": "Các quy định siết chặt việc truy cập GPU từ xa cùng việc điều chỉnh kế hoạch chi tiêu của các trung tâm dữ liệu dự kiến sẽ kéo giảm áp lực giá bộ nhớ. TrendForce nhận định nguồn cung DRAM sẽ dần cải thiện và thị trường NAND flash có thể rơi vào tình trạng dư thừa nhẹ.",
+      "hot_level": 4,
+      "hot_reason": "Biến động cung cầu và giá RAM, SSD là chủ đề người ráp PC đặc biệt quan tâm sau giai đoạn bão giá.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans",
+      "source_title": "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027",
+      "related_urls": [
+        "https://www.techpowerup.com/356076/report-nand-oversupply-builds-and-dram-prices-ease-in-2027"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC",
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "TechPowerUp",
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 12,
+      "category": "Linh kiện PC",
+      "rank_in_category": 2,
+      "title_vi": "Intel Core Ultra 9 4950K lộ điểm đơn nhân Geekbench vượt trội Core Ultra 9 285K tới 22%",
+      "summary_vi": "Vi xử lý thế hệ mới Intel Core Ultra 9 4950K với cấu hình 28 nhân vừa đạt 3.695 điểm đơn nhân trong bài đo Geekbench 6.7. Mức hiệu năng này cao hơn gần 22% so với Core Ultra 9 285K và vượt khoảng 17% so với AMD Ryzen 9 9950X.",
+      "hot_level": 4,
+      "hot_reason": "Điểm hiệu năng rò rỉ của mẫu CPU đầu bảng thế hệ mới từ Intel thu hút sự quan tâm của giới công nghệ.",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/intel-core-ultra-9-4950k-leak-strong-single-core-performance-vs-285k-9950x3d/",
+      "source_title": "Intel Core Ultra 9 4950K Scores 3,695 Points in Geekbench 6.7 Single-Core, Nearly 22% Above Core Ultra 9 285K and 17 % Above Ryzen 9 9950X",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 0.0
+      }
+    },
+    {
+      "rank": 13,
+      "category": "Linh kiện PC",
+      "rank_in_category": 3,
+      "title_vi": "Bản cập nhật SteamOS mới mang lại khả năng hỗ trợ ổn định cho GPU NVIDIA",
+      "summary_vi": "Bản xem trước SteamOS 3.10.2 của Valve đã mở khóa khả năng hoạt động ổn định cho các card đồ họa NVIDIA mà không cần can thiệp phức tạp. Đây là bước tiến lớn giúp mở rộng hệ điều hành chơi game của Valve lên các hệ thống PC sử dụng card NVIDIA.",
+      "hot_level": 3,
+      "hot_reason": "Hệ điều hành SteamOS hỗ trợ card NVIDIA là bước ngoặt lớn cho người dùng máy tính chơi game.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/software/linux/latest-steamos-preview-makes-nvidia-gpus-workable-at-last-near-stable-support-comes-with-the-caveat-of-an-awkward-installation-process",
+      "source_title": "Latest SteamOS preview makes Nvidia GPUs workable at last",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 14,
+      "category": "Linh kiện PC",
+      "rank_in_category": 4,
+      "title_vi": "Samsung và SK hynix kéo dài thời hạn hợp đồng cung ứng bộ nhớ lên mức kỷ lục 7 năm",
+      "summary_vi": "Hai nhà sản xuất chip nhớ hàng đầu thế giới là Samsung và SK hynix đã quyết định nới rộng thời hạn hợp đồng cam kết dài hạn với khách hàng lên đến 7 năm nhằm bảo đảm chuỗi cung ứng linh kiện ổn định.",
+      "hot_level": 3,
+      "hot_reason": "Chính sách nguồn cung dài hạn từ hai gã khổng lồ chip nhớ tác động mạnh tới thị trường phần cứng toàn cầu.",
+      "source": "TechPowerUp",
+      "url": "https://www.techpowerup.com/356069/samsung-and-sk-hynix-extend-maximum-memory-contract-terms-to-seven-years",
+      "source_title": "Samsung and SK hynix Extend Maximum Memory Contract Terms to Seven Years",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Android"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "TechPowerUp"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 15,
+      "category": "Linh kiện PC",
+      "rank_in_category": 5,
+      "title_vi": "Kioxia phát triển công nghệ tự phục hồi chip nhớ flash ở nhiệt độ 150°C",
+      "summary_vi": "Kioxia hợp tác cùng cơ quan vũ trụ JAXA phát triển firmware cho ổ SSD thương mại có khả năng tận dụng mức nhiệt cao lên tới 150°C để phục hồi các ô nhớ flash bị hao mòn, hướng tới trung tâm dữ liệu ngoài quỹ đạo.",
+      "hot_level": 3,
+      "hot_reason": "Đột phá kỹ thuật mới giúp tăng tuổi thọ và độ bền cho công nghệ chip nhớ SSD.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/ssds/kioxia-is-teaching-off-the-shelf-ssds-to-self-heal-at-up-to-150-c-in-orbit-japan-backed-project-targets-orbiting-data-centers-and-cosmic-ray-resilience",
+      "source_title": "Kioxia is teaching off-the-shelf SSDs to self-heal at up to 150°C in orbit",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 16,
+      "category": "AI",
+      "rank_in_category": 1,
+      "title_vi": "Thiết bị đeo Friend AI bất ngờ tăng giá thuê lên mức 999 USD mỗi tháng",
+      "summary_vi": "Startup Friend thông báo bổ sung tính năng duyệt web và mua sắm cho mặt dây chuyền AI thông minh của mình, đồng thời chuyển đổi mô hình kinh doanh với mức phí thuê dịch vụ lên tới 999 USD/tháng.",
+      "hot_level": 5,
+      "hot_reason": "Mức giá thuê thiết bị đeo AI gây sốc khiến truyền thông và cộng đồng mạng quốc tế tranh cãi dữ dội.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "source_title": "Friend’s AI pendant is now $999 per month",
+      "related_urls": [
+        "https://www.neowin.net/news/friends-ai-pendant-now-costs-an-insane-999month-to-use/?utm_source=rss",
+        "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+      ],
+      "signals": {
+        "cats_guess": [
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Neowin",
+          "TechCrunch",
+          "The Verge"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 5.0
+      }
+    },
+    {
+      "rank": 17,
+      "category": "AI",
+      "rank_in_category": 2,
+      "title_vi": "Lượng truy cập Claude tăng vọt 508%, thu hẹp dần khoảng cách với ChatGPT",
+      "summary_vi": "Dữ liệu lưu lượng truy cập web cho thấy lượng người dùng tìm đến Claude của Anthropic đã tăng trưởng tới 508% trong năm qua, cùng với Google Gemini từng bước thu hẹp vị thế áp đảo của ChatGPT trên thị trường AI.",
+      "hot_level": 4,
+      "hot_reason": "Sự cạnh tranh thị phần gay gắt giữa ba thế lực AI hàng đầu hiện nay là ChatGPT, Claude và Gemini.",
+      "source": "Android Authority",
+      "url": "https://www.androidauthority.com/chatgpt-gemini-claude-web-traffic-share-3749805/",
+      "source_title": "Gemini and Claude are chipping away at ChatGPT’s lead",
+      "related_urls": [
+        "https://www.androidpolice.com/chatgpt-gemini-and-claude-turned-my-2027-goals-into-a-real-plan-one-gave-me-something-id-stick-to/"
+      ],
+      "signals": {
+        "cats_guess": [
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Android Authority",
+          "Android Police"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [
+          "claude ai (VN, ~100 lượt tìm)"
+        ],
+        "score": 5.0
+      }
+    },
+    {
+      "rank": 18,
+      "category": "AI",
+      "rank_in_category": 3,
+      "title_vi": "Claude Opus 5.6 và Sonnet 5.6 bất ngờ từ chối giải nhiều bài toán sau bản nâng cấp",
+      "summary_vi": "Sau khi Anthropic phát hành hai mô hình Claude Opus 5.6 và Claude Sonnet 5.6, nhiều người dùng ghi nhận hiện tượng kỳ lạ khi hệ thống liên tục từ chối xử lý một lượng lớn câu hỏi tính toán toán học.",
+      "hot_level": 4,
+      "hot_reason": "Lỗi hành vi kỳ lạ của mô hình AI mạnh nhất vừa ra mắt từ Anthropic đang được người dùng bàn tán.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "source_title": "Claude is refusing to do a ton of math now",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "The Verge"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [
+          "claude ai (VN, ~100 lượt tìm)"
+        ],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 19,
+      "category": "AI",
+      "rank_in_category": 4,
+      "title_vi": "Cloudflare ghi nhận số vụ phản hồi tấn công mạng tăng vọt 3.000% do hacker ứng dụng AI",
+      "summary_vi": "Báo cáo của Cloudflare cho biết các cuộc gọi yêu cầu ứng phó tấn công mạng trong tháng 12 đã tăng vọt 3.000%, nguyên nhân chủ yếu đến từ việc tin tặc tận dụng công cụ AI tự động để khai thác lỗ hổng bảo mật với tốc độ cao.",
+      "hot_level": 4,
+      "hot_reason": "Cảnh báo an ninh mạng cấp bách về làn sóng tấn công tự động hóa bằng AI quy mô lớn.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source_title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "TechCrunch"
+        ],
+        "techmeme": true,
+        "hn_points": 0,
+        "trends": [],
+        "score": 4.0
+      }
+    },
+    {
+      "rank": 20,
+      "category": "AI",
+      "rank_in_category": 5,
+      "title_vi": "Tesla bắt đầu bàn giao xe tự hành Cybercab không vô lăng đầu tiên cho khách hàng cá nhân",
+      "summary_vi": "Tesla vừa hoàn tất bàn giao chiếc xe tự hành Cybercab không trang bị vô lăng hay bàn đạp đầu tiên cho một khách hàng tại Austin, Texas. Chiếc xe đã tự lái hoàn toàn tới nhà người mua trong bối cảnh các quy định an toàn vẫn đang được xem xét.",
+      "hot_level": 4,
+      "hot_reason": "Cột mốc thực tế đầu tiên của phương tiện thương mại tự lái hoàn toàn không cần vô lăng của Tesla.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+      "source_title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+      "related_urls": [
+        "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+      ],
+      "signals": {
+        "cats_guess": [
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "TechCrunch",
+          "The Verge"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    }
+  ]
+}

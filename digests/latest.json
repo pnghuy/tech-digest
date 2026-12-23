@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T04:54:19.881444+07:00",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T04:54:06.055966+07:00",
   "items": [
     {
       "rank": 1,
       "category": "Android",
       "rank_in_category": 1,
-      "title_vi": "Samsung chính thức ra mắt vi xử lý Exynos 2700 trên tiến trình 2nm",
-      "summary_vi": "Samsung trình làng vi xử lý Exynos 2700 sản xuất trên tiến trình 2nm thế hệ thứ hai với CPU tăng 19% hiệu năng và GPU tăng 33%. Con chip mới áp dụng công nghệ đóng gói SbS giúp tối ưu nhiệt độ và giảm hạ xung.",
-      "hot_level": 5,
-      "hot_reason": "Vi xử lý flagship mới nhất của Samsung dự kiến trang bị cho Galaxy S27 rất được quan tâm tại Việt Nam.",
-      "source": "GSMArena",
-      "url": "https://www.gsmarena.com/samsung_exynos_2700_features_specs-news-76019.php",
-      "source_title": "Samsung Exynos 2700 announced with up to 19% higher CPU performance and 33% better GPU performance",
+      "title_vi": "Gemini trên Android tích hợp sâu vào Google Messages để tìm kiếm và tóm tắt tin nhắn",
+      "summary_vi": "Google đang triển khai tính năng kết nối mới cho phép trợ lý Gemini tìm kiếm và tóm tắt trực tiếp các tin nhắn trong ứng dụng Google Messages trên Android. Tính năng hiện đang thử nghiệm giới hạn dạng beta tại Mỹ bằng tiếng Anh.",
+      "hot_level": 4,
+      "hot_reason": "Tính năng AI tích hợp thẳng vào ứng dụng nhắn tin mặc định của Android được nhiều người dùng quan tâm.",
+      "source": "Android Authority",
+      "url": "https://www.androidauthority.com/google-messages-gemini-connector-search-summarize-3749582/",
+      "source_title": "Gemini’s new Google Messages integration can search and summarize your texts",
       "related_urls": [
-        "https://wccftech.com/samsung-announces-2nm-exynos-2700-and-4nm-exynos-modem-2700/"
+        "https://9to5google.com/2026/12/22/gemini-integration-google-messages-android/"
       ],
       "signals": {
         "cats_guess": [
           "Android",
-          "Linh kiện PC"
+          "AI"
         ],
         "seen_before": [],
         "outlets": [
-          "GSMArena",
-          "Wccftech"
+          "9to5Google",
+          "Android Authority"
         ],
         "techmeme": false,
         "hn_points": 0,
@@ -36,13 +36,66 @@
       "rank": 2,
       "category": "Android",
       "rank_in_category": 2,
-      "title_vi": "Xiaomi ra mắt Redmi Note 18 và Redmi Note 18 Pro với pin lớn hơn",
-      "summary_vi": "Xiaomi chính thức giới thiệu dòng Redmi Note 18 chỉ 5 tháng sau thế hệ tiền nhiệm với dung lượng pin nâng cấp. Phiên bản Redmi Note 18 Pro chuyển sang sử dụng vi xử lý của MediaTek.",
-      "hot_level": 4,
-      "hot_reason": "Dòng máy Redmi Note của Xiaomi là dòng sản phẩm quốc dân có lượng người dùng cực lớn tại Việt Nam.",
+      "title_vi": "YouTube Music bổ sung ảnh bìa toàn màn hình và tính năng ghim thư viện",
+      "summary_vi": "Sau giao diện Now Playing dạng chia đôi màn hình, YouTube Music tiếp tục cập nhật hiển thị ảnh bìa album toàn màn hình cùng tùy chọn ghim các mục yêu thích trong Thư viện.",
+      "hot_level": 3,
+      "hot_reason": "Thay đổi giao diện trực tiếp ảnh hưởng đến trải nghiệm nghe nhạc hàng ngày của lượng lớn người dùng.",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/23/youtube-music-fullscreen-art-library-pins/",
+      "source_title": "YouTube Music rolling out fullscreen cover art, Library pinning",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Android"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "9to5Google",
+          "9to5Mac"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 3,
+      "category": "Android",
+      "rank_in_category": 3,
+      "title_vi": "OPPO Find N7 rò rỉ thiết kế màn hình gập rộng mới, ra mắt toàn cầu đầu năm 2027",
+      "summary_vi": "Mẫu điện thoại gập tiếp theo OPPO Find N7 được tiết lộ sẽ phát hành trên thị trường quốc tế vào đầu năm sau với tỷ lệ màn hình gập rộng rãi hơn.",
+      "hot_level": 3,
+      "hot_reason": "Dòng máy gập đầu bảng của OPPO luôn thu hút sự quan tâm lớn của người dùng công nghệ tại Việt Nam.",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/23/oppo-find-n7-launch-date-wide-shape-report/",
+      "source_title": "Oppo Find N7 reportedly launches globally in early 2027 with wide Fold 8 and iPhone Duo shape",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Android"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "9to5Google"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 4,
+      "category": "Android",
+      "rank_in_category": 4,
+      "title_vi": "Galaxy S27 series có thể hỗ trợ quay video chế độ Ocean Mode qua Expert RAW",
+      "summary_vi": "Samsung được cho là đang phát triển phiên bản Expert RAW mới nhằm mang đến khả năng quay video dưới nước thông qua tính năng Ocean Mode trên thế hệ Galaxy S27.",
+      "hot_level": 3,
+      "hot_reason": "Thông tin rò rỉ về tính năng quay phim mới trên dòng flagship Galaxy S27 của Samsung.",
       "source": "GSMArena",
-      "url": "https://www.gsmarena.com/redmi_note_18_and_note_18_pro_debut_with_bigger_batteries_the_pro_switches_to_mediatek-news-76025.php",
-      "source_title": "Redmi Note 18 and Note 18 Pro debut with bigger batteries, the Pro switches to MediaTek",
+      "url": "https://www.gsmarena.com/galaxy_s27_series_may_support_ocean_mode_video_recording_in_expert_raw-news-76037.php",
+      "source_title": "Galaxy S27 series may support Ocean Mode video recording in Expert RAW",
       "related_urls": [],
       "signals": {
         "cats_guess": [
@@ -59,50 +112,20 @@
       }
     },
     {
-      "rank": 3,
+      "rank": 5,
       "category": "Android",
-      "rank_in_category": 3,
-      "title_vi": "Samsung Wallet sắp hiển thị mức pin và quãng đường di chuyển của xe hơi",
-      "summary_vi": "Samsung Wallet chuẩn bị cập nhật tính năng hiển thị trực tiếp dung lượng pin, tầm hoạt động và đồng hồ công-tơ-mét của xe. Người dùng khóa xe kỹ thuật số sẽ không cần phải mở riêng ứng dụng của phương tiện.",
+      "rank_in_category": 5,
+      "title_vi": "vivo rò rỉ kế hoạch phát triển smartphone sở hữu viên pin khủng 15.000mAh",
+      "summary_vi": "vivo được cho là đang nghiên cứu phát triển một mẫu điện thoại tích hợp viên pin dung lượng lên tới 15.000mAh, gấp ba lần mức pin thông thường trên các mẫu flagship hiện nay.",
       "hot_level": 3,
-      "hot_reason": "Nhiều trang công nghệ lớn cùng đưa tin về tính năng tiện ích mới trên hệ sinh thái Samsung.",
-      "source": "Android Police",
-      "url": "https://www.androidpolice.com/samsung-wallet-ev-car-battery-range/",
-      "source_title": "Samsung Wallet may soon show your car’s battery, range, and odometer",
-      "related_urls": [
-        "https://www.androidauthority.com/samsung-wallet-car-key-vehicle-status-3749320/"
-      ],
-      "signals": {
-        "cats_guess": [
-          "Android"
-        ],
-        "seen_before": [],
-        "outlets": [
-          "Android Authority",
-          "Android Police"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 3.0
-      }
-    },
-    {
-      "rank": 4,
-      "category": "Android",
-      "rank_in_category": 4,
-      "title_vi": "Lộ diện Moto AI Pin với nắp che camera tự động bảo vệ riêng tư",
-      "summary_vi": "Hình ảnh rò rỉ của Moto AI Pin cho thấy thiết bị đeo tích hợp camera 4K sắp ra mắt tại CES 2027. Điểm nổi bật là nắp che camera vật lý có thể tự động đóng mở nhằm đảm bảo quyền riêng tư cho người dùng.",
-      "hot_level": 3,
-      "hot_reason": "Thiết bị phần cứng AI dạng đeo từ thương hiệu lớn trước thềm CES 2027 thu hút nhiều chú ý.",
+      "hot_reason": "Mức dung lượng pin đột biến trên smartphone vivo tạo sự tò mò lớn với người dùng.",
       "source": "Android Authority",
-      "url": "https://www.androidauthority.com/moto-ai-pin-leak-3749394/",
-      "source_title": "Motorola’s Moto AI Pin surfaces in two colors with an automatic lens cover for privacy",
+      "url": "https://www.androidauthority.com/vivo-15000mah-battery-phone-leak-3749587/",
+      "source_title": "vivo could be working on a phone with a massive 15,000mAh battery, 3x that of the Galaxy S26 Ultra",
       "related_urls": [],
       "signals": {
         "cats_guess": [
-          "Android",
-          "AI"
+          "Android"
         ],
         "seen_before": [],
         "outlets": [
@@ -115,43 +138,19 @@
       }
     },
     {
-      "rank": 5,
-      "category": "Android",
-      "rank_in_category": 5,
-      "title_vi": "Samsung phát hành One UI 9 Watch chính thức cho Galaxy Watch6, Watch7 và Watch Ultra",
-      "summary_vi": "Samsung bắt đầu cập nhật phiên bản One UI 9 Watch dựa trên Wear OS 7 ổn định cho các dòng đồng hồ Galaxy Watch6, Galaxy Watch7 và Galaxy Watch Ultra. Bản cập nhật mang lại nhiều cải tiến về hiệu năng và giao diện.",
-      "hot_level": 3,
-      "hot_reason": "Bản cập nhật lớn chính thức cho các dòng smartwatch phổ biến của Samsung.",
-      "source": "GSMArena",
-      "url": "https://www.gsmarena.com/samsung_galaxy_watch6_watch7_watch_ultra_one_ui_9_watch_stable_update-news-76017.php",
-      "source_title": "Samsung Galaxy Watch6, Watch7, and Watch Ultra are receiving stable One UI 9 Watch update",
-      "related_urls": [],
-      "signals": {
-        "cats_guess": [
-          "Android"
-        ],
-        "seen_before": [],
-        "outlets": [
-          "GSMArena"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 0.0
-      }
-    },
-    {
       "rank": 6,
       "category": "Windows",
       "rank_in_category": 1,
-      "title_vi": "Microsoft thay thế mô hình Phi Silica bằng Aion trên Copilot+ PC từ tháng 1",
-      "summary_vi": "Microsoft chuẩn bị thay thế mô hình cục bộ Phi Silica bằng Aion 1.0 Instruct trên các máy tính Copilot+ vào tháng 1. Mô hình mới giảm kích thước từ 3,8 tỷ xuống 2,3 tỷ tham số nhưng mở rộng ngữ cảnh từ 3.500 lên 32.000 token.",
+      "title_vi": "Microsoft đưa loạt mô hình GPT-6.3 Astra và Claude Opus 5.6 lên nền tảng Copilot",
+      "summary_vi": "Microsoft cập nhật nhanh chóng các mô hình tiên tiến nhất từ OpenAI và Anthropic vào Microsoft Foundry, GitHub Copilot cùng Copilot trên Windows. Người dùng Copilot giờ đây có thể lựa chọn trải nghiệm trực tiếp Claude Opus 5.6 và Sonnet 5.6.",
       "hot_level": 4,
-      "hot_reason": "Nâng cấp kỹ thuật quan trọng cho hệ sinh thái máy tính AI Windows Copilot+ PC của Microsoft.",
-      "source": "Windows Central",
-      "url": "https://www.windowscentral.com/artificial-intelligence/microsoft-copilot/microsoft-is-replacing-the-brain-inside-windows-and-copilot-pcs-might-finally-earn-their-sticker",
-      "source_title": "Microsoft replaces Phi Silica with Aion in January, giving Copilot+ a second chance",
-      "related_urls": [],
+      "hot_reason": "Động thái nâng cấp quan trọng bổ sung các mô hình AI đỉnh cao vào hệ sinh thái Windows và Copilot.",
+      "source": "Neowin",
+      "url": "https://www.neowin.net/news/microsoft-brings-gpt-ada-gpt-63-astra-and-claude-opus-56-to-its-ai-platforms/?utm_source=rss",
+      "source_title": "Microsoft brings GPT-Ada, GPT-6.3 Astra, and Claude Opus 5.6 to its AI platforms",
+      "related_urls": [
+        "https://www.neowin.net/news/claude-opus-56-and-sonnet-56-are-now-available-in-microsoft-copilot/?utm_source=rss"
+      ],
       "signals": {
         "cats_guess": [
           "Windows",
@@ -159,33 +158,36 @@
         ],
         "seen_before": [],
         "outlets": [
-          "Windows Central"
+          "Neowin"
         ],
         "techmeme": false,
         "hn_points": 0,
-        "trends": [],
-        "score": 1.0
+        "trends": [
+          "claude ai (VN, ~100 lượt tìm)"
+        ],
+        "score": 3.0
       }
     },
     {
       "rank": 7,
       "category": "Windows",
       "rank_in_category": 2,
-      "title_vi": "Máy tính Windows 11 cần chứng chỉ Secure Boot mới để tiếp tục nhận bản cập nhật",
-      "summary_vi": "Người dùng Windows 11 cần cập nhật chứng chỉ Secure Boot UEFI CA 2023 để tiếp tục tải các bản cập nhật lớn trong tương lai. Nếu thiếu chứng chỉ này, máy tính có nguy cơ bị chặn nâng cấp hệ điều hành.",
+      "title_vi": "Lỗi NVIDIA App trên Windows khiến ổ SSD bị ghi hàng terabyte dữ liệu sau khi chụp ảnh màn hình",
+      "summary_vi": "Một sự cố trong tính năng overlay của NVIDIA App khiến phần mềm liên tục lập chỉ mục lại toàn bộ thư viện ảnh chụp màn hình, ghi một tệp tin 5.3MB tới 30.000 lần. Lỗi này dẫn đến việc Windows ghi nhận gần 7TB dữ liệu bị ghi vào ổ SSD chỉ sau vài tuần sử dụng.",
       "hot_level": 4,
-      "hot_reason": "Thông tin quan trọng liên quan trực tiếp đến khả năng cập nhật hệ thống của người dùng Windows 11.",
-      "source": "PCWorld",
-      "url": "https://www.pcworld.com/article/3318968/all-pcs-lacking-this-certificate-face-the-risk-of-being-blocked-from-upgrading-to-windows-11.html",
-      "source_title": "Your Windows 11 PC needs this Secure Boot certificate to update",
+      "hot_reason": "Sự cố phần mềm nghiêm trọng đe dọa độ bền ổ cứng SSD của hàng triệu người dùng Windows dùng card NVIDIA.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks",
+      "source_title": "Nvidia App reportedly rewrites one 5.3MB file about 30,000 times after a single screenshot — Windows logged nearly 7 terabytes of overlay writes in seven weeks",
       "related_urls": [],
       "signals": {
         "cats_guess": [
-          "Windows"
+          "Windows",
+          "Linh kiện PC"
         ],
         "seen_before": [],
         "outlets": [
-          "PCWorld"
+          "Tom's Hardware"
         ],
         "techmeme": false,
         "hn_points": 0,
@@ -197,22 +199,21 @@
       "rank": 8,
       "category": "Windows",
       "rank_in_category": 3,
-      "title_vi": "Microsoft tối ưu hóa Windows 11 giúp game trên Steam tải nhanh hơn trong bối cảnh giá RAM tăng",
-      "summary_vi": "Microsoft thông báo các bản nâng cấp gaming sắp tới trên Windows 11 sẽ tập trung tối ưu cho phần cứng hiện có nhằm thích ứng với tình trạng giá RAM leo thang. Các tính năng như Advanced Shader Delivery hứa hẹn rút ngắn thời gian tải game Steam vào năm tới.",
-      "hot_level": 4,
-      "hot_reason": "Tác động trực tiếp đến game thủ PC đang đối mặt với chi phí nâng cấp linh kiện đắt đỏ.",
-      "source": "Windows Latest",
-      "url": "https://www.windowslatest.com/2026/12/22/given-where-we-are-with-ram-prices-microsoft-says-windows-11-gaming-upgrades-will-target-your-current-pc-and-steam-games-could-load-faster-next-year/",
-      "source_title": "“Given where we are with RAM prices,” Microsoft says Windows 11 gaming upgrades will target your current PC, and Steam games could load faster next year",
+      "title_vi": "Microsoft tiếp tục kế hoạch loại bỏ phần mềm bên thứ ba khỏi nhân hệ điều hành Windows",
+      "summary_vi": "Nhằm tăng cường độ ổn định và giảm thiểu sự cố sập hệ thống, Microsoft đang đẩy mạnh lộ trình đưa các phần mềm bảo mật ra khỏi nhân Windows kernel và chuyển sang giải pháp thay thế an toàn hơn.",
+      "hot_level": 3,
+      "hot_reason": "Chính sách thay đổi kiến trúc nhân Windows ảnh hưởng sâu rộng tới các hãng phần mềm bảo mật và người dùng.",
+      "source": "TechPowerUp",
+      "url": "https://www.techpowerup.com/356075/microsoft-continues-drive-to-remove-third-party-software-from-windows-kernel",
+      "source_title": "Microsoft Continues Drive To Remove Third-Party Software From Windows Kernel",
       "related_urls": [],
       "signals": {
         "cats_guess": [
-          "Windows",
-          "Linh kiện PC"
+          "Windows"
         ],
         "seen_before": [],
         "outlets": [
-          "Windows Latest"
+          "TechPowerUp"
         ],
         "techmeme": false,
         "hn_points": 0,
@@ -224,18 +225,18 @@
       "rank": 9,
       "category": "Windows",
       "rank_in_category": 4,
-      "title_vi": "Windows 11 yêu cầu tài khoản Microsoft để sử dụng tính năng AI trong Paint và Notepad",
-      "summary_vi": "Sau nhiều thập kỷ hoạt động không cần tài khoản, các công cụ AI mới trên Paint và Notepad của Windows 11 hiện bắt buộc người dùng đăng nhập tài khoản Microsoft. Thậm chí một số tính năng viết lại văn bản trong Notepad còn đòi hỏi gói thuê bao Microsoft 365.",
+      "title_vi": "Microsoft xác nhận sửa lỗi ứng dụng WinUI ngốn nhiều RAM khi thay đổi kích thước cửa sổ trên Windows 11",
+      "summary_vi": "Microsoft thừa nhận các ứng dụng native sử dụng giao diện WinUI trên Windows 11 gặp lỗi tiêu tốn nhiều bộ nhớ RAM khi người dùng co giãn cửa sổ và hiện đang tiến hành phát hành các bản sửa lỗi.",
       "hot_level": 3,
-      "hot_reason": "Thay đổi lớn về chính sách tài khoản trên các ứng dụng mặc định quen thuộc của Windows.",
+      "hot_reason": "Lỗi tiêu thụ tài nguyên phần cứng trực tiếp trên các ứng dụng mặc định của Windows 11 được cộng đồng người dùng theo dõi sát sao.",
       "source": "Windows Latest",
-      "url": "https://www.windowslatest.com/2026/12/22/paint-and-notepad-have-been-account-free-since-windows-1-0-but-windows-11-now-wants-a-microsoft-account-before-you-can-use-their-ai-tools/",
-      "source_title": "Paint and Notepad have been account-free since Windows 1.0, but Windows 11 now wants a Microsoft account before you can use their AI tools",
+      "url": "https://www.windowslatest.com/2026/12/23/microsoft-confirms-winui-bugs-as-windows-11s-native-apps-can-eat-more-ram-when-you-resize-them-and-its-now-fixing-them/",
+      "source_title": "“There’s a lot of bugs,” Microsoft says of WinUI, as Windows 11’s native apps can eat more RAM when you resize them, and it’s now fixing them",
       "related_urls": [],
       "signals": {
         "cats_guess": [
           "Windows",
-          "AI"
+          "Linh kiện PC"
         ],
         "seen_before": [],
         "outlets": [
@@ -251,13 +252,13 @@
       "rank": 10,
       "category": "Windows",
       "rank_in_category": 5,
-      "title_vi": "Microsoft âm thầm sửa lỗi crash trên Windows Defender",
-      "summary_vi": "Microsoft dường như đã khắc phục lỗi khiến Windows Defender bị treo trên các máy tính sử dụng engine phiên bản 1.1.26110.6. Bản vá giúp khôi phục khả năng bảo vệ liên tục cho người dùng mà không cần can thiệp phức tạp.",
+      "title_vi": "Microsoft thử nghiệm biến Windows Search thành công cụ tìm kiếm đa năng tất cả trong một",
+      "summary_vi": "Bản xem trước mới của Windows cho thấy Microsoft đang mở rộng giao diện tìm kiếm Windows Search quen thuộc thành một công cụ đa năng tích hợp sâu nhiều tiện ích.",
       "hot_level": 3,
-      "hot_reason": "Sửa lỗi bảo mật cốt lõi ảnh hưởng đến sự an toàn của hệ thống máy tính Windows.",
-      "source": "PCWorld",
-      "url": "https://www.pcworld.com/article/3318982/windows-10-is-now-more-secure-again-the-reason.html",
-      "source_title": "Windows Defender crash bug may finally be fixed",
+      "hot_reason": "Thay đổi tính năng cốt lõi được hàng triệu người sử dụng mỗi ngày trên hệ điều hành Windows.",
+      "source": "Neowin",
+      "url": "https://www.neowin.net/news/microsoft-seems-to-be-turning-windows-search-into-an-all-in-one-tool/?utm_source=rss",
+      "source_title": "Microsoft seems to be turning Windows Search into an all-in-one tool",
       "related_urls": [],
       "signals": {
         "cats_guess": [
@@ -265,7 +266,7 @@
         ],
         "seen_before": [],
         "outlets": [
-          "PCWorld"
+          "Neowin"
         ],
         "techmeme": false,
         "hn_points": 0,
@@ -277,20 +278,20 @@
       "rank": 11,
       "category": "Linh kiện PC",
       "rank_in_category": 1,
-      "title_vi": "ASUS giới thiệu dải màn hình chơi game ROG OLED mới hỗ trợ tốc độ làm tươi tới 680Hz",
-      "summary_vi": "ASUS công bố 5 mẫu màn hình chơi game ROG OLED thế hệ mới chuẩn bị ra mắt tại CES 2027. Đáng chú ý là mẫu ROG Swift OLED PG32UCDN dùng tấm nền Tandem RGB QD-OLED hỗ trợ 3 chế độ hiển thị linh hoạt từ 4K 360Hz đến Full HD 680Hz.",
+      "title_vi": "TrendForce dự báo bộ nhớ NAND thừa cung nhẹ và giá RAM DRAM sẽ hạ nhiệt trong năm 2027",
+      "summary_vi": "Các quy định siết chặt việc truy cập GPU từ xa cùng việc điều chỉnh kế hoạch chi tiêu của các trung tâm dữ liệu dự kiến sẽ kéo giảm áp lực giá bộ nhớ. TrendForce nhận định nguồn cung DRAM sẽ dần cải thiện và thị trường NAND flash có thể rơi vào tình trạng dư thừa nhẹ.",
       "hot_level": 4,
-      "hot_reason": "Thương hiệu gaming hàng đầu ra mắt công nghệ màn hình OLED đỉnh cao trước thềm CES 2027.",
+      "hot_reason": "Biến động cung cầu và giá RAM, SSD là chủ đề người ráp PC đặc biệt quan tâm sau giai đoạn bão giá.",
       "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/monitors/gaming-monitors/asus-teases-5-new-next-gen-rog-oled-gaming-monitors-ahead-of-ces-tandem-rgb-qd-oled-and-woled-up-to-720-hz-and-1-800-nits-peak-brightness",
-      "source_title": "Asus teases 5 new next-gen ROG OLED gaming monitors ahead of CES",
+      "url": "https://www.tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans",
+      "source_title": "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027",
       "related_urls": [
-        "https://www.techpowerup.com/356036/rog-announces-next-gen-oled-gaming-monitors-for-ces-2027",
-        "https://www.techpowerup.com/356025/asus-shows-first-glimpse-of-new-rog-zephyrus-laptops-for-ces-2027"
+        "https://www.techpowerup.com/356076/report-nand-oversupply-builds-and-dram-prices-ease-in-2027"
       ],
       "signals": {
         "cats_guess": [
-          "Linh kiện PC"
+          "Linh kiện PC",
+          "AI"
         ],
         "seen_before": [],
         "outlets": [
@@ -307,71 +308,13 @@
       "rank": 12,
       "category": "Linh kiện PC",
       "rank_in_category": 2,
-      "title_vi": "Laptop GIGABYTE AORUS bị biến dạng và phồng rộp phím sau khi để chế độ Sleep qua đêm",
-      "summary_vi": "Một người dùng laptop GIGABYTE AORUS 15 XE4 gặp sự cố nóng chảy và phồng rộp cụm phím sau khi gập máy để qua đêm. Hiện tượng này xuất phát từ việc quạt tản nhiệt không quay trong chế độ Modern Standby kết hợp với lỗi ngắt nhiệt khẩn cấp.",
+      "title_vi": "Intel Core Ultra 9 4950K lộ điểm đơn nhân Geekbench vượt trội Core Ultra 9 285K tới 22%",
+      "summary_vi": "Vi xử lý thế hệ mới Intel Core Ultra 9 4950K với cấu hình 28 nhân vừa đạt 3.695 điểm đơn nhân trong bài đo Geekbench 6.7. Mức hiệu năng này cao hơn gần 22% so với Core Ultra 9 285K và vượt khoảng 17% so với AMD Ryzen 9 9950X.",
       "hot_level": 4,
-      "hot_reason": "Sự cố phần cứng nghiêm trọng cảnh báo nguy cơ quá nhiệt ở chế độ Sleep trên laptop gaming.",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/laptops/gigabyte-laptop-owner-wakes-up-to-bubbled-melted-keycaps-after-leaving-laptop-asleep-overnight-fans-stay-off-in-modern-standby-as-pbt-keys-start-melting-at-40-c",
-      "source_title": "Gigabyte laptop owner wakes up to bubbled, melted keycaps after leaving laptop asleep overnight",
-      "related_urls": [
-        "https://wccftech.com/gigabyte-aorus-15-xe4-warped-bubbled-keycaps-sleep-mode/"
-      ],
-      "signals": {
-        "cats_guess": [
-          "Linh kiện PC"
-        ],
-        "seen_before": [],
-        "outlets": [
-          "Tom's Hardware",
-          "Wccftech"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 3.0
-      }
-    },
-    {
-      "rank": 13,
-      "category": "Linh kiện PC",
-      "rank_in_category": 3,
-      "title_vi": "LG ra mắt Gram Pro 2027 với chip Intel Panther Lake và trọng lượng dưới 1kg",
-      "summary_vi": "LG công bố mẫu laptop Gram Pro 2027 trang bị vi xử lý Intel Panther Lake cùng màn hình OLED sắc nét. Máy sử dụng khung vỏ Aerocarbon giúp cắt giảm hơn 200g, đưa trọng lượng tổng thể xuống dưới 1kg.",
-      "hot_level": 4,
-      "hot_reason": "Dòng laptop siêu nhẹ nổi tiếng nâng cấp vi xử lý thế hệ mới với trọng lượng ấn tượng.",
+      "hot_reason": "Điểm hiệu năng rò rỉ của mẫu CPU đầu bảng thế hệ mới từ Intel thu hút sự quan tâm của giới công nghệ.",
       "source": "Wccftech",
-      "url": "https://wccftech.com/lg-2027-gram-pro-packs-panther-lake-and-oled-display-under-1-kg/",
-      "source_title": "LG 2027 Gram Pro Packs Panther Lake And OLED Display Under 1 KG, Cutting The Weight By Nearly 209 Grams Compared To The Predecessor",
-      "related_urls": [
-        "https://www.techpowerup.com/356046/lg-gram-pro-2027-laptop-announced-ahead-of-ces-2027-with-intel-panther-lake-cpus"
-      ],
-      "signals": {
-        "cats_guess": [
-          "Linh kiện PC"
-        ],
-        "seen_before": [],
-        "outlets": [
-          "TechPowerUp",
-          "Wccftech"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 3.0
-      }
-    },
-    {
-      "rank": 14,
-      "category": "Linh kiện PC",
-      "rank_in_category": 4,
-      "title_vi": "Intel Arc B580 tăng tới 136% hiệu năng chơi game sau 2 năm tối ưu driver",
-      "summary_vi": "Thử nghiệm từ ComputerBase cho thấy card đồ họa Intel Arc B580 đạt mức tăng trưởng hiệu năng gaming lên tới 136% so với thời điểm ra mắt vào cuối năm 2024. Kết quả này chứng minh nỗ lực tối ưu driver bền bỉ của Intel dành cho GPU phân khúc phổ thông.",
-      "hot_level": 3,
-      "hot_reason": "Dữ liệu thực tế cho thấy sự tiến bộ vượt bậc của driver đồ họa Intel sau thời gian dài.",
-      "source": "Wccftech",
-      "url": "https://wccftech.com/intel-arc-b580-is-aging-like-fine-wine-with-two-years-of-driver-updates-delivering-up-to-136-higher-gaming-performance/",
-      "source_title": "Intel Arc B580 Is Aging Like Fine Wine, With Two Years Of Driver Updates Delivering Up To 136% Higher Gaming Performance",
+      "url": "https://wccftech.com/intel-core-ultra-9-4950k-leak-strong-single-core-performance-vs-285k-9950x3d/",
+      "source_title": "Intel Core Ultra 9 4950K Scores 3,695 Points in Geekbench 6.7 Single-Core, Nearly 22% Above Core Ultra 9 285K and 17 % Above Ryzen 9 9950X",
       "related_urls": [],
       "signals": {
         "cats_guess": [
@@ -384,6 +327,58 @@
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
+        "score": 0.0
+      }
+    },
+    {
+      "rank": 13,
+      "category": "Linh kiện PC",
+      "rank_in_category": 3,
+      "title_vi": "Bản cập nhật SteamOS mới mang lại khả năng hỗ trợ ổn định cho GPU NVIDIA",
+      "summary_vi": "Bản xem trước SteamOS 3.10.2 của Valve đã mở khóa khả năng hoạt động ổn định cho các card đồ họa NVIDIA mà không cần can thiệp phức tạp. Đây là bước tiến lớn giúp mở rộng hệ điều hành chơi game của Valve lên các hệ thống PC sử dụng card NVIDIA.",
+      "hot_level": 3,
+      "hot_reason": "Hệ điều hành SteamOS hỗ trợ card NVIDIA là bước ngoặt lớn cho người dùng máy tính chơi game.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/software/linux/latest-steamos-preview-makes-nvidia-gpus-workable-at-last-near-stable-support-comes-with-the-caveat-of-an-awkward-installation-process",
+      "source_title": "Latest SteamOS preview makes Nvidia GPUs workable at last",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 14,
+      "category": "Linh kiện PC",
+      "rank_in_category": 4,
+      "title_vi": "Samsung và SK hynix kéo dài thời hạn hợp đồng cung ứng bộ nhớ lên mức kỷ lục 7 năm",
+      "summary_vi": "Hai nhà sản xuất chip nhớ hàng đầu thế giới là Samsung và SK hynix đã quyết định nới rộng thời hạn hợp đồng cam kết dài hạn với khách hàng lên đến 7 năm nhằm bảo đảm chuỗi cung ứng linh kiện ổn định.",
+      "hot_level": 3,
+      "hot_reason": "Chính sách nguồn cung dài hạn từ hai gã khổng lồ chip nhớ tác động mạnh tới thị trường phần cứng toàn cầu.",
+      "source": "TechPowerUp",
+      "url": "https://www.techpowerup.com/356069/samsung-and-sk-hynix-extend-maximum-memory-contract-terms-to-seven-years",
+      "source_title": "Samsung and SK hynix Extend Maximum Memory Contract Terms to Seven Years",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Android"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "TechPowerUp"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
         "score": 1.0
       }
     },
@@ -391,13 +386,13 @@
       "rank": 15,
       "category": "Linh kiện PC",
       "rank_in_category": 5,
-      "title_vi": "Phison đưa mật mã hậu lượng tử vào bộ điều khiển SSD PCIe 5.0 E28 và E37T",
-      "summary_vi": "Phison chính thức sản xuất hàng loạt bộ điều khiển SSD E28 và E37T chuẩn PCIe 5.0 tích hợp mật mã hậu lượng tử đạt tiêu chuẩn NSA. Giải pháp này giúp bảo vệ dữ liệu người dùng trước các mối đe dọa giải mã từ máy tính lượng tử trong tương lai.",
+      "title_vi": "Kioxia phát triển công nghệ tự phục hồi chip nhớ flash ở nhiệt độ 150°C",
+      "summary_vi": "Kioxia hợp tác cùng cơ quan vũ trụ JAXA phát triển firmware cho ổ SSD thương mại có khả năng tận dụng mức nhiệt cao lên tới 150°C để phục hồi các ô nhớ flash bị hao mòn, hướng tới trung tâm dữ liệu ngoài quỹ đạo.",
       "hot_level": 3,
-      "hot_reason": "Bước tiến công nghệ bảo mật lượng tử lần đầu xuất hiện trên bộ điều khiển SSD thương mại.",
+      "hot_reason": "Đột phá kỹ thuật mới giúp tăng tuổi thọ và độ bền cho công nghệ chip nhớ SSD.",
       "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/pc-components/ssds/phison-adds-post-quantum-cryptography-to-its-mainstream-e28-and-e37t-pcie-5-0-ssd-controllers-now-in-mass-production-pcie-6-0-x3-enterprise-controller-gets-it-from-the-start",
-      "source_title": "Phison brings NSA-grade post-quantum cryptography to consumer E28 and E37T PCIe 5.0 SSD controllers",
+      "url": "https://www.tomshardware.com/pc-components/ssds/kioxia-is-teaching-off-the-shelf-ssds-to-self-heal-at-up-to-150-c-in-orbit-japan-backed-project-targets-orbiting-data-centers-and-cosmic-ray-resilience",
+      "source_title": "Kioxia is teaching off-the-shelf SSDs to self-heal at up to 150°C in orbit",
       "related_urls": [],
       "signals": {
         "cats_guess": [
@@ -417,24 +412,29 @@
       "rank": 16,
       "category": "AI",
       "rank_in_category": 1,
-      "title_vi": "Anthropic ra mắt Claude Opus 5.6 biến bản demo GPT-Ada thành game chạy trên trình duyệt",
-      "summary_vi": "Anthropic trình làng mô hình Claude Opus 5.6 với năng lực lập trình đột phá khi tái tạo bản demo của đối thủ GPT-Ada thành tựu game chơi được ngay trên web. Mô hình thể hiện hiệu năng benchmark vượt trội với chi phí vận hành chỉ bằng một phần ba.",
+      "title_vi": "Thiết bị đeo Friend AI bất ngờ tăng giá thuê lên mức 999 USD mỗi tháng",
+      "summary_vi": "Startup Friend thông báo bổ sung tính năng duyệt web và mua sắm cho mặt dây chuyền AI thông minh của mình, đồng thời chuyển đổi mô hình kinh doanh với mức phí thuê dịch vụ lên tới 999 USD/tháng.",
       "hot_level": 5,
-      "hot_reason": "Cuộc đối đầu kịch tính giữa Anthropic và OpenAI nhận được lượng thảo luận bùng nổ trên cộng đồng mạng.",
-      "source": "Wccftech",
-      "url": "https://wccftech.com/why-wait-for-an-invite-anthropics-claude-opus-5-6-turns-openais-gatekept-gpt-ada-demo-into-a-playable-browser-game-while-crushing-benchmarks-at-a-third-of-the-cost/",
-      "source_title": "Why Wait For An Invite? Anthropic’s Claude Opus 5.6 Turns OpenAI’s Gatekept GPT-Ada Demo Into a Playable Browser Game, While Crushing Benchmarks At A Third Of The Cost",
-      "related_urls": [],
+      "hot_reason": "Mức giá thuê thiết bị đeo AI gây sốc khiến truyền thông và cộng đồng mạng quốc tế tranh cãi dữ dội.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "source_title": "Friend’s AI pendant is now $999 per month",
+      "related_urls": [
+        "https://www.neowin.net/news/friends-ai-pendant-now-costs-an-insane-999month-to-use/?utm_source=rss",
+        "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+      ],
       "signals": {
         "cats_guess": [
           "AI"
         ],
         "seen_before": [],
         "outlets": [
-          "Wccftech"
+          "Neowin",
+          "TechCrunch",
+          "The Verge"
         ],
         "techmeme": false,
-        "hn_points": 697,
+        "hn_points": 0,
         "trends": [],
         "score": 5.0
       }
@@ -443,15 +443,15 @@
       "rank": 17,
       "category": "AI",
       "rank_in_category": 2,
-      "title_vi": "Google thừa nhận tính năng tìm kiếm bằng AI khiến lượng truy cập website sụt giảm",
-      "summary_vi": "Google thừa nhận trong một bài viết trên trang Cloud rằng các tính năng tìm kiếm AI đang khiến người dùng ít bấm vào liên kết nguồn của website hơn. Hãng đã nhanh chóng xóa bài viết này sau khi thông tin làm dấy lên lo ngại từ các nhà xuất bản nội dung.",
+      "title_vi": "Lượng truy cập Claude tăng vọt 508%, thu hẹp dần khoảng cách với ChatGPT",
+      "summary_vi": "Dữ liệu lưu lượng truy cập web cho thấy lượng người dùng tìm đến Claude của Anthropic đã tăng trưởng tới 508% trong năm qua, cùng với Google Gemini từng bước thu hẹp vị thế áp đảo của ChatGPT trên thị trường AI.",
       "hot_level": 4,
-      "hot_reason": "Nhiều trang báo công nghệ lớn đồng loạt đưa tin về tác động tiêu cực của AI tìm kiếm tới lượng truy cập web.",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "source_title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "hot_reason": "Sự cạnh tranh thị phần gay gắt giữa ba thế lực AI hàng đầu hiện nay là ChatGPT, Claude và Gemini.",
+      "source": "Android Authority",
+      "url": "https://www.androidauthority.com/chatgpt-gemini-claude-web-traffic-share-3749805/",
+      "source_title": "Gemini and Claude are chipping away at ChatGPT’s lead",
       "related_urls": [
-        "https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/"
+        "https://www.androidpolice.com/chatgpt-gemini-and-claude-turned-my-2027-goals-into-a-real-plan-one-gave-me-something-id-stick-to/"
       ],
       "signals": {
         "cats_guess": [
@@ -459,26 +459,28 @@
         ],
         "seen_before": [],
         "outlets": [
-          "Engadget",
-          "The Verge"
+          "Android Authority",
+          "Android Police"
         ],
         "techmeme": false,
         "hn_points": 0,
-        "trends": [],
-        "score": 3.0
+        "trends": [
+          "claude ai (VN, ~100 lượt tìm)"
+        ],
+        "score": 5.0
       }
     },
     {
       "rank": 18,
       "category": "AI",
       "rank_in_category": 3,
-      "title_vi": "Meta bị kiện vì phát tán 82TB sách lậu qua Anna's Archive để huấn luyện AI",
-      "summary_vi": "Đơn kiện mới cáo buộc Meta đã sử dụng khoảng 2.000 máy chủ AWS để seed 82TB sách vi phạm bản quyền từ kho Anna's Archive trong suốt 21 tháng. Đây được xem là một trong những chiến dịch chia sẻ dữ liệu lậu lớn nhất từng được ghi nhận để phục vụ đào tạo AI.",
+      "title_vi": "Claude Opus 5.6 và Sonnet 5.6 bất ngờ từ chối giải nhiều bài toán sau bản nâng cấp",
+      "summary_vi": "Sau khi Anthropic phát hành hai mô hình Claude Opus 5.6 và Claude Sonnet 5.6, nhiều người dùng ghi nhận hiện tượng kỳ lạ khi hệ thống liên tục từ chối xử lý một lượng lớn câu hỏi tính toán toán học.",
       "hot_level": 4,
-      "hot_reason": "Vụ kiện bản quyền chấn động nhắm vào tập đoàn công nghệ lớn thu hút hàng trăm bình luận trên Hacker News.",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
-      "source_title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known piracy operation in history",
+      "hot_reason": "Lỗi hành vi kỳ lạ của mô hình AI mạnh nhất vừa ra mắt từ Anthropic đang được người dùng bàn tán.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "source_title": "Claude is refusing to do a ton of math now",
       "related_urls": [],
       "signals": {
         "cats_guess": [
@@ -486,56 +488,27 @@
         ],
         "seen_before": [],
         "outlets": [
-          "Tom's Hardware"
+          "The Verge"
         ],
         "techmeme": false,
-        "hn_points": 271,
-        "trends": [],
-        "score": 2.71
+        "hn_points": 0,
+        "trends": [
+          "claude ai (VN, ~100 lượt tìm)"
+        ],
+        "score": 3.0
       }
     },
     {
       "rank": 19,
       "category": "AI",
       "rank_in_category": 4,
-      "title_vi": "Intel nhận cam kết mua chip AI Crescent Island trị giá 22 tỷ USD từ các ông lớn công nghệ Trung Quốc",
-      "summary_vi": "Các tập đoàn đám mây lớn như ByteDance, Alibaba và Tencent đã cam kết đặt mua hơn 2 triệu bộ tăng tốc AI Crescent Island từ Intel với tổng giá trị lên tới 22 tỷ USD. Dù vậy các rào cản kiểm soát xuất khẩu có thể ảnh hưởng đến lộ trình bàn giao.",
+      "title_vi": "Cloudflare ghi nhận số vụ phản hồi tấn công mạng tăng vọt 3.000% do hacker ứng dụng AI",
+      "summary_vi": "Báo cáo của Cloudflare cho biết các cuộc gọi yêu cầu ứng phó tấn công mạng trong tháng 12 đã tăng vọt 3.000%, nguyên nhân chủ yếu đến từ việc tin tặc tận dụng công cụ AI tự động để khai thác lỗ hổng bảo mật với tốc độ cao.",
       "hot_level": 4,
-      "hot_reason": "Thương vụ phần cứng AI khổng lồ của Intel giữa bối cảnh căng thẳng thương mại công nghệ.",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators",
-      "source_title": "Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants",
-      "related_urls": [
-        "https://www.techpowerup.com/356035/chinese-hyperscalers-order-two-million-intel-crescent-island-gpus-worth-usd-20-billion",
-        "https://www.techpowerup.com/356012/intel-secures-usd-2-2-billion-order-for-crescent-island-gpus"
-      ],
-      "signals": {
-        "cats_guess": [
-          "Linh kiện PC",
-          "AI"
-        ],
-        "seen_before": [],
-        "outlets": [
-          "TechPowerUp",
-          "Tom's Hardware"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 3.0
-      }
-    },
-    {
-      "rank": 20,
-      "category": "AI",
-      "rank_in_category": 5,
-      "title_vi": "Google và GM ra mắt trợ lý xe hơi OnStar tích hợp Gemini hỗ trợ chế độ ngoại tuyến",
-      "summary_vi": "Google bắt tay cùng General Motors giới thiệu trợ lý ảo OnStar AI vận hành bởi Gemini trang bị đầu tiên trên mẫu xe 2027 Cadillac LYRIQ. Hệ thống hỗ trợ xử lý tác vụ thông minh ngay cả khi xe mất kết nối mạng Internet.",
-      "hot_level": 3,
-      "hot_reason": "Ứng dụng thực tế của mô hình Google Gemini lên ngành công nghiệp xe hơi với khả năng chạy offline.",
-      "source": "Android Authority",
-      "url": "https://www.androidauthority.com/gm-onstar-ai-assistant-google-gemini-3749444/",
-      "source_title": "Google and GM launch a new Gemini-powered in-car assistant with offline support",
+      "hot_reason": "Cảnh báo an ninh mạng cấp bách về làn sóng tấn công tự động hóa bằng AI quy mô lớn.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source_title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
       "related_urls": [],
       "signals": {
         "cats_guess": [
@@ -543,12 +516,41 @@
         ],
         "seen_before": [],
         "outlets": [
-          "Android Authority"
+          "TechCrunch"
+        ],
+        "techmeme": true,
+        "hn_points": 0,
+        "trends": [],
+        "score": 4.0
+      }
+    },
+    {
+      "rank": 20,
+      "category": "AI",
+      "rank_in_category": 5,
+      "title_vi": "Tesla bắt đầu bàn giao xe tự hành Cybercab không vô lăng đầu tiên cho khách hàng cá nhân",
+      "summary_vi": "Tesla vừa hoàn tất bàn giao chiếc xe tự hành Cybercab không trang bị vô lăng hay bàn đạp đầu tiên cho một khách hàng tại Austin, Texas. Chiếc xe đã tự lái hoàn toàn tới nhà người mua trong bối cảnh các quy định an toàn vẫn đang được xem xét.",
+      "hot_level": 4,
+      "hot_reason": "Cột mốc thực tế đầu tiên của phương tiện thương mại tự lái hoàn toàn không cần vô lăng của Tesla.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+      "source_title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+      "related_urls": [
+        "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+      ],
+      "signals": {
+        "cats_guess": [
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "TechCrunch",
+          "The Verge"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 1.0
+        "score": 3.0
       }
     }
   ]
