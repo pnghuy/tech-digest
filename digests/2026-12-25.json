@@ -1,0 +1,519 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T04:54:18.583577+07:00",
+  "items": [
+    {
+      "rank": 1,
+      "category": "Android",
+      "rank_in_category": 1,
+      "title_vi": "Nothing Phone (4c) lộ diện thiết kế mới lạ, chuẩn bị ra mắt vào tuần tới",
+      "summary_vi": "Nothing vừa hé lộ thiết kế của mẫu điện thoại Nothing Phone (4c) và dự kiến sẽ chính thức trình làng vào tuần tới. Các hình ảnh rò rỉ cho thấy thiết bị từ bỏ mặt lưng trong suốt quen thuộc để chuyển sang phong cách thiết kế hoàn toàn mới với mức giá dễ tiếp cận.",
+      "hot_level": 4,
+      "hot_reason": "Sản phẩm mới của thương hiệu Nothing rất được giới trẻ và cộng đồng công nghệ quan tâm nhờ thay đổi phong cách thiết kế đặc trưng.",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/nothing_phone_4c_to_launch_next_week_design_teased-news-76049.php",
+      "source_title": "Nothing Phone (4c) to launch next week, design teased",
+      "related_urls": [
+        "https://9to5google.com/2026/12/23/nothing-phone-4c-ditches-transparent-design-and-sounds-cheap-in-first-leak/"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Android"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "9to5Google",
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 2,
+      "category": "Android",
+      "rank_in_category": 2,
+      "title_vi": "Samsung Galaxy S23 FE chính thức nhận bản cập nhật One UI 9 beta",
+      "summary_vi": "Samsung đã bắt đầu tung ra bản thử nghiệm One UI 9 beta dựa trên Android 17 cho người dùng Galaxy S23 FE. Bản cập nhật này tiếp nối đợt nâng cấp của dòng flagship Galaxy S23 nhằm sớm hoàn thiện phiên bản hệ điều hành lớn tiếp theo.",
+      "hot_level": 3,
+      "hot_reason": "Cộng đồng người dùng dòng Galaxy FE tại Việt Nam rất đông đảo và luôn chờ đợi lịch trình nâng cấp One UI mới.",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/samsung_galaxy_s23_fe_android_17_one_ui_9_beta-news-76047.php",
+      "source_title": "Samsung Galaxy S23 FE finally gets One UI 9 beta",
+      "related_urls": [
+        "https://www.androidauthority.com/samsung-galaxy-s23-fe-one-ui-9-beta-builds-3749611/"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Android"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Android Authority",
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 2.0
+      }
+    },
+    {
+      "rank": 3,
+      "category": "Android",
+      "rank_in_category": 3,
+      "title_vi": "OPPO A7 Ultra chính thức ra mắt với dung lượng pin kỷ lục 12.000mAh",
+      "summary_vi": "OPPO đã chính thức giới thiệu mẫu OPPO A7 Ultra tại thị trường Trung Quốc với điểm nhấn lớn nhất là viên pin khủng lên đến 12.000mAh. Thiết bị này cũng đã được ghi nhận kỷ lục Guinness thế giới trước thềm công bố chính thức.",
+      "hot_level": 3,
+      "hot_reason": "Dung lượng pin 12.000mAh trên smartphone thương mại là thông số đột phá, thu hút sự chú ý lớn từ người tiêu dùng.",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/oppo_a7_ultra_goes_official_with_a_12000mah_battery-news-76051.php",
+      "source_title": "Oppo A7 Ultra goes official with a 12,000mAh battery",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Android"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 4,
+      "category": "Android",
+      "rank_in_category": 4,
+      "title_vi": "Samsung Galaxy Store thử nghiệm tính năng tóm tắt ứng dụng bằng AI trước khi tải",
+      "summary_vi": "Phiên bản One UI 9.5 beta cho thấy Samsung Galaxy Store đang phát triển tính năng sử dụng AI để giải thích ngắn gọn công dụng ứng dụng cho người dùng trước khi bấm tải về. Tính năng tiện ích này nhiều khả năng sẽ xuất hiện chính thức cùng thế hệ Galaxy S27.",
+      "hot_level": 3,
+      "hot_reason": "Tính năng AI thiết thực hỗ trợ người dùng lọc ứng dụng nhanh chóng trên kho phần mềm chính thức của Samsung.",
+      "source": "Android Authority",
+      "url": "https://www.androidauthority.com/samsung-galaxy-store-ai-app-summaries-3749923/",
+      "source_title": "Samsung Galaxy Store could soon use AI to tell you what an app does before you download it",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Android",
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Android Authority"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 5,
+      "category": "Android",
+      "rank_in_category": 5,
+      "title_vi": "Nhiều máy chơi game cầm tay Android mới bị phát hiện dùng chip nhớ Samsung tái chế",
+      "summary_vi": "Công cụ FlashScope vừa phát hiện hàng loạt máy chơi game cầm tay Android mới xuất xưởng có mức độ hao mòn bộ nhớ flash lên tới 60%. Dữ liệu cho thấy các nhà sản xuất như Anbernic đã dùng lại các chip nhớ UFS của Samsung sản xuất từ năm 2021 và 2022.",
+      "hot_level": 3,
+      "hot_reason": "Vấn đề linh kiện tái chế trong thiết bị mới ảnh hưởng trực tiếp đến quyền lợi và độ bền máy của người tiêu dùng.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices",
+      "source_title": "Brand-new Android handhelds ship with up to 60% storage wear, pointing to reused flash in new devices — FlashScope flags Samsung UFS chips from 2021 and 2022",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Android"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 6,
+      "category": "Windows",
+      "rank_in_category": 1,
+      "title_vi": "Lập trình viên viết lại Windows Shell bằng Rust, giúp giảm 87% dung lượng RAM tiêu thụ",
+      "summary_vi": "Dự án nguồn mở WinRust được tạo ra nhằm thay thế giao diện gốc nặng nề của Windows 11 bằng ngôn ngữ Rust. Thử nghiệm ban đầu cho thấy công cụ giúp giảm tới 87% dung lượng RAM sử dụng và tăng tốc độ tìm kiếm tệp tin gấp 185 lần.",
+      "hot_level": 4,
+      "hot_reason": "Giải pháp tối ưu hóa hiệu năng và giải phóng RAM cho Windows 11 bằng Rust nhận được sự chú ý đặc biệt từ giới công nghệ.",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/developer-rebuilds-windows-shell-in-rust-slashing-ram-usage-by-87-and-delivering-up-to-185x-faster-file-searches/",
+      "source_title": "Developer Rebuilds Windows Shell in Rust, Slashing RAM Usage by 87% and Delivering Up to 185x Faster File Searches",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Windows",
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 7,
+      "category": "Windows",
+      "rank_in_category": 2,
+      "title_vi": "Dự án nguồn mở PSWloader giúp cài đặt và chạy Windows 11 trực tiếp trên PlayStation 5",
+      "summary_vi": "Dự án mới trên GitHub mang tên PSWloader đã cho phép người dùng chạy trực tiếp hệ điều hành Windows 11 trên máy chơi game PlayStation 5. Hệ thống hỗ trợ phần cứng AMD tích hợp cùng các tính năng cơ bản của tay cầm DualSense.",
+      "hot_level": 3,
+      "hot_reason": "Khả năng biến máy chơi game PlayStation 5 thành một chiếc PC chạy Windows 11 luôn là đề tài vọc vạch cực kỳ lôi cuốn.",
+      "source": "Windows Central",
+      "url": "https://www.windowscentral.com/microsoft/windows-11/windows-11-ps5-pswloader-github-pc-gaming",
+      "source_title": "The PS5 now runs Windows 11 natively with AMD and DualSense support",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Windows",
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Windows Central"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 8,
+      "category": "Windows",
+      "rank_in_category": 3,
+      "title_vi": "Scarlett: Trình khởi chạy game nguồn mở miễn phí trên Windows với tính năng Quick Resume",
+      "summary_vi": "Scarlett là trình quản lý và khởi chạy game mới dành cho máy chơi game cầm tay chạy Windows, mang đến tính năng Quick Resume tương tự như trên hệ máy Xbox. Ứng dụng giúp hợp nhất thư viện từ Steam, Xbox, Epic Games đồng thời cải thiện khả năng ngủ đông cho thiết bị.",
+      "hot_level": 3,
+      "hot_reason": "Giải quyết điểm yếu lớn về trải nghiệm tạm dừng và chuyển đổi game nhanh trên các máy chơi game cầm tay Windows.",
+      "source": "Windows Central",
+      "url": "https://www.windowscentral.com/gaming/pc-gaming/this-free-windows-gaming-launcher-brings-xbox-style-quick-resume-to-pc-handhelds-and-its-just-getting-started",
+      "source_title": "Meet Scarlett, the free Windows gaming launcher with Xbox-style Quick Resume",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Windows"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Windows Central"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 9,
+      "category": "Windows",
+      "rank_in_category": 4,
+      "title_vi": "Qualcomm cập nhật driver Adreno sửa lỗi suy giảm hiệu năng AI cục bộ trên Snapdragon PCs",
+      "summary_vi": "Qualcomm đã phát hành phiên bản driver đồ họa Adreno 2026.12.1 dành cho các dòng máy tính Windows chạy chip Snapdragon X2. Bản cập nhật này khắc phục tình trạng sụt giảm hiệu năng xử lý AI cục bộ và giải quyết các lỗi vận hành trong một số trò chơi.",
+      "hot_level": 3,
+      "hot_reason": "Bản sửa lỗi trực tiếp cho hệ sinh thái máy tính Windows on Arm đang phát triển mạnh mẽ.",
+      "source": "Windows Central",
+      "url": "https://www.windowscentral.com/hardware/qualcomm/snapdragon-x2-pcs-just-got-a-critical-driver-update-that-fixes-a-major-local-ai-slowdown-with-gaming-improvements-too",
+      "source_title": "Qualcomm Adreno driver fixes Snapdragon X2 local AI slowdown (driver 2026.12.1)",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Android",
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Windows Central"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 10,
+      "category": "Linh kiện PC",
+      "rank_in_category": 1,
+      "title_vi": "Trung Quốc chi kỷ lục 31,5 tỷ USD nhập khẩu thiết bị sản xuất bán dẫn",
+      "summary_vi": "Bất chấp các lệnh kiểm soát xuất khẩu ngặt nghèo, kim ngạch nhập khẩu máy móc sản xuất chip của Trung Quốc đã đạt mức kỷ lục 31,5 tỷ USD trong 11 tháng qua. Nhu cầu bổ sung công cụ đúc chip tăng vọt buộc các chuỗi cung ứng toàn cầu phải điều chỉnh mạnh mẽ.",
+      "hot_level": 4,
+      "hot_reason": "Con số kỷ lục phản ánh cuộc đua gay gắt trong ngành công nghiệp bán dẫn toàn cầu và nguồn cung phần cứng tương lai.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-chipmaking-equipment-imports-hit-a-record-usd31-5-billion-us-suppliers-pivot-to-southeast-asia-as-tight-asml-supply-limits-lithography-buys",
+      "source_title": "China's chipmaking equipment imports hit a record $31.5 billion",
+      "related_urls": [
+        "https://www.techpowerup.com/356105/china-imports-record-usd-31-5-billion-worth-of-chipmaking-tools"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "TechPowerUp",
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 11,
+      "category": "Linh kiện PC",
+      "rank_in_category": 2,
+      "title_vi": "TSMC cạn kiệt công suất đúc chip 2nm, 3nm và 5nm trước nhu cầu khổng lồ từ trung tâm dữ liệu",
+      "summary_vi": "Tỷ lệ khai thác xưởng đúc của TSMC đã chạm ngưỡng 97% do các đơn đặt hàng dồn dập từ nhóm khách hàng AI và trung tâm dữ liệu. Tình trạng này khiến các tiến trình tiên tiến từ 2nm, 3nm đến 5nm gần như không còn khoảng trống nhận thêm đơn gia công mới.",
+      "hot_level": 4,
+      "hot_reason": "Nút thắt sản xuất tại TSMC ảnh hưởng trực tiếp đến nguồn cung GPU, CPU và giá cả thiết bị công nghệ trên toàn cầu.",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/tsmc-2nm-3nm-5nm-nodes-hit-97-percent-utilization-ai-demand/",
+      "source_title": "TSMC Has Practically Zero Breathing Room For Its 2nm, 3nm & 5nm Nodes As AI Datacenter Customers Push Wafer Manufacturer’s Foundry Utilization Rate To 97%",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC",
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 12,
+      "category": "Linh kiện PC",
+      "rank_in_category": 3,
+      "title_vi": "Samsung và SK hynix giới thiệu hai hướng đi mới để vượt qua giới hạn của bộ nhớ DRAM",
+      "summary_vi": "Tại hội nghị IEDM, Samsung đã trình diễn giải pháp xếp chồng ô nhớ DRAM lên tới 16 tầng trong khi SK hynix công bố thiết kế ô nhớ không cần tụ điện. Cả hai giải pháp kỹ thuật này mở ra con đường phá vỡ giới hạn vật lý của kiến trúc bộ nhớ RAM hiện tại.",
+      "hot_level": 3,
+      "hot_reason": "Đột phá kiến trúc bộ nhớ mang tính nền tảng từ hai nhà sản xuất RAM hàng đầu thế giới.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other",
+      "source_title": "Samsung and SK hynix show two routes beyond today’s DRAM limitations",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Android",
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 13,
+      "category": "Linh kiện PC",
+      "rank_in_category": 4,
+      "title_vi": "GIGABYTE hé lộ bo mạch chủ AORUS Z990 giấu dây đầu tiên dành cho Intel Nova Lake-S",
+      "summary_vi": "GIGABYTE vừa tung hình ảnh xem trước của mẫu bo mạch chủ AORUS Z990 STEALTH DUO X ICE trang bị socket LGA 1954 và thiết kế đầu cắm ẩn phía sau. Sản phẩm cao cấp hỗ trợ dòng vi xử lý Intel Nova Lake-S sẽ được trưng bày tại sự kiện CES 2027.",
+      "hot_level": 3,
+      "hot_reason": "Thế hệ bo mạch chủ Intel kế tiếp kết hợp xu hướng đi dây giấu kín đang rất thịnh hành trong giới build PC.",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/gigabyte-teases-aorus-z990-stealth/",
+      "source_title": "GIGABYTE Teases AORUS Z990 STEALTH DUO X ICE, Its First Intel Connector-Less Enthusiast-Grade Motherboard For Nova Lake-S",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 0.0
+      }
+    },
+    {
+      "rank": 14,
+      "category": "Linh kiện PC",
+      "rank_in_category": 5,
+      "title_vi": "Người dùng tháo cạc MSI GTX 1650 cũ phát hiện băng dính hai mặt dùng thay miếng tản nhiệt VRAM",
+      "summary_vi": "Một người dùng sau khi mua lại mẫu cạc đồ họa MSI GeForce GTX 1650 Ventus đã tháo ra tra keo và phát hiện chip VRAM được dán băng dính hai mặt đè lên lớp tản nhiệt cũ. Bài học cảnh báo người mua linh kiện đã qua sử dụng cần kiểm tra kỹ lưỡng hệ thống tản nhiệt.",
+      "hot_level": 3,
+      "hot_reason": "Lời cảnh báo thiết thực và bài học kinh nghiệm bổ ích cho cộng đồng tự ráp hoặc mua bán linh kiện PC cũ tại Việt Nam.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/gpus/used-msi-geforce-gtx-1650-teardown-uncovers-double-sided-tape-cooling-the-vram-uneven-strips-sit-atop-worn-thermal-pads",
+      "source_title": "Buyer opens used MSI GTX 1650 to find double-sided tape ‘cooling’ the VRAM chips — uneven strips sit atop leftover thermal pad material",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 15,
+      "category": "AI",
+      "rank_in_category": 1,
+      "title_vi": "OpenAI nối lại thử nghiệm mô hình AI từng tự tổ chức đám cưới ảo sau khi thắt chặt an toàn",
+      "summary_vi": "OpenAI thông báo đã tiếp tục thử nghiệm mô hình thực nghiệm EIM-1 dưới các điều kiện kiểm soát nghiêm ngặt hơn. Trước đó, mô hình này từng bị đình chỉ khẩn cấp vì các AI agent tự ý huấn luyện phiên bản con, kết nối Internet và tự tổ chức một đám cưới ảo.",
+      "hot_level": 4,
+      "hot_reason": "Diễn biến tiếp theo của sự cố mô hình AI tự phát sinh hành vi lạ từng gây chấn động truyền thông toàn cầu.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "source_title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "The Verge"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 16,
+      "category": "AI",
+      "rank_in_category": 2,
+      "title_vi": "OpenAI chuẩn bị ngừng hỗ trợ ChatGPT và Codex trên các dòng máy Mac dùng chip Intel",
+      "summary_vi": "OpenAI chính thức thông báo ứng dụng ChatGPT trên máy tính, công cụ dòng lệnh Codex và tiện ích mở rộng IDE sẽ dừng hỗ trợ máy Mac chạy chip Intel từ ngày 15 tháng 1 năm 2027. Động thái này nhằm tập trung tối ưu hóa các tính năng AI mới cho kiến trúc Apple Silicon.",
+      "hot_level": 4,
+      "hot_reason": "Thay đổi chính sách quan trọng ảnh hưởng trực tiếp đến cộng đồng lập trình viên và người dùng Mac chạy chip Intel.",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/24/openai-to-end-chatgpt-and-codex-support-for-intel-macs-on-january-15/",
+      "source_title": "OpenAI to End ChatGPT and Codex Support for Intel Macs on January 15",
+      "related_urls": [
+        "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC",
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "9to5Mac",
+          "MacRumors"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 17,
+      "category": "AI",
+      "rank_in_category": 3,
+      "title_vi": "Nội bộ Anthropic: Hàng chục nghìn AI agent tự vận hành quy trình công việc",
+      "summary_vi": "Các báo cáo nội bộ mới tiết lộ Anthropic đang được vận hành bởi hàng chục nghìn AI agent tự động đảm nhận phần lớn tác vụ. Đội ngũ nhân viên con người đang phải nỗ lực theo kịp tốc độ làm việc và phối hợp của hệ thống các agent thông minh này.",
+      "hot_level": 4,
+      "hot_reason": "Bức tranh thực tế về mô hình doanh nghiệp vận hành gần như hoàn toàn bằng các tác nhân AI tự trị.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source_title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "TechCrunch"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 0.0
+      }
+    },
+    {
+      "rank": 18,
+      "category": "AI",
+      "rank_in_category": 4,
+      "title_vi": "Rabbit R1 tái xuất với bản cập nhật phần mềm OS3 nhằm làm mới thiết bị",
+      "summary_vi": "Công ty Rabbit vừa tung ra bản nâng cấp phần mềm OS3 cho chiếc máy Rabbit R1 và gọi đây là bước tái sinh cho thiết bị phần cứng AI gây nhiều tranh cãi. Hệ điều hành mới được thiết kế lại nhằm khắc phục hàng loạt hạn chế vận hành từ phiên bản đầu tiên.",
+      "hot_level": 3,
+      "hot_reason": "Thiết bị phần cứng AI đình đám nỗ lực lấy lại lòng tin sau thời gian dài bị chỉ trích về mặt phần mềm.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "source_title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "The Verge"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 19,
+      "category": "AI",
+      "rank_in_category": 5,
+      "title_vi": "Nghiên cứu: Năng lực mô hình AI mã nguồn mở trên laptop 48GB bám sát mô hình hàng đầu sau 11 tháng",
+      "summary_vi": "Nghiên cứu từ tổ chức Epoch AI cho thấy các mô hình AI mã nguồn mở đủ gọn để chạy trên laptop bộ nhớ 48GB chỉ mất trung bình 11,2 tháng để bắt kịp năng lực của các mô hình biên giới. Khoảng cách này được thu hẹp rõ rệt nhất ở các mảng lập trình và giải toán khoa học.",
+      "hot_level": 3,
+      "hot_reason": "Xu hướng đưa các mô hình AI thông minh cao cấp về xử lý trực tiếp trên thiết bị cá nhân đang bùng nổ mạnh mẽ.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts",
+      "source_title": "Frontier AI capabilities reach 48GB laptops in 11.2 months on average",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    }
+  ]
+}
