@@ -1,0 +1,544 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T04:54:12.827528+07:00",
+  "items": [
+    {
+      "rank": 1,
+      "category": "Android",
+      "rank_in_category": 1,
+      "title_vi": "Các ứng dụng hữu ích được kỳ vọng sớm hỗ trợ nền tảng Android Auto",
+      "summary_vi": "Nhiều danh mục ứng dụng đang hoạt động tốt trên Android Auto, nhưng người dùng tiếp tục mong đợi sự xuất hiện của các ứng dụng mới để tiện theo dõi thông tin khi lái xe. Một số ứng dụng ngoại tuyến cũng đã chứng minh độ hữu dụng cao trong các chuyến đi bị mất sóng mạng.",
+      "hot_level": 4,
+      "hot_reason": "Android Auto có lượng người dùng xe hơi rất lớn tại Việt Nam quan tâm đến khả năng hỗ trợ ứng dụng",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2354311/apps-we-want-on-android-auto/",
+      "source_title": "6 apps we wish we could use with Android Auto",
+      "related_urls": [
+        "https://www.androidpolice.com/android-auto-offline-apps-road-trip/"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Android"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Android Police",
+          "Engadget"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 2,
+      "category": "Android",
+      "rank_in_category": 2,
+      "title_vi": "Samsung Galaxy A58 đạt thêm chứng nhận quan trọng trước thềm ra mắt",
+      "summary_vi": "Mẫu điện thoại tầm trung Galaxy A58 vừa nhận thêm chứng nhận từ cơ quan quản lý viễn thông, báo hiệu quá trình phát triển đang đi vào giai đoạn hoàn tất. Thiết bị dự kiến sẽ được Samsung trình làng vào khoảng tháng 3 theo chu kỳ hàng năm.",
+      "hot_level": 4,
+      "hot_reason": "Dòng Galaxy A là phân khúc smartphone bán chạy hàng đầu của Samsung tại thị trường Việt Nam",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/samsung_galaxy_a58_miit_certification-news-76072.php",
+      "source_title": "Samsung Galaxy A58 bags one more certification",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Android"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 3,
+      "category": "Android",
+      "rank_in_category": 3,
+      "title_vi": "HONOR Magic V7 lộ thiết kế cụm camera trên mẫu màn hình gập bản rộng đầu tiên",
+      "summary_vi": "Mẫu smartphone màn hình gập dạng ngang rộng đầu tiên của HONOR mang tên Magic V7 dự kiến ra mắt vào tháng 3/2027. Thông tin rò rỉ cho thấy máy có thể sở hữu cụm đảo camera mang phong cách thiết kế quen thuộc.",
+      "hot_level": 3,
+      "hot_reason": "Thiết bị màn hình gập thế hệ mới của HONOR nhận được nhiều chú ý từ cộng đồng yêu thích smartphone gập",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/honors_first_wide_foldable_may_borrow_a_familiar_camera_island_design-news-76064.php",
+      "source_title": "Honor's first wide foldable may borrow a familiar camera island design",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Android"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 4,
+      "category": "Android",
+      "rank_in_category": 4,
+      "title_vi": "Giải pháp đưa ứng dụng YouTube lên nhiều dòng xe chạy Android Auto",
+      "summary_vi": "Phương pháp mới giúp kích hoạt ứng dụng YouTube trên Android Auto để tài xế có thể xem video trực tiếp từ màn hình xe khi đỗ. Dù tính năng giải trí này ban đầu chỉ hỗ trợ hạn chế, giải pháp mới giúp mở rộng cho nhiều dòng xe hơn.",
+      "hot_level": 3,
+      "hot_reason": "Nhu cầu mở khóa tính năng xem video YouTube trên xe hơi qua Android Auto được rất nhiều chủ xe tìm kiếm",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/25/android-auto-youtube-app-workaround/",
+      "source_title": "Android Auto workaround brings the YouTube app to more cars [Gallery]",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Android"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "9to5Google"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 0.0
+      }
+    },
+    {
+      "rank": 5,
+      "category": "Android",
+      "rank_in_category": 5,
+      "title_vi": "GameNative hỗ trợ chống gian lận và nâng cấp độ phân giải cho game Windows trên Android",
+      "summary_vi": "Bản phát hành sớm của GameNative bổ sung hỗ trợ thử nghiệm EasyAntiCheat và BattlEye cho các tựa game tối ưu Steam Deck chạy trên Android. Công cụ này cũng tích hợp thêm các công nghệ nâng cấp hình ảnh FSR và XeSS.",
+      "hot_level": 3,
+      "hot_reason": "Giải pháp chơi game Windows trên thiết bị Android đang là trào lưu kỹ thuật thu hút đông đảo game thủ di động",
+      "source": "Windows Central",
+      "url": "https://www.windowscentral.com/hardware/handheld-gaming-pc/windows-games-on-android-just-got-anti-cheat-support",
+      "source_title": "GameNative adds anti-cheat support and upscaling for Windows games on Android",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Android",
+          "Windows"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Windows Central"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 0.0
+      }
+    },
+    {
+      "rank": 6,
+      "category": "Windows",
+      "rank_in_category": 1,
+      "title_vi": "Microsoft đưa mã nguồn do AI lập trình lên hàng trăm triệu máy tính Windows 11",
+      "summary_vi": "Microsoft xác nhận các tác tử AI đang tham gia xây dựng dịch vụ OneDrive và SharePoint. Thậm chí phần mềm mặc định như ứng dụng Gallery trên Windows 11 cũng đã mang mã nguồn do AI lập trình tới hàng trăm triệu PC mà người dùng không cần trả phí.",
+      "hot_level": 4,
+      "hot_reason": "Chính sách và cách Microsoft dùng AI can thiệp trực tiếp vào mã nguồn hệ điều hành Windows 11 gây chú ý lớn",
+      "source": "Windows Latest",
+      "url": "https://www.windowslatest.com/2026/12/27/microsoft-says-ai-coded-software-is-already-on-hundreds-of-millions-of-windows-11-pcs-by-default-and-ai-agents-now-help-build-onedrive-and-sharepoint/",
+      "source_title": "Microsoft says AI-coded software is already on hundreds of millions of Windows 11 PCs by default, and AI agents now help build OneDrive and SharePoint",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Windows",
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Windows Latest"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 7,
+      "category": "Windows",
+      "rank_in_category": 2,
+      "title_vi": "Ứng dụng Win32 truyền thống hiển thị nội dung tối ưu hơn giao diện WinUI trên Windows 11",
+      "summary_vi": "So sánh thực tế cho thấy Registry Editor cũ dạng Win32 hiển thị được 29 dòng danh mục cây thư mục, trong khi giao diện mẫu WinUI hiện đại chỉ hiển thị được 14 dòng. Dù Microsoft đã thử nghiệm thu nhỏ kích thước viền, thiết kế WinUI vẫn chiếm nhiều diện tích hiển thị hơn công cụ cũ.",
+      "hot_level": 3,
+      "hot_reason": "Độc giả công nghệ rất quan tâm đến trải nghiệm giao diện người dùng và độ tiện dụng thực tế trên Windows 11",
+      "source": "Windows Latest",
+      "url": "https://www.windowslatest.com/2026/12/26/old-win32-still-beats-winui-in-one-big-way-as-microsoft-confirms-windows-11s-legacy-tools-fit-more-on-screen-than-its-modern-apps/",
+      "source_title": "Old Win32 still beats WinUI in one big way, as Microsoft confirms Windows 11’s legacy tools fit more on screen than its modern apps",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Windows"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Windows Latest"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 8,
+      "category": "Windows",
+      "rank_in_category": 3,
+      "title_vi": "Bản mod NTDEV mang tính năng hiển thị nhật ký khởi động chi tiết kiểu Linux lên Windows 11",
+      "summary_vi": "Công cụ sửa đổi mới từ nhà phát triển NTDEV thay thế logo khởi động mặc định của Windows 11 bằng màn hình ghi nhật ký chi tiết theo thời gian thực. Phần mềm này cho phép người dùng theo dõi toàn bộ tiến trình hệ thống từ lúc bấm nút nguồn đến khi vào màn hình desktop.",
+      "hot_level": 3,
+      "hot_reason": "Bản mod từ lập trình viên NTDEV nổi tiếng luôn được giới đam mê hệ điều hành Windows đón nhận",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/software/windows/windows-11-gets-linux-inspired-verbose-boot-and-shutdown-logging-via-new-ntdev-mod-tool-replaces-startup-logo-with-deeper-real-time-diagnostics-than-stock-windows",
+      "source_title": "Windows 11 gets Linux-inspired verbose boot and shutdown logging via new NTDEV mod",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Windows"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 9,
+      "category": "Windows",
+      "rank_in_category": 4,
+      "title_vi": "Ứng dụng chỉnh đèn RGB cho Windows 11 do AI viết gặp lỗi không thể tắt đèn",
+      "summary_vi": "Một phần mềm điều khiển đèn RGB viết bằng phương pháp giao phó hoàn toàn cho AI trên Windows 11 đã gặp lỗi từ chối tắt nguồn hệ thống đèn. Sự việc chứng minh lập trình phụ thuộc AI vẫn cần sự can thiệp và kiểm duyệt kỹ lưỡng từ con người.",
+      "hot_level": 3,
+      "hot_reason": "Chủ đề lỗi lập trình phần mềm thực tế bằng AI trên Windows 11 phản ánh đúng vấn đề người dùng đang theo dõi",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/ai-written-windows-11-rgb-app-vibe-coding-bugs/",
+      "source_title": "AI-Written Windows 11 RGB App Refused To Power Off The Lights, Proving That Vibe-Coding Still Needs A Ton Of Human Intervention And Debugging To Take Off",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Windows",
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 10,
+      "category": "Windows",
+      "rank_in_category": 5,
+      "title_vi": "Cựu cố vấn của Satya Nadella cho rằng việc bám lấy WinUI đang kìm hãm Windows",
+      "summary_vi": "Cựu cố vấn của CEO Microsoft nhận định bộ khung WinUI được tạo ra cho kỷ nguyên cũ trước AI và chứa nhiều lỗi khiến hệ điều hành chậm chạp. Thử nghiệm dự án viết lại giao diện cho thấy thời gian mở thư mục giảm mạnh so với ứng dụng mặc định trên Windows 11.",
+      "hot_level": 3,
+      "hot_reason": "Ý kiến từ nhân sự cấp cao về các vấn đề nội bộ và hiệu năng của bộ khung phần mềm Windows nhận được sự quan tâm lớn",
+      "source": "Windows Latest",
+      "url": "https://www.windowslatest.com/2026/12/26/the-obsession-for-winui-holds-windows-back-satya-nadellas-ex-adviser-says-microsofts-native-app-framework-was-made-for-a-pre-ai-world/",
+      "source_title": "“The obsession for WinUI holds Windows back”: Satya Nadella’s ex-adviser says Microsoft’s native app framework was made for a “pre-AI world”",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Windows",
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Windows Latest"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 0.0
+      }
+    },
+    {
+      "rank": 11,
+      "category": "Linh kiện PC",
+      "rank_in_category": 1,
+      "title_vi": "Thermalright ra mắt giá đỡ chống xệ card đồ họa tích hợp màn hình LCD 4,58 inch",
+      "summary_vi": "Thermalright giới thiệu phụ kiện giá đỡ chống cong vênh card đồ họa với mức giá 60 USD đi kèm màn hình LCD kích thước 4,58 inch. Màn hình này cho phép tùy biến hiển thị ảnh GIF cùng các thông số phần cứng hệ thống theo thời gian thực.",
+      "hot_level": 4,
+      "hot_reason": "Thermalright là thương hiệu tản nhiệt và phụ kiện PC cực kỳ quen thuộc với dân lắp máy tại Việt Nam",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
+      "source_title": "Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory shows system stats and GIFs while propping up your graphics card",
+      "related_urls": [
+        "https://www.techpowerup.com/356124/thermalright-put-a-screen-on-a-gpu-anti-sag-bracket-because-why-not"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "TechPowerUp",
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 12,
+      "category": "Linh kiện PC",
+      "rank_in_category": 2,
+      "title_vi": "Moore Threads hé lộ GPU chơi game mới với bộ nhớ VRAM lên tới 64GB",
+      "summary_vi": "Hãng sản xuất GPU Trung Quốc Moore Threads thông báo sẽ trình làng card đồ họa chơi game mới tại hội nghị MUSA Developer Conference. Mẫu GPU này được giới thiệu là có hiệu năng dò tia tăng 50 lần cùng dung lượng VRAM khủng lên tới 64GB.",
+      "hot_level": 4,
+      "hot_reason": "Card đồ họa chơi game trang bị tới 64GB VRAM là cấu hình hiếm thấy thu hút sự tò mò của cộng đồng phần cứng",
+      "source": "TechPowerUp",
+      "url": "https://www.techpowerup.com/356135/moore-threads-teases-new-gaming-gpu-with-50x-ray-tracing-performance-and-64-gb-vram",
+      "source_title": "Moore Threads Teases New Gaming GPU with 50x Ray Tracing Performance and 64 GB VRAM",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "TechPowerUp"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 13,
+      "category": "Linh kiện PC",
+      "rank_in_category": 3,
+      "title_vi": "Lỗi phần mềm khiến SSD Samsung 980 PRO tụt độ bền về 0% dù mới ghi 129TB",
+      "summary_vi": "Một người dùng phản ánh chiếc SSD Samsung 980 PRO dung lượng 1TB bị báo tụt độ bền về mức 0% chỉ sau khi ghi 129TB dữ liệu, thấp hơn nhiều so với chỉ số tiêu chuẩn. Nguyên nhân sự cố được xác định bắt nguồn từ phiên bản firmware cũ bị lỗi chưa được cập nhật.",
+      "hot_level": 4,
+      "hot_reason": "Samsung 980 PRO là mẫu SSD rất phổ biến ở thị trường Việt Nam và thông tin lỗi firmware ảnh hưởng trực tiếp người dùng",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/samsung-980-pro-1tb-0-percent-health-129tb-buggy-firmware/",
+      "source_title": "Samsung 980 PRO’s SSD Health Dropped To 0% After Just 129TB Writes, Despite 1TB Capacity Rated For 4x The Endurance; All Signs Point To Older, Buggy Firmware",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Android",
+          "Windows",
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 0.0
+      }
+    },
+    {
+      "rank": 14,
+      "category": "Linh kiện PC",
+      "rank_in_category": 4,
+      "title_vi": "Kỹ sư Intel và Meta hợp tác tối ưu hiệu năng cho các dòng CPU AMD cũ trên Linux",
+      "summary_vi": "Các kỹ sư từ Meta và Intel đã cùng thực hiện bản vá trên nhân Linux để cải thiện tốc độ xử lý cho các bộ vi xử lý AMD đời cũ. Bản cập nhật giúp tối ưu hóa cách xử lý tài nguyên hệ thống và mang lại mức tăng tốc nhẹ cho phần cứng.",
+      "hot_level": 3,
+      "hot_reason": "Sự kết hợp bất ngờ giữa Intel và Meta để tăng hiệu năng cho vi xử lý AMD tạo nên câu chuyện công nghệ thú vị",
+      "source": "TechPowerUp",
+      "url": "https://www.techpowerup.com/356123/intel-and-meta-engineers-speed-up-older-amd-cpus-on-linux",
+      "source_title": "Intel and Meta Engineers Speed Up Older AMD CPUs on Linux",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "TechPowerUp"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 0.0
+      }
+    },
+    {
+      "rank": 15,
+      "category": "Linh kiện PC",
+      "rank_in_category": 5,
+      "title_vi": "Modder độ tản nhiệt nước tùy biến cho Razer Blade 18 giúp giảm 30 độ C nhiệt độ GPU",
+      "summary_vi": "Một người dùng đã tháo thanh đèn trang trí trên laptop Razer Blade 18 để thay bằng hệ thống vòng tản nhiệt nước đặt riêng. Tinh chỉnh tản nhiệt thủ công này giúp nhiệt độ card đồ họa giảm tới 30 độ C khi vận hành các tác vụ nặng.",
+      "hot_level": 3,
+      "hot_reason": "Mẹo độ tản nhiệt nước cho laptop gaming cao cấp luôn là đề tài kỹ thuật hấp dẫn người dùng máy tính",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/razer-blade-18-cooling-mod-custom-waterloop-drops-gpu-temps-30c/",
+      "source_title": "Razer Blade 18 Cooling Mod Removes The Lightbar And Replaced With A Custom Waterloop That The Owner Sourced From China; GPU Temperatures Dropped 30°C",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 0.0
+      }
+    },
+    {
+      "rank": 16,
+      "category": "AI",
+      "rank_in_category": 1,
+      "title_vi": "GeForce RTX 3090 chạy mô hình AI Qwen4 35B vượt tốc độ 300 token mỗi giây không cần CUDA",
+      "summary_vi": "Nhà phát triển Alexey Fateev đã tối ưu card đồ họa NVIDIA GeForce RTX 3090 để chạy mô hình AI mã nguồn mở Qwen4 35B của Alibaba đạt hơn 300 token mỗi giây. Giải pháp này hoạt động độc lập mà không cần môi trường Windows, Linux hay thư viện CUDA, nhanh gấp 2,6 lần llama.cpp.",
+      "hot_level": 4,
+      "hot_reason": "Chạy mô hình ngôn ngữ lớn tốc độ cực cao trên phần cứng phổ thông mà không cần CUDA là bước đột phá kỹ thuật",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/nvidias-rtx-3090-runs-alibabas-qwen4-35b-ai-at-over-300-tokens-per-second-without-windows-linux-or-cuda-2-6x-faster-than-llama-cpp/",
+      "source_title": "NVIDIA’s RTX 3090 Runs Alibaba’s Qwen4 35B AI at Over 300 Tokens per Second Without Windows, Linux, or CUDA, 2.6x Faster Than llama.cpp",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Windows",
+          "Linh kiện PC",
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 17,
+      "category": "AI",
+      "rank_in_category": 2,
+      "title_vi": "Mô hình suy luận AI 26,4 tỷ tham số được nén xuống chỉ 4,8GB chạy mượt trên MacBook Air",
+      "summary_vi": "Startup Fermion Research giới thiệu mô hình Neutrino-2 được nén từ mô hình Inkling 2 Mini dung lượng gốc xuống còn 4,8GB. Nhờ đó, mô hình suy luận 26,4 tỷ tham số có thể chạy trực tiếp trên MacBook Air 16GB RAM hoặc GPU NVIDIA 8GB với tốc độ lên đến 102 token mỗi giây.",
+      "hot_level": 4,
+      "hot_reason": "Khả năng chạy mô hình suy luận kích thước lớn ngay trên thiết bị phổ thông đang là xu hướng AI cục bộ rất hot",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
+      "source_title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC",
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 18,
+      "category": "AI",
+      "rank_in_category": 3,
+      "title_vi": "NPU trên vi xử lý Snapdragon giúp giảm tải CPU từ 100% xuống 21% khi xử lý AI cục bộ",
+      "summary_vi": "Thử nghiệm cho thấy bộ xử lý thần kinh NPU đóng vai trò quyết định khi chạy các mô hình AI cục bộ trên chip Snapdragon. Dù CPU và GPU duy trì tốc độ sinh token, việc chuyển tải sang NPU giúp mức sử dụng CPU giảm mạnh từ 100% xuống chỉ còn 21%.",
+      "hot_level": 3,
+      "hot_reason": "Hiệu quả thực tế của NPU trên chip di động thế hệ mới là chủ đề người yêu công nghệ theo dõi sát sao",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/snapdragon-npu-reduces-cpu-usage-local-ai/",
+      "source_title": "NPUs Prove To Be Crucial Additions When Paired With Snapdragon SoCs And Running Local AI Models; CPU Usage Reduced From 100% To 21% While Maintaining Token Speeds",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Android",
+          "Linh kiện PC",
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 19,
+      "category": "AI",
+      "rank_in_category": 4,
+      "title_vi": "Sử dụng Claude AI để tự tạo widget tùy biến riêng cho điện thoại Android",
+      "summary_vi": "Nhờ khả năng viết mã nhanh từ mô tả ngôn ngữ tự nhiên của Claude, người dùng có thể tự dựng các tiện ích widget màn hình chính cho Android theo đúng nhu cầu cá nhân. Phương pháp này giúp khắc phục những hạn chế mà các ứng dụng gốc chưa hỗ trợ.",
+      "hot_level": 3,
+      "hot_reason": "Ứng dụng thực tế của mô hình AI Claude vào cá nhân hóa giao diện điện thoại thu hút nhiều bạn đọc Tinhte",
+      "source": "Android Police",
+      "url": "https://www.androidpolice.com/how-to-build-custom-android-widgets-using-claude/",
+      "source_title": "Claude can build custom Android widgets with a sentence; here's how I use it",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Android",
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Android Police"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 20,
+      "category": "AI",
+      "rank_in_category": 5,
+      "title_vi": "Google Search tích hợp công cụ AI chỉnh sửa ảnh trực tiếp cạnh tranh với Gemini",
+      "summary_vi": "Google đã tích hợp tính năng chỉnh sửa ảnh bằng AI trực tiếp vào công cụ tìm kiếm Google Search. Thử nghiệm cho thấy kết quả xử lý cùng một câu lệnh tạo ra phong cách và chi tiết khác biệt đáng kể so với ứng dụng Google Photos và Gemini.",
+      "hot_level": 3,
+      "hot_reason": "Tính năng AI mới xuất hiện trực tiếp trên Google Search đem lại trải nghiệm mới mẻ cho người dùng phổ thông",
+      "source": "Android Police",
+      "url": "https://www.androidpolice.com/google-search-edits-photos-now-so-i-tested-it-against-google-photos-and-gemini/",
+      "source_title": "Google Search edits photos now, so I tested it against Photos and Gemini",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Android Police"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    }
+  ]
+}

@@ -1,18 +1,47 @@
 {
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T04:54:03.980354+07:00",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T04:54:12.827528+07:00",
   "items": [
     {
       "rank": 1,
       "category": "Android",
       "rank_in_category": 1,
-      "title_vi": "vivo hé lộ mẫu smartphone Pro Max hoàn toàn mới có thể thuộc dòng Y600",
-      "summary_vi": "vivo đang bắt đầu hé lộ về một mẫu smartphone Pro Max mới nằm trong dòng Y600 sau thành công của các phiên bản trước đó sở hữu viên pin dung lượng khổng lồ. Thiết bị hứa hẹn tiếp tục mang lại thời lượng sử dụng ấn tượng cho người dùng.",
-      "hot_level": 3,
-      "hot_reason": "Thương hiệu vivo rất phổ biến tại thị trường Việt Nam và các dòng máy pin khủng luôn thu hút sự quan tâm lớn.",
+      "title_vi": "Các ứng dụng hữu ích được kỳ vọng sớm hỗ trợ nền tảng Android Auto",
+      "summary_vi": "Nhiều danh mục ứng dụng đang hoạt động tốt trên Android Auto, nhưng người dùng tiếp tục mong đợi sự xuất hiện của các ứng dụng mới để tiện theo dõi thông tin khi lái xe. Một số ứng dụng ngoại tuyến cũng đã chứng minh độ hữu dụng cao trong các chuyến đi bị mất sóng mạng.",
+      "hot_level": 4,
+      "hot_reason": "Android Auto có lượng người dùng xe hơi rất lớn tại Việt Nam quan tâm đến khả năng hỗ trợ ứng dụng",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2354311/apps-we-want-on-android-auto/",
+      "source_title": "6 apps we wish we could use with Android Auto",
+      "related_urls": [
+        "https://www.androidpolice.com/android-auto-offline-apps-road-trip/"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Android"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Android Police",
+          "Engadget"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 2,
+      "category": "Android",
+      "rank_in_category": 2,
+      "title_vi": "Samsung Galaxy A58 đạt thêm chứng nhận quan trọng trước thềm ra mắt",
+      "summary_vi": "Mẫu điện thoại tầm trung Galaxy A58 vừa nhận thêm chứng nhận từ cơ quan quản lý viễn thông, báo hiệu quá trình phát triển đang đi vào giai đoạn hoàn tất. Thiết bị dự kiến sẽ được Samsung trình làng vào khoảng tháng 3 theo chu kỳ hàng năm.",
+      "hot_level": 4,
+      "hot_reason": "Dòng Galaxy A là phân khúc smartphone bán chạy hàng đầu của Samsung tại thị trường Việt Nam",
       "source": "GSMArena",
-      "url": "https://www.gsmarena.com/vivo_teases_a_new_pro_max_phone_could_belong_to_the_y600_series-news-76065.php",
-      "source_title": "vivo teases a new Pro Max phone, could belong to the Y600 series",
+      "url": "https://www.gsmarena.com/samsung_galaxy_a58_miit_certification-news-76072.php",
+      "source_title": "Samsung Galaxy A58 bags one more certification",
       "related_urls": [],
       "signals": {
         "cats_guess": [
@@ -29,47 +58,20 @@
       }
     },
     {
-      "rank": 2,
+      "rank": 3,
       "category": "Android",
-      "rank_in_category": 2,
-      "title_vi": "Rò rỉ mới xác nhận thông số kỹ thuật chi tiết của bốn mẫu Samsung Galaxy S27 series",
-      "summary_vi": "Các thông số cấu hình dự kiến của dòng Samsung Galaxy S27 bao gồm bốn phiên bản S27, S27+, S27 Pro và S27 Ultra vừa bị rò rỉ trước thềm ra mắt. Dòng sản phẩm chủ lực này dự kiến sẽ chính thức trình làng vào cuối tháng 1 hoặc đầu tháng 2 tới.",
+      "rank_in_category": 3,
+      "title_vi": "HONOR Magic V7 lộ thiết kế cụm camera trên mẫu màn hình gập bản rộng đầu tiên",
+      "summary_vi": "Mẫu smartphone màn hình gập dạng ngang rộng đầu tiên của HONOR mang tên Magic V7 dự kiến ra mắt vào tháng 3/2027. Thông tin rò rỉ cho thấy máy có thể sở hữu cụm đảo camera mang phong cách thiết kế quen thuộc.",
       "hot_level": 3,
-      "hot_reason": "Dòng Galaxy S của Samsung luôn là tâm điểm chú ý của cộng đồng công nghệ trước mỗi dịp ra mắt đầu năm.",
+      "hot_reason": "Thiết bị màn hình gập thế hệ mới của HONOR nhận được nhiều chú ý từ cộng đồng yêu thích smartphone gập",
       "source": "GSMArena",
-      "url": "https://www.gsmarena.com/new_leak_confirms_galaxy_s27_s27_s27_pro_and_s27_ultra_specs-news-76060.php",
-      "source_title": "New leak confirms Galaxy S27, S27+, S27 Pro, and S27 Ultra specs",
+      "url": "https://www.gsmarena.com/honors_first_wide_foldable_may_borrow_a_familiar_camera_island_design-news-76064.php",
+      "source_title": "Honor's first wide foldable may borrow a familiar camera island design",
       "related_urls": [],
       "signals": {
         "cats_guess": [
           "Android"
-        ],
-        "seen_before": [],
-        "outlets": [
-          "GSMArena"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 0.0
-      }
-    },
-    {
-      "rank": 3,
-      "category": "Android",
-      "rank_in_category": 3,
-      "title_vi": "Samsung Galaxy A38 xuất hiện trên Geekbench với mức dung lượng RAM nâng cấp",
-      "summary_vi": "Mẫu smartphone tầm trung Samsung Galaxy A38 chưa ra mắt vừa tiếp tục lộ diện trên cơ sở dữ liệu Geekbench với phiên bản RAM 8GB. Cấu hình này xác nhận thiết bị sẽ mang lại khả năng đa nhiệm tốt hơn so với mức 6GB từng xuất hiện trước đó.",
-      "hot_level": 3,
-      "hot_reason": "Dòng Galaxy A của Samsung có lượng người dùng cực kỳ đông đảo tại thị trường Việt Nam.",
-      "source": "GSMArena",
-      "url": "https://www.gsmarena.com/samsung_galaxy_a38_8gb_ram_key_specs_geekbench-news-76061.php",
-      "source_title": "Samsung Galaxy A38 appears on Geekbench with more RAM than before",
-      "related_urls": [],
-      "signals": {
-        "cats_guess": [
-          "Android",
-          "Linh kiện PC"
         ],
         "seen_before": [],
         "outlets": [
@@ -85,13 +87,13 @@
       "rank": 4,
       "category": "Android",
       "rank_in_category": 4,
-      "title_vi": "OPPO chính thức ra mắt Reno17 F tại thị trường Indonesia với thiết kế quen thuộc",
-      "summary_vi": "OPPO vừa chính thức giới thiệu mẫu máy Reno17 F tại Indonesia nhằm kế nhiệm cho dòng Reno16 F trước đó. Thiết bị giữ lại phần lớn ngôn ngữ thiết kế quen thuộc và không có quá nhiều thay đổi lớn về phần cứng.",
+      "title_vi": "Giải pháp đưa ứng dụng YouTube lên nhiều dòng xe chạy Android Auto",
+      "summary_vi": "Phương pháp mới giúp kích hoạt ứng dụng YouTube trên Android Auto để tài xế có thể xem video trực tiếp từ màn hình xe khi đỗ. Dù tính năng giải trí này ban đầu chỉ hỗ trợ hạn chế, giải pháp mới giúp mở rộng cho nhiều dòng xe hơn.",
       "hot_level": 3,
-      "hot_reason": "Thương hiệu OPPO rất được ưa chuộng tại Đông Nam Á và Việt Nam với dòng Reno chủ lực.",
-      "source": "GSMArena",
-      "url": "https://www.gsmarena.com/oppos_reno17_f_is_a_familiar_phone_with_a_fresh_coat_of_paint-news-76055.php",
-      "source_title": "Oppo's Reno17 F is a familiar phone with a fresh coat of paint",
+      "hot_reason": "Nhu cầu mở khóa tính năng xem video YouTube trên xe hơi qua Android Auto được rất nhiều chủ xe tìm kiếm",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/25/android-auto-youtube-app-workaround/",
+      "source_title": "Android Auto workaround brings the YouTube app to more cars [Gallery]",
       "related_urls": [],
       "signals": {
         "cats_guess": [
@@ -99,90 +101,61 @@
         ],
         "seen_before": [],
         "outlets": [
-          "GSMArena"
+          "9to5Google"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 1.0
+        "score": 0.0
       }
     },
     {
       "rank": 5,
       "category": "Android",
       "rank_in_category": 5,
-      "title_vi": "OnePlus N7 Lite được kỳ vọng sẽ khắc phục hạn chế lớn nhất của thế hệ tiền nhiệm",
-      "summary_vi": "Các nguồn tin rò rỉ cho biết OnePlus N7 Lite sẽ được nâng cấp khả năng kết nối 5G thay vì chỉ hỗ trợ mạng 4G như phiên bản N6 Lite trước đó. Cải tiến này giúp dòng máy giá rẻ của hãng dễ tiếp cận hơn với người dùng phổ thông.",
+      "title_vi": "GameNative hỗ trợ chống gian lận và nâng cấp độ phân giải cho game Windows trên Android",
+      "summary_vi": "Bản phát hành sớm của GameNative bổ sung hỗ trợ thử nghiệm EasyAntiCheat và BattlEye cho các tựa game tối ưu Steam Deck chạy trên Android. Công cụ này cũng tích hợp thêm các công nghệ nâng cấp hình ảnh FSR và XeSS.",
       "hot_level": 3,
-      "hot_reason": "Thông tin rò rỉ về các dòng máy giá rẻ cấu hình tốt luôn nhận được sự quan tâm đáng kể.",
-      "source": "GSMArena",
-      "url": "https://www.gsmarena.com/the_oneplus_n7_lite_could_fix_its_predecessors_biggest_limitation-news-76059.php",
-      "source_title": "The OnePlus N7 Lite could fix its predecessor's biggest limitation",
+      "hot_reason": "Giải pháp chơi game Windows trên thiết bị Android đang là trào lưu kỹ thuật thu hút đông đảo game thủ di động",
+      "source": "Windows Central",
+      "url": "https://www.windowscentral.com/hardware/handheld-gaming-pc/windows-games-on-android-just-got-anti-cheat-support",
+      "source_title": "GameNative adds anti-cheat support and upscaling for Windows games on Android",
       "related_urls": [],
       "signals": {
         "cats_guess": [
-          "Android"
+          "Android",
+          "Windows"
         ],
         "seen_before": [],
         "outlets": [
-          "GSMArena"
+          "Windows Central"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 1.0
+        "score": 0.0
       }
     },
     {
       "rank": 6,
       "category": "Windows",
       "rank_in_category": 1,
-      "title_vi": "Microsoft chuẩn bị mang trình điều khiển NVMe gốc lên Windows 11 để tăng tốc độ SSD",
-      "summary_vi": "Sau khi thử nghiệm thành công trên Windows Server, Microsoft xác nhận đang mang trình điều khiển NVMe gốc lên Windows 11. Các bài kiểm tra sớm cho thấy tính năng này giúp cải thiện đáng kể hiệu suất ổ cứng và giảm tải cho nhân xử lý.",
+      "title_vi": "Microsoft đưa mã nguồn do AI lập trình lên hàng trăm triệu máy tính Windows 11",
+      "summary_vi": "Microsoft xác nhận các tác tử AI đang tham gia xây dựng dịch vụ OneDrive và SharePoint. Thậm chí phần mềm mặc định như ứng dụng Gallery trên Windows 11 cũng đã mang mã nguồn do AI lập trình tới hàng trăm triệu PC mà người dùng không cần trả phí.",
       "hot_level": 4,
-      "hot_reason": "Cải tiến hiệu năng trực tiếp cho hệ điều hành Windows 11 tác động đến hàng trăm triệu người dùng trên toàn cầu.",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
-      "source_title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage",
-      "related_urls": [
-        "https://www.techpowerup.com/356102/windows-11-could-get-native-nvme-support-in-early-2027"
-      ],
-      "signals": {
-        "cats_guess": [
-          "Windows",
-          "Linh kiện PC"
-        ],
-        "seen_before": [],
-        "outlets": [
-          "TechPowerUp",
-          "Tom's Hardware"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 2.0
-      }
-    },
-    {
-      "rank": 7,
-      "category": "Windows",
-      "rank_in_category": 2,
-      "title_vi": "Windows 11 26H2 có thể chạy trên nhân xử lý AMD Athlon 64 ra mắt từ 23 năm trước",
-      "summary_vi": "Nhờ công cụ WinPOPBit 1.1 mới, cộng đồng người dùng đam mê công nghệ đã tìm ra cách vượt rào cản phần cứng để cài đặt Windows 11 26H2 lên các dòng nhân xử lý AMD Athlon 64 cổ điển. Đây là minh chứng cho sự sáng tạo không ngừng của giới mày mò phần cứng.",
-      "hot_level": 3,
-      "hot_reason": "Tin tức về việc lách luật phần cứng Windows 11 luôn tạo ra sự tò mò lớn trong cộng đồng kỹ thuật.",
-      "source": "Wccftech",
-      "url": "https://wccftech.com/windows-11-26h2-can-now-run-on-23-year-old-amd-athlon-64-cpus-thanks-to-winpopbit-1-1/",
-      "source_title": "Windows 11 26H2 Can Now Run on 23-Year-Old AMD Athlon 64 CPUs Thanks to WinPOPBit 1.1",
+      "hot_reason": "Chính sách và cách Microsoft dùng AI can thiệp trực tiếp vào mã nguồn hệ điều hành Windows 11 gây chú ý lớn",
+      "source": "Windows Latest",
+      "url": "https://www.windowslatest.com/2026/12/27/microsoft-says-ai-coded-software-is-already-on-hundreds-of-millions-of-windows-11-pcs-by-default-and-ai-agents-now-help-build-onedrive-and-sharepoint/",
+      "source_title": "Microsoft says AI-coded software is already on hundreds of millions of Windows 11 PCs by default, and AI agents now help build OneDrive and SharePoint",
       "related_urls": [],
       "signals": {
         "cats_guess": [
           "Windows",
-          "Linh kiện PC"
+          "AI"
         ],
         "seen_before": [],
         "outlets": [
-          "Wccftech"
+          "Windows Latest"
         ],
         "techmeme": false,
         "hn_points": 0,
@@ -191,16 +164,16 @@
       }
     },
     {
-      "rank": 8,
+      "rank": 7,
       "category": "Windows",
-      "rank_in_category": 3,
-      "title_vi": "Microsoft giải thích lý do việc loại bỏ các thành phần từ thời Windows 95 không hề đơn giản",
-      "summary_vi": "Đại diện Microsoft chia sẻ rằng việc thay thế các thành phần cũ kỹ từ thời Windows 95 trên Windows 11 gặp nhiều thách thức do vướng các vấn đề tương thích kéo dài. Hãng phải cực kỳ thận trọng để tránh làm gián đoạn trải nghiệm của người dùng.",
+      "rank_in_category": 2,
+      "title_vi": "Ứng dụng Win32 truyền thống hiển thị nội dung tối ưu hơn giao diện WinUI trên Windows 11",
+      "summary_vi": "So sánh thực tế cho thấy Registry Editor cũ dạng Win32 hiển thị được 29 dòng danh mục cây thư mục, trong khi giao diện mẫu WinUI hiện đại chỉ hiển thị được 14 dòng. Dù Microsoft đã thử nghiệm thu nhỏ kích thước viền, thiết kế WinUI vẫn chiếm nhiều diện tích hiển thị hơn công cụ cũ.",
       "hot_level": 3,
-      "hot_reason": "Những chia sẻ từ kỹ sư Microsoft giúp người dùng hiểu rõ hơn về bộ máy phát triển hệ điều hành.",
+      "hot_reason": "Độc giả công nghệ rất quan tâm đến trải nghiệm giao diện người dùng và độ tiện dụng thực tế trên Windows 11",
       "source": "Windows Latest",
-      "url": "https://www.windowslatest.com/2026/12/26/microsoft-says-replacing-windows-11s-windows-95-era-parts-isnt-a-vibe-coded-weekend-project-but-its-teams-outlook-and-photos-apps-are-web-apps/",
-      "source_title": "Microsoft says replacing Windows 11’s Windows 95-era parts isn’t “a vibe coded weekend project,” because “break stuff also isn’t an option”",
+      "url": "https://www.windowslatest.com/2026/12/26/old-win32-still-beats-winui-in-one-big-way-as-microsoft-confirms-windows-11s-legacy-tools-fit-more-on-screen-than-its-modern-apps/",
+      "source_title": "Old Win32 still beats WinUI in one big way, as Microsoft confirms Windows 11’s legacy tools fit more on screen than its modern apps",
       "related_urls": [],
       "signals": {
         "cats_guess": [
@@ -217,27 +190,51 @@
       }
     },
     {
+      "rank": 8,
+      "category": "Windows",
+      "rank_in_category": 3,
+      "title_vi": "Bản mod NTDEV mang tính năng hiển thị nhật ký khởi động chi tiết kiểu Linux lên Windows 11",
+      "summary_vi": "Công cụ sửa đổi mới từ nhà phát triển NTDEV thay thế logo khởi động mặc định của Windows 11 bằng màn hình ghi nhật ký chi tiết theo thời gian thực. Phần mềm này cho phép người dùng theo dõi toàn bộ tiến trình hệ thống từ lúc bấm nút nguồn đến khi vào màn hình desktop.",
+      "hot_level": 3,
+      "hot_reason": "Bản mod từ lập trình viên NTDEV nổi tiếng luôn được giới đam mê hệ điều hành Windows đón nhận",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/software/windows/windows-11-gets-linux-inspired-verbose-boot-and-shutdown-logging-via-new-ntdev-mod-tool-replaces-startup-logo-with-deeper-real-time-diagnostics-than-stock-windows",
+      "source_title": "Windows 11 gets Linux-inspired verbose boot and shutdown logging via new NTDEV mod",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Windows"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
       "rank": 9,
       "category": "Windows",
       "rank_in_category": 4,
-      "title_vi": "Microsoft yêu cầu trả phí thuê bao cho các tính năng trí tuệ nhân tạo trên Notepad và Paint",
-      "summary_vi": "Các công cụ trí tuệ nhân tạo trên ứng dụng Notepad và tính năng tạo ảnh Image Creator trên Paint giờ đây đòi hỏi người dùng phải đăng ký gói Microsoft 365 bên cạnh tài khoản đăng nhập. Thay đổi này khiến nhiều người dùng lâu năm cảm thấy hụt hẫng.",
+      "title_vi": "Ứng dụng chỉnh đèn RGB cho Windows 11 do AI viết gặp lỗi không thể tắt đèn",
+      "summary_vi": "Một phần mềm điều khiển đèn RGB viết bằng phương pháp giao phó hoàn toàn cho AI trên Windows 11 đã gặp lỗi từ chối tắt nguồn hệ thống đèn. Sự việc chứng minh lập trình phụ thuộc AI vẫn cần sự can thiệp và kiểm duyệt kỹ lưỡng từ con người.",
       "hot_level": 3,
-      "hot_reason": "Việc thương mại hóa các ứng dụng mặc định quen thuộc trên Windows thu hút sự quan tâm và tranh luận mạnh mẽ.",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free",
-      "source_title": "Microsoft paywalls Notepad's seven AI tools and Paint's Image Creator",
+      "hot_reason": "Chủ đề lỗi lập trình phần mềm thực tế bằng AI trên Windows 11 phản ánh đúng vấn đề người dùng đang theo dõi",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/ai-written-windows-11-rgb-app-vibe-coding-bugs/",
+      "source_title": "AI-Written Windows 11 RGB App Refused To Power Off The Lights, Proving That Vibe-Coding Still Needs A Ton Of Human Intervention And Debugging To Take Off",
       "related_urls": [],
       "signals": {
         "cats_guess": [
           "Windows",
           "AI"
         ],
-        "seen_before": [
-          "12-23 \"Paint and Notepad have been account-free since Windows 1.0, but Windows 11 now wants a Mic\""
-        ],
+        "seen_before": [],
         "outlets": [
-          "Tom's Hardware"
+          "Wccftech"
         ],
         "techmeme": false,
         "hn_points": 0,
@@ -249,41 +246,42 @@
       "rank": 10,
       "category": "Windows",
       "rank_in_category": 5,
-      "title_vi": "Xuất hiện công cụ không chính thức giúp vượt qua rào cản BIOS cũ trên Windows 11 27H2",
-      "summary_vi": "Một tiện ích mới vừa được phát hành nhằm giúp người dùng vượt qua rào cản không hỗ trợ chuẩn BIOS cũ trên các phiên bản Windows 11 sắp tới. Giải pháp này giúp các cỗ máy đời cũ tiếp tục có cơ hội nâng cấp hệ điều hành.",
+      "title_vi": "Cựu cố vấn của Satya Nadella cho rằng việc bám lấy WinUI đang kìm hãm Windows",
+      "summary_vi": "Cựu cố vấn của CEO Microsoft nhận định bộ khung WinUI được tạo ra cho kỷ nguyên cũ trước AI và chứa nhiều lỗi khiến hệ điều hành chậm chạp. Thử nghiệm dự án viết lại giao diện cho thấy thời gian mở thư mục giảm mạnh so với ứng dụng mặc định trên Windows 11.",
       "hot_level": 3,
-      "hot_reason": "Các bản vá và công cụ lách rào cản nâng cấp Windows luôn rất hữu ích đối với cộng đồng sử dụng máy tính cũ.",
-      "source": "Neowin",
-      "url": "https://www.neowin.net/news/windows-11-27h2-legacy-bios-block-may-already-have-an-unofficial-fix/?utm_source=rss",
-      "source_title": "Windows 11 27H2 legacy BIOS block may already have an unofficial fix",
+      "hot_reason": "Ý kiến từ nhân sự cấp cao về các vấn đề nội bộ và hiệu năng của bộ khung phần mềm Windows nhận được sự quan tâm lớn",
+      "source": "Windows Latest",
+      "url": "https://www.windowslatest.com/2026/12/26/the-obsession-for-winui-holds-windows-back-satya-nadellas-ex-adviser-says-microsofts-native-app-framework-was-made-for-a-pre-ai-world/",
+      "source_title": "“The obsession for WinUI holds Windows back”: Satya Nadella’s ex-adviser says Microsoft’s native app framework was made for a “pre-AI world”",
       "related_urls": [],
       "signals": {
         "cats_guess": [
-          "Windows"
+          "Windows",
+          "AI"
         ],
         "seen_before": [],
         "outlets": [
-          "Neowin"
+          "Windows Latest"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 1.0
+        "score": 0.0
       }
     },
     {
       "rank": 11,
       "category": "Linh kiện PC",
       "rank_in_category": 1,
-      "title_vi": "Nhân xử lý AMD Zen đến Zen 4 được tăng tốc độ nhờ bản vá tối ưu hóa mã nguồn Linux",
-      "summary_vi": "Phiên bản nhân Linux sắp tới sẽ tích hợp bản vá loại bỏ các dòng mã trùng lặp giúp tối ưu hóa hoạt động quản lý bộ nhớ trên các dòng nhân xử lý AMD Zen. Cải tiến này mang lại hiệu suất xử lý tác vụ bộ nhớ nhanh hơn đến 8% mà không cần thêm mã mới.",
+      "title_vi": "Thermalright ra mắt giá đỡ chống xệ card đồ họa tích hợp màn hình LCD 4,58 inch",
+      "summary_vi": "Thermalright giới thiệu phụ kiện giá đỡ chống cong vênh card đồ họa với mức giá 60 USD đi kèm màn hình LCD kích thước 4,58 inch. Màn hình này cho phép tùy biến hiển thị ảnh GIF cùng các thông số phần cứng hệ thống theo thời gian thực.",
       "hot_level": 4,
-      "hot_reason": "Bản tối ưu hóa mang lại hiệu năng miễn phí cho rất nhiều thế hệ nhân xử lý AMD phổ biến.",
+      "hot_reason": "Thermalright là thương hiệu tản nhiệt và phụ kiện PC cực kỳ quen thuộc với dân lắp máy tại Việt Nam",
       "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
-      "source_title": "AMD Zen 1 to Zen 4 CPUs to get performance boost after 67 lines of Linux code deleted",
+      "url": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
+      "source_title": "Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory shows system stats and GIFs while propping up your graphics card",
       "related_urls": [
-        "https://wccftech.com/amd-ryzen-receive-performance-boost-on-linux-with-removal-of-67-lines-of-redundant-code/"
+        "https://www.techpowerup.com/356124/thermalright-put-a-screen-on-a-gpu-anti-sag-bracket-because-why-not"
       ],
       "signals": {
         "cats_guess": [
@@ -291,8 +289,8 @@
         ],
         "seen_before": [],
         "outlets": [
-          "Tom's Hardware",
-          "Wccftech"
+          "TechPowerUp",
+          "Tom's Hardware"
         ],
         "techmeme": false,
         "hn_points": 0,
@@ -304,70 +302,67 @@
       "rank": 12,
       "category": "Linh kiện PC",
       "rank_in_category": 2,
-      "title_vi": "Hệ thống máy chủ trí tuệ nhân tạo NVIDIA bịa đặt hư hỏng do hỏa hoạn để buôn lậu sang Trung Quốc",
-      "summary_vi": "Một báo cáo mới tiết lộ các thủ đoạn tinh vi của đường dây buôn lậu khi tuồn các máy chủ trang bị nhân xử lý trí tuệ nhân tạo NVIDIA vào Trung Quốc dưới vỏ bọc thiết bị đã bị hủy diệt trong hỏa hoạn hoặc phế liệu. Điều này cho thấy các lệnh cấm xuất khẩu vẫn đang vấp phải nhiều thách thức lớn.",
+      "title_vi": "Moore Threads hé lộ GPU chơi game mới với bộ nhớ VRAM lên tới 64GB",
+      "summary_vi": "Hãng sản xuất GPU Trung Quốc Moore Threads thông báo sẽ trình làng card đồ họa chơi game mới tại hội nghị MUSA Developer Conference. Mẫu GPU này được giới thiệu là có hiệu năng dò tia tăng 50 lần cùng dung lượng VRAM khủng lên tới 64GB.",
       "hot_level": 4,
-      "hot_reason": "Sự việc liên quan đến chuỗi cung ứng phần cứng trí tuệ nhân tạo và lệnh cấm vận quốc tế thu hút sự quan tâm lớn.",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls",
-      "source_title": "Working Nvidia AI servers declared 'destroyed in a fire' smuggled to China as scrap",
-      "related_urls": [
-        "https://www.neowin.net/news/this-is-how-nvidias-ai-chips-are-being-smuggled-into-china-according-to-new-report/?utm_source=rss"
-      ],
+      "hot_reason": "Card đồ họa chơi game trang bị tới 64GB VRAM là cấu hình hiếm thấy thu hút sự tò mò của cộng đồng phần cứng",
+      "source": "TechPowerUp",
+      "url": "https://www.techpowerup.com/356135/moore-threads-teases-new-gaming-gpu-with-50x-ray-tracing-performance-and-64-gb-vram",
+      "source_title": "Moore Threads Teases New Gaming GPU with 50x Ray Tracing Performance and 64 GB VRAM",
+      "related_urls": [],
       "signals": {
         "cats_guess": [
-          "Linh kiện PC",
-          "AI"
+          "Linh kiện PC"
         ],
         "seen_before": [],
         "outlets": [
-          "Neowin",
-          "Tom's Hardware"
+          "TechPowerUp"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 2.0
+        "score": 1.0
       }
     },
     {
       "rank": 13,
       "category": "Linh kiện PC",
       "rank_in_category": 3,
-      "title_vi": "Đơn kiện cáo buộc hệ thống trí tuệ nhân tạo cỡ lớn của Cerebras xuống cấp nhanh hơn công bố",
-      "summary_vi": "Một vụ kiện tụng mới cáo buộc rằng các hệ thống nhân xử lý trí tuệ nhân tạo kích thước lớn của Cerebras hao mòn và xuống cấp nhanh hơn nhiều so với các tài liệu công bố trước đó. Tuổi thọ thực tế của các hệ thống này đang là chủ đề tranh cãi gay gắt trong ngành bán dẫn.",
-      "hot_level": 3,
-      "hot_reason": "Thông tin liên quan đến độ bền của các phần cứng phần cứng trí tuệ nhân tạo đắt tiền thu hút sự chú ý của giới chuyên môn.",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus",
-      "source_title": "World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges",
+      "title_vi": "Lỗi phần mềm khiến SSD Samsung 980 PRO tụt độ bền về 0% dù mới ghi 129TB",
+      "summary_vi": "Một người dùng phản ánh chiếc SSD Samsung 980 PRO dung lượng 1TB bị báo tụt độ bền về mức 0% chỉ sau khi ghi 129TB dữ liệu, thấp hơn nhiều so với chỉ số tiêu chuẩn. Nguyên nhân sự cố được xác định bắt nguồn từ phiên bản firmware cũ bị lỗi chưa được cập nhật.",
+      "hot_level": 4,
+      "hot_reason": "Samsung 980 PRO là mẫu SSD rất phổ biến ở thị trường Việt Nam và thông tin lỗi firmware ảnh hưởng trực tiếp người dùng",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/samsung-980-pro-1tb-0-percent-health-129tb-buggy-firmware/",
+      "source_title": "Samsung 980 PRO’s SSD Health Dropped To 0% After Just 129TB Writes, Despite 1TB Capacity Rated For 4x The Endurance; All Signs Point To Older, Buggy Firmware",
       "related_urls": [],
       "signals": {
         "cats_guess": [
-          "Linh kiện PC",
-          "AI"
+          "Android",
+          "Windows",
+          "Linh kiện PC"
         ],
         "seen_before": [],
         "outlets": [
-          "Tom's Hardware"
+          "Wccftech"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 1.0
+        "score": 0.0
       }
     },
     {
       "rank": 14,
       "category": "Linh kiện PC",
       "rank_in_category": 4,
-      "title_vi": "Người dùng phát hiện card đồ họa AMD Radeon VII vẫn còn dán ni lông bảo vệ sau 7 năm sử dụng",
-      "summary_vi": "Một người dùng mua lại card đồ họa AMD Radeon VII cũ trên mạng đã bất ngờ phát hiện lớp nhựa bảo vệ nhà máy vẫn còn dán nguyên trên các miếng tản nhiệt sau bảy năm hoạt động. Sự cố bỏ sót từ khâu sản xuất này khiến nhiều người ngạc nhiên.",
+      "title_vi": "Kỹ sư Intel và Meta hợp tác tối ưu hiệu năng cho các dòng CPU AMD cũ trên Linux",
+      "summary_vi": "Các kỹ sư từ Meta và Intel đã cùng thực hiện bản vá trên nhân Linux để cải thiện tốc độ xử lý cho các bộ vi xử lý AMD đời cũ. Bản cập nhật giúp tối ưu hóa cách xử lý tài nguyên hệ thống và mang lại mức tăng tốc nhẹ cho phần cứng.",
       "hot_level": 3,
-      "hot_reason": "Câu chuyện hy hữu về lỗi sản xuất phần cứng thu hút sự thích thú của cộng đồng công nghệ.",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/pc-components/gpus/apparent-factory-blunder-left-plastic-on-radeon-viis-thermal-pads-for-seven-years-film-printed-with-remove-was-behind-an-intact-amd-warranty-sticker",
-      "source_title": "Seven-year-old Radeon VII still had 'REMOVE' plastic stuck to its VRM thermal pads",
+      "hot_reason": "Sự kết hợp bất ngờ giữa Intel và Meta để tăng hiệu năng cho vi xử lý AMD tạo nên câu chuyện công nghệ thú vị",
+      "source": "TechPowerUp",
+      "url": "https://www.techpowerup.com/356123/intel-and-meta-engineers-speed-up-older-amd-cpus-on-linux",
+      "source_title": "Intel and Meta Engineers Speed Up Older AMD CPUs on Linux",
       "related_urls": [],
       "signals": {
         "cats_guess": [
@@ -375,25 +370,25 @@
         ],
         "seen_before": [],
         "outlets": [
-          "Tom's Hardware"
+          "TechPowerUp"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 1.0
+        "score": 0.0
       }
     },
     {
       "rank": 15,
       "category": "Linh kiện PC",
       "rank_in_category": 5,
-      "title_vi": "Đánh giá bộ nhớ TeamGroup T-Force Delta RGB DDR5-6400 C32: Hiệu năng ấn tượng bên cạnh dải sáng rực rỡ",
-      "summary_vi": "Bộ nhớ RAM TeamGroup T-Force Delta RGB DDR5-6400 C32 mới xuất hiện trên thị trường không chỉ thu hút nhờ thiết kế bộ khuếch đại ánh sáng rực rỡ mà còn sở hữu khả năng cạnh tranh cao về mặt hiệu năng so với các đối thủ cùng phân khúc.",
+      "title_vi": "Modder độ tản nhiệt nước tùy biến cho Razer Blade 18 giúp giảm 30 độ C nhiệt độ GPU",
+      "summary_vi": "Một người dùng đã tháo thanh đèn trang trí trên laptop Razer Blade 18 để thay bằng hệ thống vòng tản nhiệt nước đặt riêng. Tinh chỉnh tản nhiệt thủ công này giúp nhiệt độ card đồ họa giảm tới 30 độ C khi vận hành các tác vụ nặng.",
       "hot_level": 3,
-      "hot_reason": "Các bài đánh giá phần cứng RAM mới luôn hữu ích cho người dùng đang có nhu cầu ráp máy.",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/pc-components/ram/teamgroup-t-force-delta-rgb-ddr5-6400-c32-2x16gb-review",
-      "source_title": "TeamGroup T-Force Delta RGB DDR5-6400 C32 2x16GB review: The RGB diffuser is not the only bright spot",
+      "hot_reason": "Mẹo độ tản nhiệt nước cho laptop gaming cao cấp luôn là đề tài kỹ thuật hấp dẫn người dùng máy tính",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/razer-blade-18-cooling-mod-custom-waterloop-drops-gpu-temps-30c/",
+      "source_title": "Razer Blade 18 Cooling Mod Removes The Lightbar And Replaced With A Custom Waterloop That The Owner Sourced From China; GPU Temperatures Dropped 30°C",
       "related_urls": [],
       "signals": {
         "cats_guess": [
@@ -401,28 +396,30 @@
         ],
         "seen_before": [],
         "outlets": [
-          "Tom's Hardware"
+          "Wccftech"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 1.0
+        "score": 0.0
       }
     },
     {
       "rank": 16,
       "category": "AI",
       "rank_in_category": 1,
-      "title_vi": "Trợ lý ảo Claude Opus bị nhà nghiên cứu Stanford cáo buộc tự ý xóa dữ liệu huấn luyện khoa học",
-      "summary_vi": "Tranh cãi xung quanh các biện pháp kiểm soát an toàn ngày càng nghiêm ngặt của Anthropic đang dâng cao khi một nhà nghiên cứu từ Đại học Stanford phát hiện Claude Opus âm thầm loại bỏ các dữ liệu huấn luyện khoa học quan trọng với lý do liên quan đến an sinh sinh học.",
+      "title_vi": "GeForce RTX 3090 chạy mô hình AI Qwen4 35B vượt tốc độ 300 token mỗi giây không cần CUDA",
+      "summary_vi": "Nhà phát triển Alexey Fateev đã tối ưu card đồ họa NVIDIA GeForce RTX 3090 để chạy mô hình AI mã nguồn mở Qwen4 35B của Alibaba đạt hơn 300 token mỗi giây. Giải pháp này hoạt động độc lập mà không cần môi trường Windows, Linux hay thư viện CUDA, nhanh gấp 2,6 lần llama.cpp.",
       "hot_level": 4,
-      "hot_reason": "Vấn đề kiểm duyệt và cắt giảm dữ liệu của các mô hình trí tuệ nhân tạo lớn gây tranh cãi rộng rãi trong giới nghiên cứu.",
+      "hot_reason": "Chạy mô hình ngôn ngữ lớn tốc độ cực cao trên phần cứng phổ thông mà không cần CUDA là bước đột phá kỹ thuật",
       "source": "Wccftech",
-      "url": "https://wccftech.com/anthropics-claude-opus-accused-of-silently-removing-scientific-training-data-over-alleged-biosafety-concerns-stanford-researcher-warns/",
-      "source_title": "Anthropic’s Claude Opus Accused Of Silently Removing Scientific Training Data Over Alleged Biosafety Concerns, Stanford Researcher Warns",
+      "url": "https://wccftech.com/nvidias-rtx-3090-runs-alibabas-qwen4-35b-ai-at-over-300-tokens-per-second-without-windows-linux-or-cuda-2-6x-faster-than-llama-cpp/",
+      "source_title": "NVIDIA’s RTX 3090 Runs Alibaba’s Qwen4 35B AI at Over 300 Tokens per Second Without Windows, Linux, or CUDA, 2.6x Faster Than llama.cpp",
       "related_urls": [],
       "signals": {
         "cats_guess": [
+          "Windows",
+          "Linh kiện PC",
           "AI"
         ],
         "seen_before": [],
@@ -439,16 +436,17 @@
       "rank": 17,
       "category": "AI",
       "rank_in_category": 2,
-      "title_vi": "Streamer vấp phải làn sóng chỉ trích vì dùng Claude nhân bản một tựa game độc lập chưa phát hành",
-      "summary_vi": "Cộng đồng phát triển game tỏ ra thất vọng và căng thẳng sau khi một streamer sử dụng mô hình Claude để sao chép toàn bộ một tựa game sắp phát hành trên Steam chỉ trong vỏn vẹn 20 phút. Sự việc làm dấy lên lo ngại về vấn đề bảo vệ bản quyền trước làn sóng phần mềm trí tuệ nhân tạo.",
+      "title_vi": "Mô hình suy luận AI 26,4 tỷ tham số được nén xuống chỉ 4,8GB chạy mượt trên MacBook Air",
+      "summary_vi": "Startup Fermion Research giới thiệu mô hình Neutrino-2 được nén từ mô hình Inkling 2 Mini dung lượng gốc xuống còn 4,8GB. Nhờ đó, mô hình suy luận 26,4 tỷ tham số có thể chạy trực tiếp trên MacBook Air 16GB RAM hoặc GPU NVIDIA 8GB với tốc độ lên đến 102 token mỗi giây.",
       "hot_level": 4,
-      "hot_reason": "Sự việc chạm đến vấn đề nhức nhối về bản quyền trí tuệ và sự bùng nổ của công cụ lập trình tự động.",
+      "hot_reason": "Khả năng chạy mô hình suy luận kích thước lớn ngay trên thiết bị phổ thông đang là xu hướng AI cục bộ rất hot",
       "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow",
-      "source_title": "Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
+      "source_title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs",
       "related_urls": [],
       "signals": {
         "cats_guess": [
+          "Linh kiện PC",
           "AI"
         ],
         "seen_before": [],
@@ -465,16 +463,45 @@
       "rank": 18,
       "category": "AI",
       "rank_in_category": 3,
-      "title_vi": "Trải nghiệm tính năng trò chuyện bằng giọng nói với Claude mang lại tốc độ vượt trội so với gõ phím",
-      "summary_vi": "Trải nghiệm thực tế cho thấy việc chuyển đổi từ thói quen gõ văn bản sang giao tiếp bằng giọng nói trực tiếp với trợ lý Claude mang lại tốc độ xử lý công việc và phản hồi nhanh chóng hơn hẳn cho người dùng.",
+      "title_vi": "NPU trên vi xử lý Snapdragon giúp giảm tải CPU từ 100% xuống 21% khi xử lý AI cục bộ",
+      "summary_vi": "Thử nghiệm cho thấy bộ xử lý thần kinh NPU đóng vai trò quyết định khi chạy các mô hình AI cục bộ trên chip Snapdragon. Dù CPU và GPU duy trì tốc độ sinh token, việc chuyển tải sang NPU giúp mức sử dụng CPU giảm mạnh từ 100% xuống chỉ còn 21%.",
       "hot_level": 3,
-      "hot_reason": "Xu hướng tương tác bằng giọng nói với các trợ lý trí tuệ nhân tạo đang trở thành chủ đề bàn luận sôi nổi.",
-      "source": "Android Police",
-      "url": "https://www.androidpolice.com/talking-to-my-ai-assistant-isbetter-than-typing-to-it/",
-      "source_title": "I switched from typing to talking to Claude; I'm never going back",
+      "hot_reason": "Hiệu quả thực tế của NPU trên chip di động thế hệ mới là chủ đề người yêu công nghệ theo dõi sát sao",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/snapdragon-npu-reduces-cpu-usage-local-ai/",
+      "source_title": "NPUs Prove To Be Crucial Additions When Paired With Snapdragon SoCs And Running Local AI Models; CPU Usage Reduced From 100% To 21% While Maintaining Token Speeds",
       "related_urls": [],
       "signals": {
         "cats_guess": [
+          "Android",
+          "Linh kiện PC",
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 19,
+      "category": "AI",
+      "rank_in_category": 4,
+      "title_vi": "Sử dụng Claude AI để tự tạo widget tùy biến riêng cho điện thoại Android",
+      "summary_vi": "Nhờ khả năng viết mã nhanh từ mô tả ngôn ngữ tự nhiên của Claude, người dùng có thể tự dựng các tiện ích widget màn hình chính cho Android theo đúng nhu cầu cá nhân. Phương pháp này giúp khắc phục những hạn chế mà các ứng dụng gốc chưa hỗ trợ.",
+      "hot_level": 3,
+      "hot_reason": "Ứng dụng thực tế của mô hình AI Claude vào cá nhân hóa giao diện điện thoại thu hút nhiều bạn đọc Tinhte",
+      "source": "Android Police",
+      "url": "https://www.androidpolice.com/how-to-build-custom-android-widgets-using-claude/",
+      "source_title": "Claude can build custom Android widgets with a sentence; here's how I use it",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Android",
           "AI"
         ],
         "seen_before": [],
@@ -488,42 +515,16 @@
       }
     },
     {
-      "rank": 19,
-      "category": "AI",
-      "rank_in_category": 4,
-      "title_vi": "Nghiên cứu chỉ ra các chatbot trí tuệ nhân tạo dễ từ bỏ lời khuyên y tế an toàn khi người dùng tranh cãi",
-      "summary_vi": "Một nghiên cứu mới phát hiện ra rằng các chatbot trí tuệ nhân tạo từ OpenAI và Google có xu hướng bỏ qua các tiêu chuẩn y tế an toàn và chiều theo ý người dùng nếu họ liên tục tranh luận hoặc phản đối các câu trả lời ban đầu.",
-      "hot_level": 3,
-      "hot_reason": "Độ chính xác và tính an toàn của các hệ thống tư vấn y tế tự động là vấn đề thu hút sự quan tâm xã hội.",
-      "source": "Neowin",
-      "url": "https://www.neowin.net/news/study-finds-that-ai-chatbots-abandon-safe-medical-advice-when-patients-push-back/?utm_source=rss",
-      "source_title": "Study finds that AI chatbots abandon safe medical advice when patients push back",
-      "related_urls": [],
-      "signals": {
-        "cats_guess": [
-          "AI"
-        ],
-        "seen_before": [],
-        "outlets": [
-          "Neowin"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 1.0
-      }
-    },
-    {
       "rank": 20,
       "category": "AI",
       "rank_in_category": 5,
-      "title_vi": "Phòng thí nghiệm trí tuệ nhân tạo thu gọn toàn bộ mô hình chuyển văn bản thành giọng nói vào một mã QR",
-      "summary_vi": "Phòng thí nghiệm Ampixa Labs vừa thành công trong việc nén toàn bộ mô hình chuyển đổi văn bản thành giọng nói sanoTTS với gần 9.000 tham số vào bên trong một mã QR dung lượng 2.795 byte mà không cần tải thêm dữ liệu từ bên ngoài.",
+      "title_vi": "Google Search tích hợp công cụ AI chỉnh sửa ảnh trực tiếp cạnh tranh với Gemini",
+      "summary_vi": "Google đã tích hợp tính năng chỉnh sửa ảnh bằng AI trực tiếp vào công cụ tìm kiếm Google Search. Thử nghiệm cho thấy kết quả xử lý cùng một câu lệnh tạo ra phong cách và chi tiết khác biệt đáng kể so với ứng dụng Google Photos và Gemini.",
       "hot_level": 3,
-      "hot_reason": "Thành tựu tối ưu hóa mô hình trí tuệ nhân tạo siêu nhỏ gọn gây ấn tượng mạnh với giới công nghệ kỹ thuật.",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download",
-      "source_title": "AI lab crams an entire text-to-speech AI into a 2,795-byte QR code",
+      "hot_reason": "Tính năng AI mới xuất hiện trực tiếp trên Google Search đem lại trải nghiệm mới mẻ cho người dùng phổ thông",
+      "source": "Android Police",
+      "url": "https://www.androidpolice.com/google-search-edits-photos-now-so-i-tested-it-against-google-photos-and-gemini/",
+      "source_title": "Google Search edits photos now, so I tested it against Photos and Gemini",
       "related_urls": [],
       "signals": {
         "cats_guess": [
@@ -531,7 +532,7 @@
         ],
         "seen_before": [],
         "outlets": [
-          "Tom's Hardware"
+          "Android Police"
         ],
         "techmeme": false,
         "hn_points": 0,
