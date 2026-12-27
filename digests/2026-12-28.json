@@ -1,0 +1,542 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T04:54:03.257992+07:00",
+  "items": [
+    {
+      "rank": 1,
+      "category": "Android",
+      "rank_in_category": 1,
+      "title_vi": "Rò rỉ thông số cấu hình của Redmi Turbo 6",
+      "summary_vi": "Thông tin rò rỉ mới nhất từ leaker Digital Chat Station đã hé lộ các thông số kỹ thuật chính của Redmi Turbo 6 tiếp nối loạt tin đồn về mẫu máy màn hình lớn và pin khủng thuộc dòng sản phẩm này.",
+      "hot_level": 4,
+      "hot_reason": "Thương hiệu Redmi rất phổ biến tại Việt Nam và phân khúc máy cấu hình mạnh kèm pin lớn luôn thu hút sự quan tâm lớn.",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/redmi_turbo_6_specs_leak-news-76071.php",
+      "source_title": "Redmi Turbo 6 specs leak",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [],
+        "seen_before": [],
+        "outlets": [
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 2,
+      "category": "Android",
+      "rank_in_category": 2,
+      "title_vi": "Tính năng khóa Quick Settings của Google Pixel vẫn thiếu lớp bảo vệ như Samsung",
+      "summary_vi": "Dù Google Pixel bổ sung tính năng khóa cài đặt nhanh để ngăn chặn kẻ trộm ngắt Wi-Fi và dữ liệu mạng, giải pháp này vẫn chưa bảo vệ menu tắt nguồn toàn diện như tính năng chống trộm trên thiết bị Samsung Galaxy.",
+      "hot_level": 3,
+      "hot_reason": "Tính năng bảo mật chống trộm so sánh trực tiếp giữa Google Pixel và thiết bị Samsung Galaxy thu hút người dùng Android.",
+      "source": "Android Police",
+      "url": "https://www.androidpolice.com/samsungs-lock-screen-protection-beats-googles-new-pixel-version/",
+      "source_title": "Google Pixel's Quick Settings lock is missing a Samsung feature",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Android"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Android Police"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 3,
+      "category": "Android",
+      "rank_in_category": 3,
+      "title_vi": "HONOR 800 series rò rỉ phiên bản smartphone màn hình rộng kèm pin 8.000 mAh",
+      "summary_vi": "Dòng HONOR 800 được cho là sẽ có một phiên bản smartphone màn hình rộng 6,39 inch đi kèm viên pin dung lượng lớn 8.000 mAh cùng camera chính 200MP.",
+      "hot_level": 3,
+      "hot_reason": "HONOR đang mở rộng tại Việt Nam và thông số pin khủng 8.000 mAh trên smartphone nhận được nhiều chú ý.",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/honor_800_series_wide_screen_smartphone-news-76074.php",
+      "source_title": "Honor 800 series tipped to include a wide-screen smartphone",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Android"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 0.0
+      }
+    },
+    {
+      "rank": 4,
+      "category": "Android",
+      "rank_in_category": 4,
+      "title_vi": "Huawei nova 17 SE lộ dung lượng pin lập kỷ lục mới cho thương hiệu",
+      "summary_vi": "Trước thềm sự kiện ra mắt dòng nova 17 tại Trung Quốc vào ngày 5 tháng 1, mẫu Huawei nova 17 SE được tiết lộ sẽ trang bị viên pin đạt mức dung lượng kỷ lục từ trước đến nay của hãng.",
+      "hot_level": 3,
+      "hot_reason": "Dòng sản phẩm nova của Huawei nhận được nhiều quan tâm về bước tiến công nghệ pin mới.",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/huawei_nova_17_se_battery_tipped_to_reach_a_new_record_for_the_brand-news-76070.php",
+      "source_title": "Huawei nova 17 SE battery tipped to reach a new record for the brand",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 0.0
+      }
+    },
+    {
+      "rank": 5,
+      "category": "Android",
+      "rank_in_category": 5,
+      "title_vi": "Ứng dụng mã nguồn mở Libauto biến tablet Android thành màn hình hiển thị phụ",
+      "summary_vi": "Ứng dụng mã nguồn mở miễn phí cho Android Auto giúp người dùng tận dụng máy tính bảng Android như một màn hình làm việc độc lập tại bàn mà không cần kết nối điện thoại.",
+      "hot_level": 3,
+      "hot_reason": "Giải pháp tái sử dụng máy tính bảng Android làm màn hình phụ thông minh mang tính thực tế cao cho dân công nghệ.",
+      "source": "Android Police",
+      "url": "https://www.androidpolice.com/libauto-desk-android-auto-setup/",
+      "source_title": "This free open source Android Auto app turns my Android tablet into a phone-free desk display",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Android"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Android Police"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 6,
+      "category": "Windows",
+      "rank_in_category": 1,
+      "title_vi": "Trang chia sẻ torrent EZTV bị xâm nhập và chèn mã độc nhắm vào người dùng Windows",
+      "summary_vi": "Nền tảng chia sẻ torrent nổi tiếng EZTV đã bị tấn công mạng, thay thế hàng loạt liên kết magnet và file .torrent bằng các file nén .zip chứa mã độc thực thi trên hệ điều hành Windows.",
+      "hot_level": 4,
+      "hot_reason": "Vấn đề bảo mật ảnh hưởng trực tiếp đến hàng triệu người dùng Windows tải file torrent trực tuyến.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it",
+      "source_title": "Popular torrent site EZTV hijacked with Windows malware",
+      "related_urls": [
+        "https://www.neowin.net/news/cybercriminals-hack-torrent-platform-eztv-replace-downloads-with-windows-malware/?utm_source=rss"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Windows"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Neowin",
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 56,
+        "trends": [],
+        "score": 3.56
+      }
+    },
+    {
+      "rank": 7,
+      "category": "Windows",
+      "rank_in_category": 2,
+      "title_vi": "Mã nguồn Windows 3.1 34 năm tuổi bất ngờ bị rò rỉ",
+      "summary_vi": "Toàn bộ mã nguồn của hệ điều hành cổ điển Windows 3.1 đã bị rò rỉ trực tuyến, chứa nhiều mẩu chuyện đùa và ghi chú nội bộ về Bill Gates cùng các nhân vật công nghệ thời kỳ đó.",
+      "hot_level": 4,
+      "hot_reason": "Sự kiện lịch sử công nghệ hiếm hoi được cộng đồng lập trình viên và người dùng Windows quốc tế bàn luận sôi nổi.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides",
+      "source_title": "34-year-old Windows 3.1 source code leaks, includes jokes about Donald Trump's old sex scandals, Bill Gates, and Gabe Newell",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Windows"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 99,
+        "trends": [],
+        "score": 1.99
+      }
+    },
+    {
+      "rank": 8,
+      "category": "Windows",
+      "rank_in_category": 3,
+      "title_vi": "Microsoft phủ nhận dùng AI để tạo hình nền Windows XP Bliss mới trên Windows 11",
+      "summary_vi": "Microsoft khẳng định hình nền cách điệu theo phong cách Bliss huyền thoại của Windows XP dành cho Windows 11 được thiết kế thủ công bởi đội ngũ nội bộ chứ không hề sử dụng AI tạo sinh.",
+      "hot_level": 3,
+      "hot_reason": "Tranh cãi liên quan đến tính thẩm mỹ hoài niệm của Windows XP kết hợp thiết kế hiện đại trên Windows 11.",
+      "source": "Neowin",
+      "url": "https://www.neowin.net/news/microsoft-denies-making-new-windows-xp-bliss-wallpapers-with-ai/?utm_source=rss",
+      "source_title": "Microsoft denies making new Windows XP Bliss wallpapers with AI",
+      "related_urls": [
+        "https://www.windowslatest.com/2026/12/27/microsoft-defends-its-windows-xp-bliss-remix-saying-it-wasnt-made-with-ai-but-by-a-few-people-who-genuinely-care-about-windows/"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Windows",
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Neowin",
+          "Windows Latest"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 2.0
+      }
+    },
+    {
+      "rank": 9,
+      "category": "Windows",
+      "rank_in_category": 4,
+      "title_vi": "Lãnh đạo Microsoft xây dựng cơ chế kiểm soát tác tử AI trên Windows",
+      "summary_vi": "Trưởng bộ phận Windows cho biết hệ điều hành này vốn được xây dựng cho con người nhưng tác tử AI đang trở thành người dùng mới, buộc Microsoft phải triển khai giải pháp khoanh vùng và kiểm soát rủi ro hành vi của chúng.",
+      "hot_level": 3,
+      "hot_reason": "Định hướng tương lai mang tính bước ngoặt của Microsoft trong việc điều chỉnh nhân và môi trường Windows cho AI.",
+      "source": "Windows Latest",
+      "url": "https://www.windowslatest.com/2026/12/27/windows-boss-says-windows-was-built-for-people-and-apps-but-ai-agents-are-becoming-its-newest-users-and-microsoft-is-building-ways-to-contain-them/",
+      "source_title": "Windows boss says Windows was built for people and apps, but AI agents are becoming its newest users, and Microsoft is building ways to contain them",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Windows",
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Windows Latest"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 10,
+      "category": "Windows",
+      "rank_in_category": 5,
+      "title_vi": "Tổng hợp các tính năng Windows bị Microsoft khai tử hoặc dừng phát triển trong năm 2026",
+      "summary_vi": "Nhìn lại năm 2026, Microsoft đã tiến hành loại bỏ cũng như ngừng phát triển hàng loạt tính năng cũ trên hệ điều hành Windows để tinh gọn hệ thống và chuyển đổi sang các nền tảng mới.",
+      "hot_level": 3,
+      "hot_reason": "Người dùng Windows rất quan tâm đến các tính năng quen thuộc bị gỡ bỏ để điều chỉnh thói quen sử dụng.",
+      "source": "Neowin",
+      "url": "https://www.neowin.net/news/every-windows-feature-microsoft-removed-or-deprecated-in-2026/?utm_source=rss",
+      "source_title": "Every Windows feature Microsoft removed or deprecated in 2026",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Windows"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Neowin"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 11,
+      "category": "Linh kiện PC",
+      "rank_in_category": 1,
+      "title_vi": "Samsung Display giới thiệu màn hình QD-OLED tốc độ làm tươi 1.100Hz tại CES 2027",
+      "summary_vi": "Samsung Display vừa công bố dải sản phẩm QD-OLED thế hệ mới sẽ ra mắt tại CES 2027, nổi bật với tấm nền màn hình 27 inch đạt tốc độ làm tươi kỷ lục lên đến 1.100Hz bên cạnh các tùy chọn độ phân giải 5K.",
+      "hot_level": 5,
+      "hot_reason": "Kỷ lục tốc độ làm tươi 1.100Hz chưa từng có trên tấm nền QD-OLED thu hút toàn bộ sự chú ý của giới phần cứng máy tính.",
+      "source": "TechPowerUp",
+      "url": "https://www.techpowerup.com/356155/samsung-display-to-unveil-the-first-1-100hz-qd-oled-for-monitors-at-ces-2027",
+      "source_title": "(PR) Samsung Display to Unveil the First 1,100Hz QD-OLED for Monitors at CES 2027",
+      "related_urls": [
+        "https://www.neowin.net/news/samsung-display-is-bringing-its-fastest-qd-oled-monitors-yet-to-ces-2027/?utm_source=rss",
+        "https://wccftech.com/samsung-displays-premium-monitors-1100hz-5k-panels-head-to-ces-2027/"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Android",
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Neowin",
+          "TechPowerUp",
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 5.0
+      }
+    },
+    {
+      "rank": 12,
+      "category": "Linh kiện PC",
+      "rank_in_category": 2,
+      "title_vi": "SK hynix hoàn tất phát triển và bắt đầu sản xuất hàng loạt bộ nhớ HBM4E cho AI",
+      "summary_vi": "SK hynix thông báo đã hoàn thiện quy trình phát triển và chính thức đi vào sản xuất hàng loạt HBM4E dạng xếp chồng 8 lớp dung lượng 32GB, đạt tốc độ truyền tải trên 16 Gbps và cải thiện 20% hiệu quả năng lượng.",
+      "hot_level": 4,
+      "hot_reason": "Tiến trình sản xuất HBM4E thế hệ mới của SK hynix quyết định trực tiếp năng lực phần cứng máy chủ AI và card đồ họa cao cấp sắp tới.",
+      "source": "TechPowerUp",
+      "url": "https://www.techpowerup.com/356167/sk-hynix-completes-development-and-begins-mass-production-of-hbm4e",
+      "source_title": "(PR) SK hynix Completes Development and Begins Mass Production of HBM4E",
+      "related_urls": [
+        "https://wccftech.com/sk-hynix-hbm4e-memory-enters-mass-production-8-hi-16-gbps/"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC",
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "TechPowerUp",
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 13,
+      "category": "Linh kiện PC",
+      "rank_in_category": 3,
+      "title_vi": "ASUS rút lại thông báo giới thiệu card đồ họa thế hệ mới tại CES 2027",
+      "summary_vi": "ASUS đã âm thầm điều chỉnh lại các nội dung quảng bá cho sự kiện CES 2027, rút lại tuyên bố về việc ra mắt các dòng card đồ họa thế hệ kế tiếp từng được hứa hẹn cho dòng ROG Zephyrus.",
+      "hot_level": 3,
+      "hot_reason": "Thay đổi bất ngờ từ đối tác phần cứng lớn như ASUS ảnh hưởng đến kỳ vọng ra mắt GPU mới của cộng đồng game thủ.",
+      "source": "TechPowerUp",
+      "url": "https://www.techpowerup.com/356160/asus-walks-back-next-generation-graphics-cards-promise-for-ces-2027",
+      "source_title": "ASUS Walks Back \"Next-Generation Graphics Cards\" Promise for CES 2027",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [],
+        "seen_before": [],
+        "outlets": [
+          "TechPowerUp"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 14,
+      "category": "Linh kiện PC",
+      "rank_in_category": 4,
+      "title_vi": "ASUS ra mắt bo mạch chủ máy chủ loại bỏ toàn bộ khe PCIe truyền thống để dùng cáp đồng",
+      "summary_vi": "ASUS phát triển bo mạch chủ máy chủ hỗ trợ vi xử lý AMD EPYC loại bỏ khe cắm PCIe thông thường, thay vào đó chuyển hoàn toàn sang đầu nối cáp đồng MCIO và MXIO nhằm định tuyến 192 làn PCIe 6.0.",
+      "hot_level": 3,
+      "hot_reason": "Thiết kế bo mạch chủ máy chủ đột phá chuyển từ khe cắm sang cáp đồng tốc độ cao thu hút người theo dõi công nghệ phần cứng.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead",
+      "source_title": "Asus server motherboard ditches onboard PCIe slots entirely for copper cables",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 15,
+      "category": "Linh kiện PC",
+      "rank_in_category": 5,
+      "title_vi": "3 lưu ý giúp tối ưu hóa hiệu năng và kéo dài tuổi thọ cho ổ cứng SSD",
+      "summary_vi": "Các biện pháp thiết thực về quản lý không gian lưu trữ, kiểm soát nhiệt độ vận hành và duy trì định kỳ giúp ổ SSD máy tính duy trì tốc độ đọc ghi ổn định và nâng cao độ bền hoạt động.",
+      "hot_level": 3,
+      "hot_reason": "Mẹo phần cứng hữu ích giúp người dùng máy tính duy trì độ bền và hiệu năng cho linh kiện SSD.",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2354110/ssd-tips-perform-better-extend-lifespan/",
+      "source_title": "3 tips to make your SSD perform better and extend its lifespan",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Engadget"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 16,
+      "category": "AI",
+      "rank_in_category": 1,
+      "title_vi": "Google bổ sung rào chắn bảo vệ ngăn Gemini giải mã và bẻ khóa mã hóa",
+      "summary_vi": "Google vừa cập nhật các lớp bảo mật phân tích mật mã học trên hai mô hình Gemini Neon và Carbon nhằm ngăn chặn người dùng sử dụng AI để tìm lỗ hổng hoặc phá vỡ các hệ thống mã hóa dữ liệu.",
+      "hot_level": 5,
+      "hot_reason": "Đề tài an toàn AI và mật mã hậu lượng tử lên trang đầu Techmeme và thu hút thảo luận chuyên sâu trên Hacker News.",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/",
+      "source_title": "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "9to5Google"
+        ],
+        "techmeme": true,
+        "hn_points": 160,
+        "trends": [],
+        "score": 5.6
+      }
+    },
+    {
+      "rank": 17,
+      "category": "AI",
+      "rank_in_category": 2,
+      "title_vi": "Từ của năm 2026 tại Nhật Bản là tiếng lóng chỉ người bị mất việc vì AI",
+      "summary_vi": "Thuật ngữ mạng gyurareru mô tả những người bị cắt giảm công việc hoặc thay thế vị trí do trí tuệ nhân tạo đã chính thức được bình chọn là từ của năm 2026 và đưa vào từ điển lớn nhất Nhật Bản.",
+      "hot_level": 4,
+      "hot_reason": "Phản ánh hiện tượng xã hội chấn động và tác động thực tế của AI lên việc làm trên toàn cầu.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027",
+      "source_title": "Japan’s word of the year is slang for someone who lost their job because of AI",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 466,
+        "trends": [],
+        "score": 5.0
+      }
+    },
+    {
+      "rank": 18,
+      "category": "AI",
+      "rank_in_category": 3,
+      "title_vi": "NVIDIA lên kế hoạch phát triển mô hình AI biên giới và cung cấp dịch vụ cho thuê phần cứng",
+      "summary_vi": "NVIDIA dự định mở rộng hoạt động thành công ty phát triển mô hình AI nền tảng kết hợp cho thuê chip phần cứng AI theo chu kỳ dài hạn, cạnh tranh trực tiếp với các khách hàng đám mây lớn như AWS và OpenAI.",
+      "hot_level": 4,
+      "hot_reason": "Chiến lược kinh doanh mới của CEO Jensen Huang có thể làm đảo lộn cấu trúc thị trường trí tuệ nhân tạo toàn cầu.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+      "source_title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC",
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 19,
+      "category": "AI",
+      "rank_in_category": 4,
+      "title_vi": "Mô hình MiniMax của Trung Quốc tự thiết kế chip tăng tốc AI bằng phần mềm nội địa",
+      "summary_vi": "Startup Trung Quốc MiniMax công bố mô hình M4 đã tự hoàn thiện thiết kế chip tăng tốc AI tiến trình 55nm thông qua 7 công cụ EDA nội địa, đạt hiệu quả năng lượng cao khi thử nghiệm trên FPGA.",
+      "hot_level": 4,
+      "hot_reason": "Bước tiến lớn trong việc dùng chính AI để tự động hóa thiết kế bán dẫn giữa bối cảnh cạnh tranh công nghệ.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
+      "source_title": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 20,
+      "category": "AI",
+      "rank_in_category": 5,
+      "title_vi": "Lập trình viên dùng ChatGPT và Codex mở khóa tính năng ẩn của màn hình MSI QD-OLED",
+      "summary_vi": "Một modder đã sử dụng công cụ ChatGPT và Codex để dịch ngược firmware màn hình MSI MPG 322URX QD-OLED, giúp tăng gấp ba độ sáng SDR và giảm hiện tượng nhấp nháy khi bật VRR.",
+      "hot_level": 3,
+      "hot_reason": "Ứng dụng thực tế của AI tạo sinh trong việc hỗ trợ can thiệp sâu và tối ưu phần mềm điều khiển thiết bị.",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/modder-uses-chatgpt-codex-to-unlock-hidden-msi-qd-oled-monitor-features-tripling-sdr-highlight-brightness-reducing-vrr-flicker/",
+      "source_title": "Modder Uses ChatGPT & Codex To Unlock Hidden MSI QD-OLED Monitor Features, Tripling SDR Highlight Brightness & Reducing VRR Flicker",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC",
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    }
+  ]
+}
