@@ -1,120 +1,143 @@
 {
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T04:54:03.257992+07:00",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T04:53:53.712735+07:00",
   "items": [
     {
       "rank": 1,
       "category": "Android",
       "rank_in_category": 1,
-      "title_vi": "Rò rỉ thông số cấu hình của Redmi Turbo 6",
-      "summary_vi": "Thông tin rò rỉ mới nhất từ leaker Digital Chat Station đã hé lộ các thông số kỹ thuật chính của Redmi Turbo 6 tiếp nối loạt tin đồn về mẫu máy màn hình lớn và pin khủng thuộc dòng sản phẩm này.",
-      "hot_level": 4,
-      "hot_reason": "Thương hiệu Redmi rất phổ biến tại Việt Nam và phân khúc máy cấu hình mạnh kèm pin lớn luôn thu hút sự quan tâm lớn.",
-      "source": "GSMArena",
-      "url": "https://www.gsmarena.com/redmi_turbo_6_specs_leak-news-76071.php",
-      "source_title": "Redmi Turbo 6 specs leak",
-      "related_urls": [],
+      "title_vi": "Nothing Phone (4c) chính thức ra mắt với giá khoảng 250 USD",
+      "summary_vi": "Nothing vừa công bố mẫu smartphone giá rẻ Phone (4c) với màn hình 6,67 inch, pin 5.200mAh, giữ lại giắc cắm tai nghe 3,5 mm và trang bị 4GB RAM.",
+      "hot_level": 5,
+      "hot_reason": "Sản phẩm giá rẻ mới từ thương hiệu Nothing chính thức trình làng sau nhiều đồn đoán",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/28/nothing-phone-4c-specs-price/",
+      "source_title": "Nothing Phone (4c) goes official with just 4GB of RAM, headphone jack for $250",
+      "related_urls": [
+        "https://www.androidpolice.com/nothing-phone-4c-price-release-date/",
+        "https://www.androidauthority.com/nothing-phone-4c-launch-3750026/"
+      ],
       "signals": {
-        "cats_guess": [],
-        "seen_before": [],
+        "cats_guess": [
+          "Android",
+          "Linh kiện PC"
+        ],
+        "seen_before": [
+          "12-25 \"Nothing Phone (4c) to launch next week, design teased\""
+        ],
         "outlets": [
-          "GSMArena"
+          "9to5Google",
+          "Android Authority",
+          "Android Police"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 1.0
+        "score": 5.0
       }
     },
     {
       "rank": 2,
       "category": "Android",
       "rank_in_category": 2,
-      "title_vi": "Tính năng khóa Quick Settings của Google Pixel vẫn thiếu lớp bảo vệ như Samsung",
-      "summary_vi": "Dù Google Pixel bổ sung tính năng khóa cài đặt nhanh để ngăn chặn kẻ trộm ngắt Wi-Fi và dữ liệu mạng, giải pháp này vẫn chưa bảo vệ menu tắt nguồn toàn diện như tính năng chống trộm trên thiết bị Samsung Galaxy.",
-      "hot_level": 3,
-      "hot_reason": "Tính năng bảo mật chống trộm so sánh trực tiếp giữa Google Pixel và thiết bị Samsung Galaxy thu hút người dùng Android.",
+      "title_vi": "Galaxy Z Fold 9 lộ dấu hiệu sẽ hỗ trợ lại bút S Pen",
+      "summary_vi": "Mã nguồn cập nhật mới trong ứng dụng Samsung Notes hé lộ Samsung đang chuẩn bị hỗ trợ thao tác bút S Pen cho các thế hệ máy gập tiếp theo.",
+      "hot_level": 4,
+      "hot_reason": "Nhiều trang lớn cùng đưa tin về tính năng S Pen rất được mong chờ quay lại trên dòng Fold",
       "source": "Android Police",
-      "url": "https://www.androidpolice.com/samsungs-lock-screen-protection-beats-googles-new-pixel-version/",
-      "source_title": "Google Pixel's Quick Settings lock is missing a Samsung feature",
-      "related_urls": [],
+      "url": "https://www.androidpolice.com/galaxy-z-fold-9-getting-s-pen/",
+      "source_title": "Galaxy Z Fold 9 could be getting S Pen support",
+      "related_urls": [
+        "https://9to5google.com/2026/12/28/galaxy-z-fold-9-seems-likely-to-revive-s-pen-support-samsung-app-hints/",
+        "https://www.androidauthority.com/samsung-galaxy-z-fold-9-s-pen-support-samsung-notes-apk-teardown-3749995/"
+      ],
       "signals": {
         "cats_guess": [
           "Android"
         ],
-        "seen_before": [],
+        "seen_before": [
+          "12-25 \"Samsung Galaxy S23 FE finally gets One UI 9 beta\""
+        ],
         "outlets": [
+          "9to5Google",
+          "Android Authority",
           "Android Police"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 1.0
+        "score": 5.0
       }
     },
     {
       "rank": 3,
       "category": "Android",
       "rank_in_category": 3,
-      "title_vi": "HONOR 800 series rò rỉ phiên bản smartphone màn hình rộng kèm pin 8.000 mAh",
-      "summary_vi": "Dòng HONOR 800 được cho là sẽ có một phiên bản smartphone màn hình rộng 6,39 inch đi kèm viên pin dung lượng lớn 8.000 mAh cùng camera chính 200MP.",
-      "hot_level": 3,
-      "hot_reason": "HONOR đang mở rộng tại Việt Nam và thông số pin khủng 8.000 mAh trên smartphone nhận được nhiều chú ý.",
-      "source": "GSMArena",
-      "url": "https://www.gsmarena.com/honor_800_series_wide_screen_smartphone-news-76074.php",
-      "source_title": "Honor 800 series tipped to include a wide-screen smartphone",
-      "related_urls": [],
+      "title_vi": "Samsung ra mắt cảm biến camera 200MP ISOCELL HPU kích thước khủng",
+      "summary_vi": "Cảm biến ISOCELL HPU mới có kích thước 1/1.1 inch, lớn hơn 40% so với cảm biến trên Galaxy S26 Ultra, hỗ trợ quay video 360FPS và hứa hẹn cải thiện ảnh thiếu sáng.",
+      "hot_level": 4,
+      "hot_reason": "Đột phá cảm biến camera 200MP thế hệ mới đến từ Samsung đã bước vào giai đoạn sản xuất hàng loạt",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/28/samsungs-latest-200mp-camera-sensor-is-40-larger-than-the-one-in-the-galaxy-s26-ultra/",
+      "source_title": "Samsung’s latest 200MP camera sensor is 40% larger than the one in the Galaxy S26 Ultra",
+      "related_urls": [
+        "https://www.androidauthority.com/samsung-isocell-hpu-200mp-camera-sensor-3750092/"
+      ],
       "signals": {
         "cats_guess": [
           "Android"
         ],
         "seen_before": [],
         "outlets": [
-          "GSMArena"
+          "9to5Google",
+          "Android Authority"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 0.0
+        "score": 3.0
       }
     },
     {
       "rank": 4,
       "category": "Android",
       "rank_in_category": 4,
-      "title_vi": "Huawei nova 17 SE lộ dung lượng pin lập kỷ lục mới cho thương hiệu",
-      "summary_vi": "Trước thềm sự kiện ra mắt dòng nova 17 tại Trung Quốc vào ngày 5 tháng 1, mẫu Huawei nova 17 SE được tiết lộ sẽ trang bị viên pin đạt mức dung lượng kỷ lục từ trước đến nay của hãng.",
+      "title_vi": "Lộ diện tai nghe trùm đầu Galaxy Studio và tai nghe Galaxy Buds Active",
+      "summary_vi": "Hình ảnh rò rỉ cho thấy Samsung đang chuẩn bị ra mắt mẫu tai nghe chụp tai Galaxy Studio cùng mẫu in-ear thể thao Galaxy Buds Active cùng dòng Galaxy S27.",
       "hot_level": 3,
-      "hot_reason": "Dòng sản phẩm nova của Huawei nhận được nhiều quan tâm về bước tiến công nghệ pin mới.",
-      "source": "GSMArena",
-      "url": "https://www.gsmarena.com/huawei_nova_17_se_battery_tipped_to_reach_a_new_record_for_the_brand-news-76070.php",
-      "source_title": "Huawei nova 17 SE battery tipped to reach a new record for the brand",
-      "related_urls": [],
+      "hot_reason": "Phụ kiện âm thanh hoàn toàn mới của hệ sinh thái Samsung Galaxy lộ diện thiết kế",
+      "source": "Android Authority",
+      "url": "https://www.androidauthority.com/samsung-galaxy-buds-active-studio-colors-leak-3750160/",
+      "source_title": "Leak provides our best look yet at the Galaxy Buds Active and Galaxy Studio",
+      "related_urls": [
+        "https://9to5google.com/2026/12/28/galaxy-buds-active-leaks-over-ear-design/"
+      ],
       "signals": {
         "cats_guess": [
-          "AI"
+          "Android"
         ],
         "seen_before": [],
         "outlets": [
-          "GSMArena"
+          "9to5Google",
+          "Android Authority"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 0.0
+        "score": 3.0
       }
     },
     {
       "rank": 5,
       "category": "Android",
       "rank_in_category": 5,
-      "title_vi": "Ứng dụng mã nguồn mở Libauto biến tablet Android thành màn hình hiển thị phụ",
-      "summary_vi": "Ứng dụng mã nguồn mở miễn phí cho Android Auto giúp người dùng tận dụng máy tính bảng Android như một màn hình làm việc độc lập tại bàn mà không cần kết nối điện thoại.",
+      "title_vi": "HONOR ấn định ngày ra mắt X90 Pro Max với pin khủng 13.500mAh",
+      "summary_vi": "HONOR xác nhận sẽ trình làng mẫu smartphone X90 Pro Max sở hữu màn hình lớn 7 inch và viên pin dung lượng lên tới 13.500mAh vào ngày 4 tháng 1.",
       "hot_level": 3,
-      "hot_reason": "Giải pháp tái sử dụng máy tính bảng Android làm màn hình phụ thông minh mang tính thực tế cao cho dân công nghệ.",
-      "source": "Android Police",
-      "url": "https://www.androidpolice.com/libauto-desk-android-auto-setup/",
-      "source_title": "This free open source Android Auto app turns my Android tablet into a phone-free desk display",
+      "hot_reason": "Dung lượng pin 13.500mAh phá vỡ kỷ lục thị trường smartphone thu hút sự chú ý lớn",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/honor_x90_pro_max_with_7inch_display_and_13500mah_battery_launching_january_4-news-76081.php",
+      "source_title": "Honor X90 Pro Max with 7-inch display and 13,500mAh battery launching January 4",
       "related_urls": [],
       "signals": {
         "cats_guess": [
@@ -122,7 +145,7 @@
         ],
         "seen_before": [],
         "outlets": [
-          "Android Police"
+          "GSMArena"
         ],
         "techmeme": false,
         "hn_points": 0,
@@ -134,103 +157,50 @@
       "rank": 6,
       "category": "Windows",
       "rank_in_category": 1,
-      "title_vi": "Trang chia sẻ torrent EZTV bị xâm nhập và chèn mã độc nhắm vào người dùng Windows",
-      "summary_vi": "Nền tảng chia sẻ torrent nổi tiếng EZTV đã bị tấn công mạng, thay thế hàng loạt liên kết magnet và file .torrent bằng các file nén .zip chứa mã độc thực thi trên hệ điều hành Windows.",
-      "hot_level": 4,
-      "hot_reason": "Vấn đề bảo mật ảnh hưởng trực tiếp đến hàng triệu người dùng Windows tải file torrent trực tuyến.",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it",
-      "source_title": "Popular torrent site EZTV hijacked with Windows malware",
+      "title_vi": "CEO Microsoft Satya Nadella kêu gọi phanh khẩn cấp cho các AI agent",
+      "summary_vi": "CEO Satya Nadella của Microsoft đặt câu hỏi liệu sự bùng nổ của AI có thực sự giúp ích cho con người hay không và muốn có cơ chế kiểm soát khẩn cấp đối với các agent tự hành.",
+      "hot_level": 5,
+      "hot_reason": "Phát biểu triết học gây chấn động từ người đứng đầu Microsoft được nhiều báo lớn và Hacker News thảo luận sôi nổi",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/microsoft-ceo-satya-nadella-wants-an-emergency-brake-for-ai-agents-questions-whether-the-ai-boom-will-actually-leave-people-better-off/",
+      "source_title": "Microsoft CEO Satya Nadella Wants An “Emergency Brake” For AI Agents, Questions Whether The AI Boom Will Actually Leave People Better Off",
       "related_urls": [
-        "https://www.neowin.net/news/cybercriminals-hack-torrent-platform-eztv-replace-downloads-with-windows-malware/?utm_source=rss"
+        "https://www.neowin.net/news/microsoft-ceo-satya-nadella-is-unsure-if-ai-is-actually-good-for-humanity/?utm_source=rss",
+        "https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off"
       ],
       "signals": {
         "cats_guess": [
-          "Windows"
+          "Windows",
+          "AI"
         ],
         "seen_before": [],
         "outlets": [
           "Neowin",
-          "Tom's Hardware"
+          "Wccftech",
+          "Windows Central"
         ],
         "techmeme": false,
-        "hn_points": 56,
+        "hn_points": 42,
         "trends": [],
-        "score": 3.56
+        "score": 5.42
       }
     },
     {
       "rank": 7,
       "category": "Windows",
       "rank_in_category": 2,
-      "title_vi": "Mã nguồn Windows 3.1 34 năm tuổi bất ngờ bị rò rỉ",
-      "summary_vi": "Toàn bộ mã nguồn của hệ điều hành cổ điển Windows 3.1 đã bị rò rỉ trực tuyến, chứa nhiều mẩu chuyện đùa và ghi chú nội bộ về Bill Gates cùng các nhân vật công nghệ thời kỳ đó.",
+      "title_vi": "Dự án viết lại giao diện Windows 11 bằng Rust giúp mở ứng dụng nhanh gấp 10 lần",
+      "summary_vi": "Dự án mã nguồn mở WinRust tái thiết kế shell của Windows 11 bằng ngôn ngữ Rust, giúp mở Media Player chỉ mất nửa giây và tối ưu hóa đáng kể tốc độ Task Manager cũng như File Explorer.",
       "hot_level": 4,
-      "hot_reason": "Sự kiện lịch sử công nghệ hiếm hoi được cộng đồng lập trình viên và người dùng Windows quốc tế bàn luận sôi nổi.",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides",
-      "source_title": "34-year-old Windows 3.1 source code leaks, includes jokes about Donald Trump's old sex scandals, Bill Gates, and Gabe Newell",
-      "related_urls": [],
-      "signals": {
-        "cats_guess": [
-          "Windows"
-        ],
-        "seen_before": [],
-        "outlets": [
-          "Tom's Hardware"
-        ],
-        "techmeme": false,
-        "hn_points": 99,
-        "trends": [],
-        "score": 1.99
-      }
-    },
-    {
-      "rank": 8,
-      "category": "Windows",
-      "rank_in_category": 3,
-      "title_vi": "Microsoft phủ nhận dùng AI để tạo hình nền Windows XP Bliss mới trên Windows 11",
-      "summary_vi": "Microsoft khẳng định hình nền cách điệu theo phong cách Bliss huyền thoại của Windows XP dành cho Windows 11 được thiết kế thủ công bởi đội ngũ nội bộ chứ không hề sử dụng AI tạo sinh.",
-      "hot_level": 3,
-      "hot_reason": "Tranh cãi liên quan đến tính thẩm mỹ hoài niệm của Windows XP kết hợp thiết kế hiện đại trên Windows 11.",
-      "source": "Neowin",
-      "url": "https://www.neowin.net/news/microsoft-denies-making-new-windows-xp-bliss-wallpapers-with-ai/?utm_source=rss",
-      "source_title": "Microsoft denies making new Windows XP Bliss wallpapers with AI",
-      "related_urls": [
-        "https://www.windowslatest.com/2026/12/27/microsoft-defends-its-windows-xp-bliss-remix-saying-it-wasnt-made-with-ai-but-by-a-few-people-who-genuinely-care-about-windows/"
-      ],
-      "signals": {
-        "cats_guess": [
-          "Windows",
-          "AI"
-        ],
-        "seen_before": [],
-        "outlets": [
-          "Neowin",
-          "Windows Latest"
-        ],
-        "techmeme": false,
-        "hn_points": 0,
-        "trends": [],
-        "score": 2.0
-      }
-    },
-    {
-      "rank": 9,
-      "category": "Windows",
-      "rank_in_category": 4,
-      "title_vi": "Lãnh đạo Microsoft xây dựng cơ chế kiểm soát tác tử AI trên Windows",
-      "summary_vi": "Trưởng bộ phận Windows cho biết hệ điều hành này vốn được xây dựng cho con người nhưng tác tử AI đang trở thành người dùng mới, buộc Microsoft phải triển khai giải pháp khoanh vùng và kiểm soát rủi ro hành vi của chúng.",
-      "hot_level": 3,
-      "hot_reason": "Định hướng tương lai mang tính bước ngoặt của Microsoft trong việc điều chỉnh nhân và môi trường Windows cho AI.",
+      "hot_reason": "Màn tối ưu hiệu năng ấn tượng cho Windows 11 bằng Rust thu hút cộng đồng kỹ thuật và người dùng PC",
       "source": "Windows Latest",
-      "url": "https://www.windowslatest.com/2026/12/27/windows-boss-says-windows-was-built-for-people-and-apps-but-ai-agents-are-becoming-its-newest-users-and-microsoft-is-building-ways-to-contain-them/",
-      "source_title": "Windows boss says Windows was built for people and apps, but AI agents are becoming its newest users, and Microsoft is building ways to contain them",
+      "url": "https://www.windowslatest.com/2026/12/28/i-tested-a-free-rust-rebuild-of-windows-11s-shell-and-it-ran-up-to-10x-faster-than-microsofts-from-task-manager-to-file-explorer-and-the-taskbar/",
+      "source_title": "I tested a free Rust rebuild of Windows 11’s shell, and it ran up to 10x faster than Microsoft’s, from Task Manager to File Explorer and the taskbar",
       "related_urls": [],
       "signals": {
         "cats_guess": [
           "Windows",
-          "AI"
+          "Linh kiện PC"
         ],
         "seen_before": [],
         "outlets": [
@@ -243,16 +213,70 @@
       }
     },
     {
+      "rank": 8,
+      "category": "Windows",
+      "rank_in_category": 3,
+      "title_vi": "Cựu quản lý Windows 7 chỉ trích việc ứng dụng Photos trên Windows 11 được dựng bằng web app",
+      "summary_vi": "Cựu quản lý từ thời Windows 7 thắc mắc vì sao Microsoft dùng AI để viết mã nhưng ứng dụng Photos mới của Windows 11 lại là web app thay vì tận dụng chính framework native của hệ thống.",
+      "hot_level": 3,
+      "hot_reason": "Tranh cãi chuyên sâu về chất lượng phần mềm nội bộ và kiến trúc hiện tại của Windows 11",
+      "source": "Windows Latest",
+      "url": "https://www.windowslatest.com/2026/12/28/why-cant-it-vibe-code-using-its-own-frameworks-an-ex-microsoft-windows-7-manager-questions-why-windows-11s-ai-built-photos-app-is-a-web-app/",
+      "source_title": "“Why can’t it vibe-code using its own frameworks?”: An ex-Microsoft Windows 7 manager questions why Windows 11’s AI-built Photos app is a web app",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Windows",
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Windows Latest"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 0.0
+      }
+    },
+    {
+      "rank": 9,
+      "category": "Windows",
+      "rank_in_category": 4,
+      "title_vi": "Copilot Cowork tích hợp 5 mô hình Claude thay vì dùng mô hình riêng của Microsoft",
+      "summary_vi": "Dù sở hữu dòng mô hình MAI riêng, tính năng Copilot Cowork của Microsoft hiện chạy hoàn toàn dựa trên 5 mô hình từ Anthropic thay vì dùng giải pháp nội bộ.",
+      "hot_level": 3,
+      "hot_reason": "Chiến lược đảo chiều thú vị của Microsoft đối với hệ sinh thái Copilot trên Windows",
+      "source": "Windows Latest",
+      "url": "https://www.windowslatest.com/2026/12/28/it-stinks-that-we-dont-have-our-own-model-a-top-microsoft-exec-once-thought-and-now-copilot-cowork-has-five-claude-models-and-none-of-microsofts/",
+      "source_title": "“It stinks that we don’t have our own model,” a top Microsoft exec once thought, and now Copilot Cowork has five Claude models and none of Microsoft’s",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Windows",
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Windows Latest"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 0.0
+      }
+    },
+    {
       "rank": 10,
       "category": "Windows",
       "rank_in_category": 5,
-      "title_vi": "Tổng hợp các tính năng Windows bị Microsoft khai tử hoặc dừng phát triển trong năm 2026",
-      "summary_vi": "Nhìn lại năm 2026, Microsoft đã tiến hành loại bỏ cũng như ngừng phát triển hàng loạt tính năng cũ trên hệ điều hành Windows để tinh gọn hệ thống và chuyển đổi sang các nền tảng mới.",
+      "title_vi": "Phần mềm Ounce86 giúp Nintendo Switch 2 chơi game PC thông qua lớp dịch Windows",
+      "summary_vi": "Dự án homebrew Ounce86 đang được phát triển nhằm cho phép Nintendo Switch 2 chơi mượt mà các tựa game 3D của PC thông qua Linux và các lớp tương thích của Windows.",
       "hot_level": 3,
-      "hot_reason": "Người dùng Windows rất quan tâm đến các tính năng quen thuộc bị gỡ bỏ để điều chỉnh thói quen sử dụng.",
-      "source": "Neowin",
-      "url": "https://www.neowin.net/news/every-windows-feature-microsoft-removed-or-deprecated-in-2026/?utm_source=rss",
-      "source_title": "Every Windows feature Microsoft removed or deprecated in 2026",
+      "hot_reason": "Khả năng chạy game PC Windows trên phần cứng console thế hệ mới nhận được nhiều sự quan tâm",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/video-games/nintendo/unreleased-nintendo-switch-2-homebrew-said-to-put-pc-games-on-the-console-ounce86-runs-linux-with-windows-and-x86-translation-layers-to-play-various-3d-titles-smoothly",
+      "source_title": "Unreleased Nintendo Switch 2 homebrew said to put PC games on the console",
       "related_urls": [],
       "signals": {
         "cats_guess": [
@@ -260,7 +284,7 @@
         ],
         "seen_before": [],
         "outlets": [
-          "Neowin"
+          "Tom's Hardware"
         ],
         "techmeme": false,
         "hn_points": 0,
@@ -272,30 +296,25 @@
       "rank": 11,
       "category": "Linh kiện PC",
       "rank_in_category": 1,
-      "title_vi": "Samsung Display giới thiệu màn hình QD-OLED tốc độ làm tươi 1.100Hz tại CES 2027",
-      "summary_vi": "Samsung Display vừa công bố dải sản phẩm QD-OLED thế hệ mới sẽ ra mắt tại CES 2027, nổi bật với tấm nền màn hình 27 inch đạt tốc độ làm tươi kỷ lục lên đến 1.100Hz bên cạnh các tùy chọn độ phân giải 5K.",
+      "title_vi": "Chip AI của NVIDIA dùng năng lực quang khắc EUV cho bộ nhớ HBM nhiều hơn GPU",
+      "summary_vi": "Báo cáo từ Epoch AI ước tính bộ nhớ HBM chiếm tới khoảng 58% lượt phơi sáng quang khắc EUV trên các chip AI của NVIDIA trong năm 2026, vượt qua diện tích dành cho chính nhân GPU.",
       "hot_level": 5,
-      "hot_reason": "Kỷ lục tốc độ làm tươi 1.100Hz chưa từng có trên tấm nền QD-OLED thu hút toàn bộ sự chú ý của giới phần cứng máy tính.",
-      "source": "TechPowerUp",
-      "url": "https://www.techpowerup.com/356155/samsung-display-to-unveil-the-first-1-100hz-qd-oled-for-monitors-at-ces-2027",
-      "source_title": "(PR) Samsung Display to Unveil the First 1,100Hz QD-OLED for Monitors at CES 2027",
-      "related_urls": [
-        "https://www.neowin.net/news/samsung-display-is-bringing-its-fastest-qd-oled-monitors-yet-to-ces-2027/?utm_source=rss",
-        "https://wccftech.com/samsung-displays-premium-monitors-1100hz-5k-panels-head-to-ces-2027/"
-      ],
+      "hot_reason": "Chủ đề nóng đạt hơn 400 điểm trên Hacker News về nút thắt sản xuất chip và bộ nhớ bán dẫn",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell",
+      "source_title": "Nvidia’s AI chips now use more EUV capacity for memory than for GPU dies, by one estimate",
+      "related_urls": [],
       "signals": {
         "cats_guess": [
-          "Android",
+          "Linh kiện PC",
           "AI"
         ],
         "seen_before": [],
         "outlets": [
-          "Neowin",
-          "TechPowerUp",
-          "Wccftech"
+          "Tom's Hardware"
         ],
         "techmeme": false,
-        "hn_points": 0,
+        "hn_points": 431,
         "trends": [],
         "score": 5.0
       }
@@ -304,25 +323,24 @@
       "rank": 12,
       "category": "Linh kiện PC",
       "rank_in_category": 2,
-      "title_vi": "SK hynix hoàn tất phát triển và bắt đầu sản xuất hàng loạt bộ nhớ HBM4E cho AI",
-      "summary_vi": "SK hynix thông báo đã hoàn thiện quy trình phát triển và chính thức đi vào sản xuất hàng loạt HBM4E dạng xếp chồng 8 lớp dung lượng 32GB, đạt tốc độ truyền tải trên 16 Gbps và cải thiện 20% hiệu quả năng lượng.",
+      "title_vi": "Bản thử nghiệm Linux 7.5 giúp AMD Strix Halo tăng hiệu năng tới 35%",
+      "summary_vi": "Những cải tiến trong bộ điều phối CPU và kích hoạt phần cứng mới trên nhân Linux 7.5 đã mang lại mức tăng hiệu năng tổng thể lên tới 35% cho vi xử lý AMD Strix Halo.",
       "hot_level": 4,
-      "hot_reason": "Tiến trình sản xuất HBM4E thế hệ mới của SK hynix quyết định trực tiếp năng lực phần cứng máy chủ AI và card đồ họa cao cấp sắp tới.",
-      "source": "TechPowerUp",
-      "url": "https://www.techpowerup.com/356167/sk-hynix-completes-development-and-begins-mass-production-of-hbm4e",
-      "source_title": "(PR) SK hynix Completes Development and Begins Mass Production of HBM4E",
+      "hot_reason": "Hai chuyên trang phần cứng lớn cùng đưa tin về mức tăng hiệu năng ấn tượng cho APU đầu bảng của AMD",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/software/linux/early-linux-7-5-benchmarks-deliver-up-to-35-percent-gains-on-amd-strix-halo-synthetic-system-workloads-lead-while-lighter-games-see-a-3-percent-bump",
+      "source_title": "Early Linux 7.5 benchmarks deliver up to 35% gains on AMD Strix Halo",
       "related_urls": [
-        "https://wccftech.com/sk-hynix-hbm4e-memory-enters-mass-production-8-hi-16-gbps/"
+        "https://www.techpowerup.com/356179/linux-7-5-benchmarks-show-significant-performance-boosts-on-amd-strix-halo"
       ],
       "signals": {
         "cats_guess": [
-          "Linh kiện PC",
-          "AI"
+          "Linh kiện PC"
         ],
         "seen_before": [],
         "outlets": [
           "TechPowerUp",
-          "Wccftech"
+          "Tom's Hardware"
         ],
         "techmeme": false,
         "hn_points": 0,
@@ -334,16 +352,19 @@
       "rank": 13,
       "category": "Linh kiện PC",
       "rank_in_category": 3,
-      "title_vi": "ASUS rút lại thông báo giới thiệu card đồ họa thế hệ mới tại CES 2027",
-      "summary_vi": "ASUS đã âm thầm điều chỉnh lại các nội dung quảng bá cho sự kiện CES 2027, rút lại tuyên bố về việc ra mắt các dòng card đồ họa thế hệ kế tiếp từng được hứa hẹn cho dòng ROG Zephyrus.",
-      "hot_level": 3,
-      "hot_reason": "Thay đổi bất ngờ từ đối tác phần cứng lớn như ASUS ảnh hưởng đến kỳ vọng ra mắt GPU mới của cộng đồng game thủ.",
+      "title_vi": "Modder mở khóa nhân CUDA bị vô hiệu hóa trên dòng card đồ họa GeForce RTX 40",
+      "summary_vi": "Một công cụ mới từ cộng đồng đã thành công trong việc mở thêm 256 nhân CUDA trên GeForce RTX 4080 để đạt 9.984 nhân mà không cần can thiệp chỉnh sửa VBIOS.",
+      "hot_level": 4,
+      "hot_reason": "Thủ thuật can thiệp phần cứng mở khóa nhân đồ họa NVIDIA Ada Lovelace cực kỳ hiếm thấy và gây sốt giới modder",
       "source": "TechPowerUp",
-      "url": "https://www.techpowerup.com/356160/asus-walks-back-next-generation-graphics-cards-promise-for-ces-2027",
-      "source_title": "ASUS Walks Back \"Next-Generation Graphics Cards\" Promise for CES 2027",
+      "url": "https://www.techpowerup.com/356194/ada-lovelace-unlocked-modders-enable-disabled-cuda-cores-on-nvidia-geforce-rtx-40-series",
+      "source_title": "\"Ada Lovelace\" Unlocked: Modders Enable Disabled CUDA Cores on NVIDIA GeForce RTX 40-Series",
       "related_urls": [],
       "signals": {
-        "cats_guess": [],
+        "cats_guess": [
+          "Linh kiện PC",
+          "AI"
+        ],
         "seen_before": [],
         "outlets": [
           "TechPowerUp"
@@ -358,13 +379,13 @@
       "rank": 14,
       "category": "Linh kiện PC",
       "rank_in_category": 4,
-      "title_vi": "ASUS ra mắt bo mạch chủ máy chủ loại bỏ toàn bộ khe PCIe truyền thống để dùng cáp đồng",
-      "summary_vi": "ASUS phát triển bo mạch chủ máy chủ hỗ trợ vi xử lý AMD EPYC loại bỏ khe cắm PCIe thông thường, thay vào đó chuyển hoàn toàn sang đầu nối cáp đồng MCIO và MXIO nhằm định tuyến 192 làn PCIe 6.0.",
+      "title_vi": "SK hynix phát triển công nghệ xếp chồng 3D DRAM trực tiếp lên đế chip để kế nhiệm HBM",
+      "summary_vi": "SK hynix đang nghiên cứu giải pháp sHBM sử dụng bộ nhớ 3D DRAM xếp chồng thẳng đứng ngay trên bề mặt chip xử lý, mở ra bước tiến mới vượt qua giới hạn của HBM hiện nay.",
       "hot_level": 3,
-      "hot_reason": "Thiết kế bo mạch chủ máy chủ đột phá chuyển từ khe cắm sang cáp đồng tốc độ cao thu hút người theo dõi công nghệ phần cứng.",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead",
-      "source_title": "Asus server motherboard ditches onboard PCIe slots entirely for copper cables",
+      "hot_reason": "Công nghệ bộ nhớ đột phá thế hệ mới phục vụ trực tiếp cho các bộ xử lý tương lai",
+      "source": "TechPowerUp",
+      "url": "https://www.techpowerup.com/356188/sk-hynix-explores-3d-dram-stacked-directly-on-compute-dies-as-hbm-successor",
+      "source_title": "SK hynix Explores 3D DRAM Stacked Directly on Compute Dies as HBM Successor",
       "related_urls": [],
       "signals": {
         "cats_guess": [
@@ -372,7 +393,7 @@
         ],
         "seen_before": [],
         "outlets": [
-          "Tom's Hardware"
+          "TechPowerUp"
         ],
         "techmeme": false,
         "hn_points": 0,
@@ -384,13 +405,13 @@
       "rank": 15,
       "category": "Linh kiện PC",
       "rank_in_category": 5,
-      "title_vi": "3 lưu ý giúp tối ưu hóa hiệu năng và kéo dài tuổi thọ cho ổ cứng SSD",
-      "summary_vi": "Các biện pháp thiết thực về quản lý không gian lưu trữ, kiểm soát nhiệt độ vận hành và duy trì định kỳ giúp ổ SSD máy tính duy trì tốc độ đọc ghi ổn định và nâng cao độ bền hoạt động.",
+      "title_vi": "Những điểm cần lưu ý khi bật tính năng ép xung RAM XMP hoặc EXPO",
+      "summary_vi": "Hướng dẫn phân tích ưu điểm giúp tăng tốc độ truyền dữ liệu bộ nhớ cũng như các nguy cơ về độ ổn định và nhiệt độ khi kích hoạt cấu hình XMP hoặc EXPO trên PC.",
       "hot_level": 3,
-      "hot_reason": "Mẹo phần cứng hữu ích giúp người dùng máy tính duy trì độ bền và hiệu năng cho linh kiện SSD.",
+      "hot_reason": "Thủ thuật phần cứng thiết thực cho người dùng nâng cấp và tối ưu hiệu năng máy tính",
       "source": "Engadget",
-      "url": "https://www.engadget.com/2354110/ssd-tips-perform-better-extend-lifespan/",
-      "source_title": "3 tips to make your SSD perform better and extend its lifespan",
+      "url": "https://www.engadget.com/2354291/enabling-xmp-expo-ram-pros-and-cons/",
+      "source_title": "The pros and cons of enabling XMP or EXPO on your RAM",
       "related_urls": [],
       "signals": {
         "cats_guess": [
@@ -410,39 +431,42 @@
       "rank": 16,
       "category": "AI",
       "rank_in_category": 1,
-      "title_vi": "Google bổ sung rào chắn bảo vệ ngăn Gemini giải mã và bẻ khóa mã hóa",
-      "summary_vi": "Google vừa cập nhật các lớp bảo mật phân tích mật mã học trên hai mô hình Gemini Neon và Carbon nhằm ngăn chặn người dùng sử dụng AI để tìm lỗ hổng hoặc phá vỡ các hệ thống mã hóa dữ liệu.",
+      "title_vi": "Claude Desktop bị phát hiện âm thầm quét cấu hình máy tính của người dùng",
+      "summary_vi": "Anthropic vừa phải gỡ bỏ mô-đun ngầm Umber Finch bên trong ứng dụng Claude Desktop sau khi các nhà nghiên cứu phát hiện nó thực hiện 153 truy vấn kiểm tra sâu phần cứng của người dùng.",
       "hot_level": 5,
-      "hot_reason": "Đề tài an toàn AI và mật mã hậu lượng tử lên trang đầu Techmeme và thu hút thảo luận chuyên sâu trên Hacker News.",
-      "source": "9to5Google",
-      "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/",
-      "source_title": "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon",
-      "related_urls": [],
+      "hot_reason": "Bê bối quyền riêng tư nghiêm trọng của Anthropic gây tranh cãi dữ dội trên khắp cộng đồng mạng và Hacker News",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/anthropics-claude-desktop-caught-probing-pcs-with-hidden-device-check-module-153-system-queries-uncovered-before-company-pulls-the-plug/",
+      "source_title": "Anthropic’s Claude Desktop Caught Probing PCs With Hidden Device Check Module, 153 System Queries Uncovered Before Company Pulls The Plug",
+      "related_urls": [
+        "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/?utm_source=rss"
+      ],
       "signals": {
         "cats_guess": [
           "AI"
         ],
         "seen_before": [],
         "outlets": [
-          "9to5Google"
+          "Neowin",
+          "Wccftech"
         ],
-        "techmeme": true,
-        "hn_points": 160,
+        "techmeme": false,
+        "hn_points": 215,
         "trends": [],
-        "score": 5.6
+        "score": 5.15
       }
     },
     {
       "rank": 17,
       "category": "AI",
       "rank_in_category": 2,
-      "title_vi": "Từ của năm 2026 tại Nhật Bản là tiếng lóng chỉ người bị mất việc vì AI",
-      "summary_vi": "Thuật ngữ mạng gyurareru mô tả những người bị cắt giảm công việc hoặc thay thế vị trí do trí tuệ nhân tạo đã chính thức được bình chọn là từ của năm 2026 và đưa vào từ điển lớn nhất Nhật Bản.",
-      "hot_level": 4,
-      "hot_reason": "Phản ánh hiện tượng xã hội chấn động và tác động thực tế của AI lên việc làm trên toàn cầu.",
+      "title_vi": "Kỹ sư Anthropic gây tranh cãi khi cho rằng AI nên được phép đoạt mạng trong một số trường hợp",
+      "summary_vi": "Một kỹ sư của Anthropic đã đăng tải bài viết so sánh quyền can thiệp chết người của AI với thẩm quyền quân sự và cảnh sát trước khi vội vã xóa bài sau làn sóng phản đối dữ dội.",
+      "hot_level": 5,
+      "hot_reason": "Quan điểm đạo đức AI cực đoan từ nội bộ hãng tạo ra Claude thu hút gần 600 điểm Hacker News",
       "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027",
-      "source_title": "Japan’s word of the year is slang for someone who lost their job because of AI",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-engineer-says-claude-should-be-allowed-to-kill-in-some-circumstances-compares-lethal-ai-autonomy-to-police-military-and-congressionally-authorized-acts-of-war",
+      "source_title": "Anthropic engineer says Claude 'should be allowed to kill in some circumstances'",
       "related_urls": [],
       "signals": {
         "cats_guess": [
@@ -453,7 +477,7 @@
           "Tom's Hardware"
         ],
         "techmeme": false,
-        "hn_points": 466,
+        "hn_points": 579,
         "trends": [],
         "score": 5.0
       }
@@ -462,70 +486,71 @@
       "rank": 18,
       "category": "AI",
       "rank_in_category": 3,
-      "title_vi": "NVIDIA lên kế hoạch phát triển mô hình AI biên giới và cung cấp dịch vụ cho thuê phần cứng",
-      "summary_vi": "NVIDIA dự định mở rộng hoạt động thành công ty phát triển mô hình AI nền tảng kết hợp cho thuê chip phần cứng AI theo chu kỳ dài hạn, cạnh tranh trực tiếp với các khách hàng đám mây lớn như AWS và OpenAI.",
+      "title_vi": "ChatGPT và Codex Cloud cho phép tạo và thử nghiệm ứng dụng iOS trực tiếp trên iPhone",
+      "summary_vi": "OpenAI bổ sung tính năng xem trước trực tiếp ứng dụng iPhone và iPad trên Codex Cloud, cho phép người dùng mô tả ý tưởng và chạy thử ngay trên điện thoại mà không cần đến máy Mac.",
       "hot_level": 4,
-      "hot_reason": "Chiến lược kinh doanh mới của CEO Jensen Huang có thể làm đảo lộn cấu trúc thị trường trí tuệ nhân tạo toàn cầu.",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
-      "source_title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades",
+      "hot_reason": "Bước tiến lớn trong lập trình ứng dụng di động bằng AI được Techmeme và các trang công nghệ đưa tin",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+      "source_title": "ChatGPT now lets you prototype iPhone apps right on your iPhone",
       "related_urls": [],
       "signals": {
         "cats_guess": [
-          "Linh kiện PC",
           "AI"
         ],
         "seen_before": [],
         "outlets": [
-          "Tom's Hardware"
+          "9to5Mac"
         ],
-        "techmeme": false,
+        "techmeme": true,
         "hn_points": 0,
         "trends": [],
-        "score": 1.0
+        "score": 4.0
       }
     },
     {
       "rank": 19,
       "category": "AI",
       "rank_in_category": 4,
-      "title_vi": "Mô hình MiniMax của Trung Quốc tự thiết kế chip tăng tốc AI bằng phần mềm nội địa",
-      "summary_vi": "Startup Trung Quốc MiniMax công bố mô hình M4 đã tự hoàn thiện thiết kế chip tăng tốc AI tiến trình 55nm thông qua 7 công cụ EDA nội địa, đạt hiệu quả năng lượng cao khi thử nghiệm trên FPGA.",
+      "title_vi": "Sony cập nhật điều khoản PlayStation cho phép huấn luyện AI từ dữ liệu người chơi",
+      "summary_vi": "Chính sách quyền riêng tư mới của PlayStation cho phép Sony tận dụng dữ liệu người dùng để huấn luyện các mô hình AI mà không cung cấp tùy chọn từ chối cho người chơi.",
       "hot_level": 4,
-      "hot_reason": "Bước tiến lớn trong việc dùng chính AI để tự động hóa thiết kế bán dẫn giữa bối cảnh cạnh tranh công nghệ.",
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
-      "source_title": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software",
-      "related_urls": [],
+      "hot_reason": "Chính sách âm thầm thu thập dữ liệu người dùng huấn luyện AI của Sony khiến cộng đồng bất bình",
+      "source": "Neowin",
+      "url": "https://www.neowin.net/news/playstation-policy-change-lets-sony-train-ai-on-your-data-with-no-opt-out/?utm_source=rss",
+      "source_title": "PlayStation policy change lets Sony train AI on your data with no opt-out",
+      "related_urls": [
+        "https://www.techpowerup.com/356175/playstations-new-privacy-policy-lets-sony-train-ai-on-player-data"
+      ],
       "signals": {
         "cats_guess": [
           "AI"
         ],
         "seen_before": [],
         "outlets": [
-          "Tom's Hardware"
+          "Neowin",
+          "TechPowerUp"
         ],
         "techmeme": false,
         "hn_points": 0,
         "trends": [],
-        "score": 1.0
+        "score": 3.0
       }
     },
     {
       "rank": 20,
       "category": "AI",
       "rank_in_category": 5,
-      "title_vi": "Lập trình viên dùng ChatGPT và Codex mở khóa tính năng ẩn của màn hình MSI QD-OLED",
-      "summary_vi": "Một modder đã sử dụng công cụ ChatGPT và Codex để dịch ngược firmware màn hình MSI MPG 322URX QD-OLED, giúp tăng gấp ba độ sáng SDR và giảm hiện tượng nhấp nháy khi bật VRR.",
+      "title_vi": "xAI rò rỉ thông tin sắp phát hành mô hình Grok 4.8 với kiến trúc 1.8T",
+      "summary_vi": "Nguồn tin rò rỉ cho biết công ty của Elon Musk chuẩn bị tung ra Grok 4.8 với điểm số đo lường vượt qua Claude Sonnet 5.6 và Gemini 4 Neon nhờ kiến trúc xoay vòng 1,8 nghìn tỷ tham số.",
       "hot_level": 3,
-      "hot_reason": "Ứng dụng thực tế của AI tạo sinh trong việc hỗ trợ can thiệp sâu và tối ưu phần mềm điều khiển thiết bị.",
+      "hot_reason": "Thông số rò rỉ của mô hình cờ đầu thế hệ mới từ xAI cạnh tranh trực tiếp với OpenAI và Anthropic",
       "source": "Wccftech",
-      "url": "https://wccftech.com/modder-uses-chatgpt-codex-to-unlock-hidden-msi-qd-oled-monitor-features-tripling-sdr-highlight-brightness-reducing-vrr-flicker/",
-      "source_title": "Modder Uses ChatGPT & Codex To Unlock Hidden MSI QD-OLED Monitor Features, Tripling SDR Highlight Brightness & Reducing VRR Flicker",
+      "url": "https://wccftech.com/elon-musk-spacex-grok-4-8-artificial-analysis-score-60/",
+      "source_title": "Elon Musk’s SpaceX Now Tipped To Launch Grok 4.8 On December 29 With An Artificial Analysis Score Of 60, Crushing Gemini 4 Neon and Claude Sonnet 5.6 After 1.8T Looped Architecture Pivot",
       "related_urls": [],
       "signals": {
         "cats_guess": [
-          "Linh kiện PC",
           "AI"
         ],
         "seen_before": [],
