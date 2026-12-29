@@ -1,0 +1,579 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T04:53:59.855562+07:00",
+  "items": [
+    {
+      "rank": 1,
+      "category": "Android",
+      "rank_in_category": 1,
+      "title_vi": "Samsung cập nhật phần mềm giúp Galaxy Buds 3 Pro và Galaxy Buds 4 Pro hoạt động như máy trợ thính",
+      "summary_vi": "Samsung tung bản cập nhật mới mang tính năng trợ thính được FDA phê duyệt lên các dòng Galaxy Buds Pro tại thị trường Mỹ nhằm cải thiện khả năng nghe.",
+      "hot_level": 4,
+      "hot_reason": "Được nhiều trang Android lớn cùng đưa tin về tính năng y tế quan trọng trên tai nghe phổ biến.",
+      "source": "Android Authority",
+      "url": "https://www.androidauthority.com/galaxy-buds-hearing-aid-3750746/",
+      "source_title": "Your Samsung Galaxy Buds 3 Pro and 4 Pro can now double as FDA-cleared hearing aids",
+      "related_urls": [
+        "https://www.androidpolice.com/samsung-galaxy-buds-hearing-aids-us/",
+        "https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support/"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Android"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "9to5Google",
+          "Android Authority",
+          "Android Police"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 5.0
+      }
+    },
+    {
+      "rank": 2,
+      "category": "Android",
+      "rank_in_category": 2,
+      "title_vi": "Lộ diện hai tính năng chụp ảnh mới của One UI 9.5 trên thiết bị Samsung",
+      "summary_vi": "Ứng dụng Tips của Samsung vô tình hé lộ các tính năng sao chép văn bản và khung hình một chạm sắp xuất hiện trên One UI 9.5.",
+      "hot_level": 3,
+      "hot_reason": "Tiết lộ trước các tính năng phần mềm sắp tới trên dòng điện thoại Samsung Galaxy.",
+      "source": "Android Police",
+      "url": "https://www.androidpolice.com/samsung-one-ui-9-5-features-leak/",
+      "source_title": "Samsung accidentally shows off two big One UI 9.5 photo features",
+      "related_urls": [
+        "https://www.androidauthority.com/samsung-tips-one-ui-9-5-text-copying-one-tap-framing-3750543/"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Android"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Android Authority",
+          "Android Police"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 3,
+      "category": "Android",
+      "rank_in_category": 3,
+      "title_vi": "Dự án WinDroid mang giao diện và hệ điều hành Windows 10 Mobile trở lại trên điện thoại Android",
+      "summary_vi": "Dự án mã nguồn mở WinDroid trên GitHub cho phép người dùng chạy Windows 10 Mobile trên các thiết bị Android ARM64 với một số giới hạn thử nghiệm.",
+      "hot_level": 3,
+      "hot_reason": "Đề tài hoài niệm thu hút sự chú ý khi mang hệ điều hành cũ lên phần cứng di động hiện đại.",
+      "source": "Windows Central",
+      "url": "https://www.windowscentral.com/hardware/windows-phone/windows-phone-is-back-from-the-dead-and-you-can-now-run-it-directly-on-your-android-phone",
+      "source_title": "WinDroid brings Windows 10 Mobile back on Android",
+      "related_urls": [
+        "https://www.neowin.net/news/unofficial-windroid-project-can-run-windows-10-mobile-on-your-android-phone/?utm_source=rss"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Android",
+          "Windows"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Neowin",
+          "Windows Central"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 4,
+      "category": "Android",
+      "rank_in_category": 4,
+      "title_vi": "Samsung Galaxy S27 Ultra có thể loại bỏ camera telephoto 3x và gây lo ngại về chất lượng ảnh chụp",
+      "summary_vi": "Các thông tin rò rỉ cho biết Samsung sẽ bỏ camera telephoto 3x trên Galaxy S27 Ultra và sử dụng phương pháp xử lý ảnh thay thế bị đánh giá chưa tốt.",
+      "hot_level": 3,
+      "hot_reason": "Cung cấp thông tin rò rỉ quan trọng về thiết lập camera của dòng flagship tiếp theo từ Samsung.",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/29/samsung-galaxy-s27-ultra-3x-telephoto-camera-leak/",
+      "source_title": "Galaxy S27 Ultra’s replacement for missing 3x telephoto camera sounds bad",
+      "related_urls": [
+        "https://www.androidauthority.com/samsung-galaxy-s27-ultra-bad-3x-photos-3750496/"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Android"
+        ],
+        "seen_before": [
+          "12-26 \"New leak confirms Galaxy S27, S27+, S27 Pro, and S27 Ultra specs\""
+        ],
+        "outlets": [
+          "9to5Google",
+          "Android Authority"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 5,
+      "category": "Android",
+      "rank_in_category": 5,
+      "title_vi": "Motorola Razr Flex 27 lộ diện qua danh sách bán hàng sớm trên eBay",
+      "summary_vi": "Điện thoại màn hình gập ngang đầu tiên của Motorola là Razr Flex 27 tiếp tục lộ diện trên trang thương mại điện tử trước thềm sự kiện CES 2027.",
+      "hot_level": 3,
+      "hot_reason": "Điện thoại gập mới rò rỉ thông qua hình thức lộ hàng sớm trước sự kiện lớn.",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/the_motorola_razr_flex_27_gets_prematurely_listed_on_ebay-news-76102.php",
+      "source_title": "The Motorola Razr Flex 27 gets prematurely listed on eBay",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Android"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 6,
+      "category": "Windows",
+      "rank_in_category": 1,
+      "title_vi": "Microsoft chuẩn bị mang hỗ trợ NVMe nguyên bản lên phiên bản Windows tiếp theo",
+      "summary_vi": "Microsoft đang loại bỏ lớp dịch vụ truyền tải SCSI cũ để tích hợp sẵn NVMe trên Windows 11 qua kênh Insider nhằm giảm tải cho nhân xử lý và tăng tốc độ ổ cứng.",
+      "hot_level": 3,
+      "hot_reason": "Thay đổi lớn về kiến trúc lưu trữ giúp cải thiện hiệu năng phần cứng trên hệ điều hành Windows.",
+      "source": "Windows Central",
+      "url": "https://www.windowscentral.com/microsoft/windows-11/the-next-version-of-windows-will-finally-natively-support-nvme-drives-dramatically-improving-ssd-performance-and-reducing-cpu-usage",
+      "source_title": "Microsoft finally ditches SCSI for native NVME support with next version of Windows",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Windows",
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Windows Central"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 7,
+      "category": "Windows",
+      "rank_in_category": 2,
+      "title_vi": "Microsoft thừa nhận vấn đề với hệ thống chỉ mục tìm kiếm trên Windows 11",
+      "summary_vi": "Microsoft xác nhận đang khắc phục lỗi của công cụ tìm kiếm trong Windows 11 khi File Explorer có thể mất nhiều thời gian để tìm tệp tin.",
+      "hot_level": 3,
+      "hot_reason": "Khắc phục lỗi trực tiếp liên quan đến trải nghiệm tìm kiếm cốt lõi của người dùng Windows.",
+      "source": "Windows Latest",
+      "url": "https://www.windowslatest.com/2026/12/29/microsoft-says-its-working-on-windows-11s-buggy-search-indexer-as-file-explorer-can-take-over-8-minutes-to-find-a-file-taskbar-search-finds-in-a-second/",
+      "source_title": "Microsoft says it’s working on Windows 11’s buggy search indexer, as File Explorer can take over 8 minutes to find a file taskbar Search finds in a second",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Windows"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Windows Latest"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 8,
+      "category": "Windows",
+      "rank_in_category": 3,
+      "title_vi": "Microsoft phát hành bản vá lỗi cho các tính năng trong bộ công cụ PowerToys",
+      "summary_vi": "Bản cập nhật mới của Microsoft PowerToys tập trung sửa lỗi liên quan đến Mouse Without Borders và PowerDisplay.",
+      "hot_level": 3,
+      "hot_reason": "Bản cập nhật phần mềm tiện ích chính thức từ Microsoft cho người dùng Windows.",
+      "source": "Neowin",
+      "url": "https://www.neowin.net/news/microsoft-powertoys-hotfix-release-patches-mouse-without-borders-and-powerdisplay-issues/?utm_source=rss",
+      "source_title": "Microsoft PowerToys hotfix release patches Mouse Without Borders and PowerDisplay issues",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Windows",
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Neowin"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 9,
+      "category": "Windows",
+      "rank_in_category": 4,
+      "title_vi": "Microsoft thừa nhận ứng dụng Photos trên Windows 11 được xây dựng chủ yếu bằng trí tuệ nhân tạo",
+      "summary_vi": "Ứng dụng Photos mới trên Windows 11 được phát triển hoàn toàn trong 8 tháng bởi các tác nhân trí tuệ nhân tạo dưới sự hướng dẫn của kỹ sư Microsoft.",
+      "hot_level": 3,
+      "hot_reason": "Tiết lộ đáng chú ý về quy trình phát triển phần mềm hệ thống bằng công cụ trí tuệ nhân tạo.",
+      "source": "Windows Central",
+      "url": "https://www.windowscentral.com/microsoft/windows-11/microsoft-details-how-it-rebuilt-the-windows-11-photos-app-using-ai-agents-are-vibecoded-apps-the-future-of-windows",
+      "source_title": "Microsoft admits Windows 11's Photos app was built by AI, guided by humans",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Windows",
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Windows Central"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 0.0
+      }
+    },
+    {
+      "rank": 10,
+      "category": "Windows",
+      "rank_in_category": 5,
+      "title_vi": "Kỹ sư Google tiến hành viết lại các thành phần giao diện trình duyệt Chrome bằng ngôn ngữ Rust",
+      "summary_vi": "Google đang thử nghiệm viết lại các thành phần như thẻ duyệt web và thanh địa chỉ của trình duyệt Chrome bằng ngôn ngữ Rust trên Windows 11 và máy tính Mac.",
+      "hot_level": 3,
+      "hot_reason": "Cải tiến lớn về công nghệ nền tảng của trình duyệt phổ biến trên hệ điều hành máy tính.",
+      "source": "Windows Latest",
+      "url": "https://www.windowslatest.com/2026/12/29/google-engineers-are-rebuilding-chromes-tabs-address-bar-and-toolbar-in-rust-for-windows-11-and-mac-as-google-weighs-rust-against-a-web-based-ui/",
+      "source_title": "Google engineers are rebuilding Chrome’s tabs, address bar and toolbar in Rust for Windows 11 and Mac, as Google weighs Rust against a web-based UI",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Windows"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Windows Latest"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 0.0
+      }
+    },
+    {
+      "rank": 11,
+      "category": "Linh kiện PC",
+      "rank_in_category": 1,
+      "title_vi": "ASRock giới thiệu dải sản phẩm bo mạch chủ Z990 và máy tính mini chạy SteamOS cho CES 2027",
+      "summary_vi": "Dải sản phẩm tại triển lãm CES 2027 của ASRock bao gồm các dòng bo mạch chủ Z990 từ phổ thông đến cao cấp cùng một máy tính mini chạy hệ điều hành SteamOS.",
+      "hot_level": 4,
+      "hot_reason": "Thông tin ra mắt sản phẩm phần cứng mới từ thương hiệu lớn chuẩn bị cho triển lãm công nghệ.",
+      "source": "Neowin",
+      "url": "https://www.neowin.net/news/asrocks-ces-2027-lineup-includes-z990-motherboards-and-a-steamos-pc/?utm_source=rss",
+      "source_title": "ASRock's CES 2027 lineup includes Z990 motherboards and a SteamOS PC",
+      "related_urls": [
+        "https://www.techpowerup.com/356212/maxsun-shows-z990-aiga-gkd5-and-mcio-motherboards-ahead-of-ces-2027",
+        "https://www.techpowerup.com/356211/asrock-brings-a-steamos-mini-pc-with-radeon-rx-9060-xt-to-ces-2027",
+        "https://www.tomshardware.com/pc-components/motherboards/asrock-shows-off-new-intel-z990-motherboards-other-pc-components-ahead-of-ces-2027-next-gen-boards-520hz-triple-mode-gaming-monitor-3-000w-supply-and-more-teased-before-the-show-opens"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Neowin",
+          "TechPowerUp",
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 4.0
+      }
+    },
+    {
+      "rank": 12,
+      "category": "Linh kiện PC",
+      "rank_in_category": 2,
+      "title_vi": "Moore Threads công bố card đồ họa S180 hướng đến hiệu năng chơi game cao cấp và trí tuệ nhân tạo",
+      "summary_vi": "Công ty phần cứng Moore Threads ra mắt mẫu card đồ họa S180 trang bị dung lượng bộ nhớ lớn nhằm đáp ứng nhu cầu xử lý đồ họa và tính toán trí tuệ nhân tạo.",
+      "hot_level": 4,
+      "hot_reason": "Sản phẩm phần cứng GPU mới với thông số khủng thu hút sự quan tâm của cộng đồng phần cứng.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
+      "source_title": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI",
+      "related_urls": [
+        "https://www.techpowerup.com/356217/moore-threads-announces-mtt-s180-gaming-gpu-with-96-gb-of-video-memory"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC",
+          "AI"
+        ],
+        "seen_before": [
+          "12-27 \"Moore Threads Teases New Gaming GPU with 50x Ray Tracing Performance and 64 GB VRAM\""
+        ],
+        "outlets": [
+          "TechPowerUp",
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 13,
+      "category": "Linh kiện PC",
+      "rank_in_category": 3,
+      "title_vi": "LG chuẩn bị ra mắt dòng laptop gram Pro mới sử dụng vật liệu Aerominum tại CES 2027",
+      "summary_vi": "LG mang đến triển lãm CES 2027 dải sản phẩm laptop mỏng nhẹ mới sử dụng vật liệu hợp kim độc quyền và trang bị đồ họa rời GeForce RTX.",
+      "hot_level": 3,
+      "hot_reason": "Laptop siêu nhẹ mới từ thương hiệu tên tuổi chuẩn bị trình làng.",
+      "source": "Neowin",
+      "url": "https://www.neowin.net/news/lg-announces-its-2027-gram-pro-lineup-including-a-17-inch-rtx-5060-laptop/?utm_source=rss",
+      "source_title": "LG announces its 2027 gram Pro lineup, including a 17-inch RTX 5060 laptop",
+      "related_urls": [
+        "https://www.techpowerup.com/356216/lg-electronics-to-unveil-lg-gram-pro-lineup-led-by-17-inch-aerominum-laptop-at-ces-2027"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC",
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Neowin",
+          "TechPowerUp"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 14,
+      "category": "Linh kiện PC",
+      "rank_in_category": 4,
+      "title_vi": "Lộ trình đồ họa trung tâm dữ liệu của Intel dự kiến chuyển thẳng lên kiến trúc Xe5 vào năm 2028",
+      "summary_vi": "Các thông tin rò rỉ cho thấy các dòng chip đồ họa trung tâm dữ liệu tiếp theo của Intel có thể bỏ qua một thế hệ để tiến thẳng lên kiến trúc Xe5 sản xuất trên tiến trình tiên tiến.",
+      "hot_level": 3,
+      "hot_reason": "Thông tin lộ trình công nghệ vi xử lý và đồ họa tương lai của hãng lớn.",
+      "source": "TechPowerUp",
+      "url": "https://www.techpowerup.com/356229/intel-explorer-island-data-center-gpu-reportedly-jumps-to-xe5-could-arrive-in-2028",
+      "source_title": "Intel \"Explorer Island\" Data Center GPU Reportedly Jumps to Xe5, Could Arrive in 2028",
+      "related_urls": [
+        "https://wccftech.com/intel-xe5-gpu-architecture-next-gen-explorer-island-family-18a-p-process/"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "TechPowerUp",
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 15,
+      "category": "Linh kiện PC",
+      "rank_in_category": 5,
+      "title_vi": "VZMORE giới thiệu máy tính mini AX9 Max Gen 2 hỗ trợ chuẩn bộ nhớ thay thế LPCAMM2 tại CES 2027",
+      "summary_vi": "Mẫu máy tính mini mới của VZMORE trang bị chuẩn bộ nhớ LPCAMM2 có thể thay thế thay vì sử dụng RAM hàn chết truyền thống.",
+      "hot_level": 3,
+      "hot_reason": "Áp dụng chuẩn bộ nhớ mới dạng mô-đun trên dòng máy tính kích thước nhỏ.",
+      "source": "TechPowerUp",
+      "url": "https://www.techpowerup.com/356196/vzmore-debuts-ax9-max-gen-2-at-ces-2027-bringing-lpcamm2-memory-to-mini-pcs",
+      "source_title": "(PR) VZMORE Debuts AX9 Max Gen 2 at CES 2027, Bringing LPCAMM2 Memory to Mini PCs",
+      "related_urls": [
+        "https://wccftech.com/vzmore-transitions-to-lpcamm2-for-its-upcoming-amd-medusa-point-powered-ax9-max-gen-2/"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "TechPowerUp",
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 2.0
+      }
+    },
+    {
+      "rank": 16,
+      "category": "AI",
+      "rank_in_category": 1,
+      "title_vi": "Anthropic gỡ bỏ mã phần mềm quét thiết bị người dùng khỏi ứng dụng Claude",
+      "summary_vi": "Anthropic đã chính thức loại bỏ mô thức kiểm tra phát hiện gian lận ẩn trong ứng dụng máy tính Claude sau khi vấp phải làn sóng chỉ trích mạnh mẽ từ người dùng.",
+      "hot_level": 5,
+      "hot_reason": "Sự cố bảo mật lớn liên quan đến quyền riêng tư của một trong những công ty trí tuệ nhân tạo hàng đầu.",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/",
+      "source_title": "Anthropic Pulls Claude 'Spyware' That Scanned User Devices",
+      "related_urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+      ],
+      "signals": {
+        "cats_guess": [
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "MacRumors",
+          "The Verge"
+        ],
+        "techmeme": false,
+        "hn_points": 616,
+        "trends": [],
+        "score": 7.0
+      }
+    },
+    {
+      "rank": 17,
+      "category": "AI",
+      "rank_in_category": 2,
+      "title_vi": "",
+      "summary_vi": "Google thông báo một vụ tấn công mạng xảy ra trong dịp lễ đã khiến kẻ tấn công đánh cắp được mã nguồn của các phiên bản mô hình Gemini 4 Hydrogen và Carbon.",
+      "hot_level": 5,
+      "hot_reason": "Vụ rò rỉ mã nguồn mô hình trí tuệ nhân tạo cốt lõi của Google gây chấn động ngành công nghệ.",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/",
+      "source_title": "Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "9to5Google"
+        ],
+        "techmeme": true,
+        "hn_points": 0,
+        "trends": [
+          "google gemini ai (US, ~200 lượt tìm)"
+        ],
+        "score": 6.3
+      }
+    },
+    {
+      "rank": 18,
+      "category": "AI",
+      "rank_in_category": 3,
+      "title_vi": "Lãnh đạo các hãng công nghệ lớn chuẩn bị ra điều trần trước Quốc hội Mỹ về vấn đề an toàn trí tuệ nhân tạo",
+      "summary_vi": "Các giám đốc điều hành gồm Elon Musk, Mark Zuckerberg, Sam Altman, Dario Amodei và Sundar Pichai sẽ tham dự phiên điều trần vào ngày 9 tháng 2.",
+      "hot_level": 4,
+      "hot_reason": "Sự kiện chính trị và quản lý lớn liên quan trực tiếp đến các gương mặt hàng đầu trong làng trí tuệ nhân tạo.",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
+      "source_title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Engadget"
+        ],
+        "techmeme": true,
+        "hn_points": 0,
+        "trends": [],
+        "score": 4.0
+      }
+    },
+    {
+      "rank": 19,
+      "category": "AI",
+      "rank_in_category": 4,
+      "title_vi": "Google Gemini chuẩn bị hỗ trợ tính năng truyền tệp tin qua Quick Share và trò chuyện ngoại tuyến",
+      "summary_vi": "Các đoạn mã trong bản cập nhật cho thấy Google đang phát triển tính năng giúp người dùng gửi tệp và trò chuyện với Gemini ngay cả khi không có kết nối internet.",
+      "hot_level": 3,
+      "hot_reason": "Tính năng mới tiện ích sắp tích hợp vào trợ lý ảo phổ biến trên điện thoại.",
+      "source": "Android Authority",
+      "url": "https://www.androidauthority.com/google-gemini-quick-share-files-apk-teardown-3750654/",
+      "source_title": "Google Gemini could soon let you send files over Quick Share",
+      "related_urls": [
+        "https://www.androidauthority.com/google-gemini-offline-chat-apk-teardown-3750608/"
+      ],
+      "signals": {
+        "cats_guess": [
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Android Authority"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [
+          "google gemini ai (US, ~200 lượt tìm)"
+        ],
+        "score": 3.3
+      }
+    },
+    {
+      "rank": 20,
+      "category": "AI",
+      "rank_in_category": 5,
+      "title_vi": "Google cam kết ngăn chặn nguy cơ trí tuệ nhân tạo làm phá vỡ các hệ thống mã hóa phổ biến",
+      "summary_vi": "Google đưa ra các biện pháp phản hồi trước cảnh báo từ chính phủ liên quan đến các rủi ro bảo mật và mật mã học do các mô hình trí tuệ nhân tạo gây ra.",
+      "hot_level": 3,
+      "hot_reason": "Cam kết bảo mật quan trọng từ Google nhằm giải quyết lo ngại về an ninh mạng của trí tuệ nhân tạo.",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/",
+      "source_title": "Google finally pledges to stop Gemini breaking widely used cryptography",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Engadget"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [
+          "google gemini ai (US, ~200 lượt tìm)"
+        ],
+        "score": 3.3
+      }
+    }
+  ]
+}
