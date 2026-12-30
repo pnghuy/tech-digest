@@ -1,0 +1,594 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T06:55:13.788563+07:00",
+  "items": [
+    {
+      "rank": 1,
+      "category": "Android",
+      "rank_in_category": 1,
+      "title_vi": "Rò rỉ sự kiện Unpacked ra mắt dòng Galaxy S27 vào giữa tháng 2",
+      "summary_vi": "Nguồn tin rò rỉ cho biết Samsung có thể tổ chức sự kiện Unpacked vào ngày 17 tháng 2 tới để trình làng 4 mẫu điện thoại thuộc dòng Galaxy S27.",
+      "hot_level": 4,
+      "hot_reason": "Dòng Galaxy S cao cấp luôn là tâm điểm chú ý lớn nhất đầu năm của người dùng Android tại Việt Nam.",
+      "source": "Android Authority",
+      "url": "https://www.androidauthority.com/samsung-galaxy-s27-series-leaked-launch-date-3750964/",
+      "source_title": "Galaxy S27 launch date leak points to February Unpacked event with four flagship phones",
+      "related_urls": [
+        "https://9to5google.com/2026/12/30/samsungs-galaxy-s27-launch-could-be-set-for-mid-february-leak-suggests/"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Android"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "9to5Google",
+          "Android Authority"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 2,
+      "category": "Android",
+      "rank_in_category": 2,
+      "title_vi": "Galaxy S28 Ultra lộ tin đồn trang bị camera zoom 200MP",
+      "summary_vi": "Báo cáo mới cho biết Samsung có thể mang camera tiềm vọng 200MP lên thế hệ Galaxy S28 Ultra sau nhiều năm giữ nguyên thông số zoom quang học.",
+      "hot_level": 4,
+      "hot_reason": "Nâng cấp camera dòng Ultra của Samsung luôn thu hút sự quan tâm lớn từ cộng đồng công nghệ.",
+      "source": "Android Authority",
+      "url": "https://www.androidauthority.com/samsung-galaxy-s28-ultra-200mp-telephoto-camera-leak-3750912/",
+      "source_title": "Galaxy S28 Ultra leak says Samsung could finally offer a 200MP zoom camera",
+      "related_urls": [
+        "https://www.gsmarena.com/the_galaxy_s28_ultra_may_finally_offer_an_upgraded_telephoto_camera-news-76115.php",
+        "https://9to5google.com/2026/12/30/samsung-galaxy-s28-ultra-gets-a-major-telephoto-camera-upgrade-report/"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Android"
+        ],
+        "seen_before": [
+          "12-29 \"Samsung’s latest 200MP camera sensor is 40% larger than the one in the Galaxy S26 Ultra\"",
+          "12-25 \"Samsung Galaxy S23 FE finally gets One UI 9 beta\""
+        ],
+        "outlets": [
+          "9to5Google",
+          "Android Authority",
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 5.0
+      }
+    },
+    {
+      "rank": 3,
+      "category": "Android",
+      "rank_in_category": 3,
+      "title_vi": "Samsung xác nhận lỗi đo HRV trên Galaxy Watch và chuẩn bị tung bản vá",
+      "summary_vi": "Samsung thừa nhận sự cố khiến chỉ số biến thiên nhịp tim HRV bị sai lệch trên các mẫu Galaxy Watch chạy One UI 9 và cam kết sẽ sớm khắc phục.",
+      "hot_level": 3,
+      "hot_reason": "Ảnh hưởng trực tiếp đến người dùng đồng hồ Galaxy Watch đang theo dõi sức khỏe hàng ngày.",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/30/galaxy-watch-reading-incorrect-hrv-for-some-because-of-a-confirmed-bug-fix-coming/",
+      "source_title": "Galaxy Watch reading incorrect HRV for some because of a confirmed bug, fix coming",
+      "related_urls": [
+        "https://www.androidpolice.com/samsung-galaxy-watch-hrv-bug-fix/"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Android"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "9to5Google",
+          "Android Police"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 4,
+      "category": "Android",
+      "rank_in_category": 4,
+      "title_vi": "Ốp lưng Motorola Razr Flex để lộ vị trí sạc không dây Qi2 bất thường",
+      "summary_vi": "Phụ kiện ốp lưng rò rỉ của mẫu máy gập Motorola Razr Flex cho thấy vị trí cuộn sạc Qi2 đặt ở vị trí khá lạ do thiết kế thân máy đặc thù.",
+      "hot_level": 3,
+      "hot_reason": "Thiết bị màn hình gập mới đối đầu với dòng Galaxy Z Fold luôn nhận được sự quan tâm.",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/30/motorola-razr-flex-cases-qi2-leak/",
+      "source_title": "Motorola Razr Flex’s odd Qi2 charging placement shows up in accessories leak",
+      "related_urls": [
+        "https://www.androidauthority.com/motorola-razr-flex-case-leak-3751127/"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Android"
+        ],
+        "seen_before": [
+          "12-30 \"The Motorola Razr Flex 27 gets prematurely listed on eBay\""
+        ],
+        "outlets": [
+          "9to5Google",
+          "Android Authority"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 5,
+      "category": "Android",
+      "rank_in_category": 5,
+      "title_vi": "Motorola chuẩn bị làm mới dòng máy gập với mẫu Razr 27 vào tuần tới",
+      "summary_vi": "Motorola được cho là sẽ tái khởi động dòng điện thoại gập vỏ sò với mẫu Razr 27 sở hữu thiết kế và thông số cải tiến tại sự kiện CES sắp diễn ra.",
+      "hot_level": 3,
+      "hot_reason": "Sự xuất hiện của dòng máy gập vỏ sò mới tạo thêm cạnh tranh sôi động cho thị trường Android.",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/30/motorola-razr-27-series-reboot-leak/",
+      "source_title": "Motorola ‘Razr 27’ is a series reboot launching next week, leak reveals [Gallery]",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Android"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "9to5Google"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 6,
+      "category": "Windows",
+      "rank_in_category": 1,
+      "title_vi": "Kỹ thuật viên hỗ trợ của Microsoft bị tố dùng tập lệnh lậu để kích hoạt Windows 11",
+      "summary_vi": "Một người dùng phản ánh nhân viên hỗ trợ chính thức của Microsoft đã chạy lệnh PowerShell liên kết với công cụ bẻ khóa Massgrave để kích hoạt bản quyền Windows 11 Pro.",
+      "hot_level": 4,
+      "hot_reason": "Vụ việc hy hữu gây xôn xao cộng đồng người dùng và đặt dấu hỏi về quy trình hỗ trợ của Microsoft.",
+      "source": "Windows Latest",
+      "url": "https://www.windowslatest.com/2026/12/31/microsoft-support-activated-a-genuine-windows-11-pro-copy-with-a-piracy-script-a-user-alleges/",
+      "source_title": "Microsoft support activated a genuine Windows 11 Pro copy with a piracy script, a user alleges",
+      "related_urls": [
+        "https://wccftech.com/microsoft-support-uses-massgrave-script-activate-windows-11-pro/"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Windows",
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Wccftech",
+          "Windows Latest"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 7,
+      "category": "Windows",
+      "rank_in_category": 2,
+      "title_vi": "Công cụ mã nguồn mở mới giúp NPU xử lý tạo khung hình trên ROG Xbox Ally X",
+      "summary_vi": "Ứng dụng Ally FrameGen cho phép tận dụng nhân NPU trên vi xử lý Ryzen AI Z2 Extreme để tạo khung hình phụ thay vì dồn tải cho GPU, giúp giảm giật và độ trễ đầu vào.",
+      "hot_level": 4,
+      "hot_reason": "Tối ưu hóa hiệu năng máy chơi game cầm tay chạy Windows luôn là chủ đề công nghệ được quan tâm sát sao.",
+      "source": "Windows Central",
+      "url": "https://www.windowscentral.com/hardware/handheld-gaming-pc/xbox-ally-x-npu-frame-generation",
+      "source_title": "Free Xbox Ally X tool brings frame generation to its NPU",
+      "related_urls": [
+        "https://www.tomshardware.com/video-games/handheld-gaming/handheld-enthusiast-taps-the-npu-for-frame-generation-on-the-rog-xbox-ally-x-ally-framegen-reduces-fps-losses-and-input-lag-compared-to-gpu-based-frame-generation-on-ryzen-ai-z2-extreme"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Windows",
+          "Linh kiện PC",
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Tom's Hardware",
+          "Windows Central"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 8,
+      "category": "Windows",
+      "rank_in_category": 3,
+      "title_vi": "Cựu lãnh đạo Microsoft cho rằng nên quay về Win32 thay vì lạm dụng C#",
+      "summary_vi": "Cựu quản lý tại Microsoft nhận định các API Win32 cổ điển vẫn đảm bảo tốc độ vượt trội và thích hợp với thời đại công cụ lập trình AI hơn là phụ thuộc vào C#.",
+      "hot_level": 3,
+      "hot_reason": "Tranh luận về hiệu năng giữa các nền tảng ứng dụng trên hệ điều hành Windows luôn thu hút giới lập trình viên.",
+      "source": "Windows Latest",
+      "url": "https://www.windowslatest.com/2026/12/30/go-back-to-win32-an-ex-microsoft-exec-says-c-really-killed-windows-app-development-and-in-the-age-of-ai-coding-agents-the-old-api-can-do-it-all/",
+      "source_title": "“Go back to Win32”: An ex-Microsoft exec says C# “really killed” Windows app development, and in the age of AI coding agents, the old API can do it all",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Windows",
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Windows Latest"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 9,
+      "category": "Windows",
+      "rank_in_category": 4,
+      "title_vi": "Microsoft sắp lược bỏ bước xác nhận không cần thiết khi tải file trên Edge",
+      "summary_vi": "Trình duyệt Microsoft Edge chuẩn bị cập nhật trải nghiệm tải tập tin gọn gàng hơn trong tháng 1 bằng việc cắt giảm các bước thao tác thừa.",
+      "hot_level": 3,
+      "hot_reason": "Thay đổi trực tiếp ảnh hưởng đến trải nghiệm lướt web hàng ngày của người dùng trình duyệt mặc định trên Windows.",
+      "source": "Neowin",
+      "url": "https://www.neowin.net/news/microsoft-is-getting-rid-of-an-unnecessary-step-when-downloading-files-in-edge/?utm_source=rss",
+      "source_title": "Microsoft is getting rid of an unnecessary step when downloading files in Edge",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Windows"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Neowin"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 0.0
+      }
+    },
+    {
+      "rank": 10,
+      "category": "Windows",
+      "rank_in_category": 5,
+      "title_vi": "Microsoft lên kế hoạch viết lại Start menu trên Windows 11 bằng WinUI để tăng tốc độ",
+      "summary_vi": "Giao diện Start menu hiện vẫn sử dụng JavaScript ở một số thành phần và đang được Microsoft tái cấu trúc sang WinUI để cải thiện độ mượt mà khi tìm kiếm ứng dụng.",
+      "hot_level": 3,
+      "hot_reason": "Start menu là tính năng cốt lõi được sử dụng nhiều nhất trên Windows 11.",
+      "source": "Windows Latest",
+      "url": "https://www.windowslatest.com/2026/12/30/windows-11s-start-menu-still-uses-javascript-in-places-and-microsoft-plans-a-faster-rewrite-in-winui-but-windows-95-made-it-easier-to-find-your-apps/",
+      "source_title": "Windows 11’s Start menu still uses JavaScript in places, and Microsoft plans a faster rewrite in WinUI, but Windows 95 made it easier to find your apps",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Windows"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Windows Latest"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 0.0
+      }
+    },
+    {
+      "rank": 11,
+      "category": "Linh kiện PC",
+      "rank_in_category": 1,
+      "title_vi": "ASUS khuyến cáo ngừng sử dụng hơn 200 mẫu laptop do lỗ hổng driver bàn rê",
+      "summary_vi": "ASUS phát hiện lỗi bảo mật nghiêm trọng trong trình điều khiển bàn rê cảm ứng cũ ảnh hưởng tới 239 model laptop đời trước và công ty sẽ không phát hành bản vá cho các thiết bị này.",
+      "hot_level": 5,
+      "hot_reason": "Thương hiệu laptop ASUS cực kỳ phổ biến tại Việt Nam và lượng máy cũ bị ảnh hưởng rất lớn.",
+      "source": "Neowin",
+      "url": "https://www.neowin.net/news/asus-asks-customers-to-stop-using-over-200-laptop-models-due-to-touchpad-driver-exploit/?utm_source=rss",
+      "source_title": "Asus asks customers to stop using over 200 laptop models due to touchpad driver exploit",
+      "related_urls": [
+        "https://www.windowscentral.com/hardware/asus/asus-says-major-security-exploit-has-been-discovered-in-old-touchpad-drivers-that-impacts-over-200-laptop-models-and-the-solution-is-to-stop-using-them",
+        "https://www.techpowerup.com/356240/asus-wants-239-older-laptop-models-retired-over-unpatched-security-vulnerability"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Neowin",
+          "TechPowerUp",
+          "Windows Central"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 5.0
+      }
+    },
+    {
+      "rank": 12,
+      "category": "Linh kiện PC",
+      "rank_in_category": 2,
+      "title_vi": "Samsung chuẩn bị ra mắt dải màn hình chơi game Odyssey mới tại CES 2027",
+      "summary_vi": "Samsung công bố danh mục màn hình Odyssey 2027 gồm 6 sản phẩm mới, nổi bật với phiên bản kích thước lớn tương đương TV và mẫu màn hình siêu rộng 57 inch tấm nền kép.",
+      "hot_level": 4,
+      "hot_reason": "Dòng màn hình Odyssey của Samsung rất được cộng đồng game thủ và người dùng PC cao cấp theo dõi.",
+      "source": "TechPowerUp",
+      "url": "https://www.techpowerup.com/356254/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027",
+      "source_title": "(PR) Samsung To Showcase New Odyssey Gaming Monitor Lineup at CES 2027",
+      "related_urls": [
+        "https://www.engadget.com/2360357/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces/",
+        "https://www.tomshardware.com/monitors/gaming-monitors/get-usd220-off-this-32-inch-samsung-4-5-star-4k-qd-oled-gaming-monitor-240-hz-odyssey-oled-g8-g80sh-drops-to-usd679-at-woot",
+        "https://www.tomshardware.com/pc-components/samsungs-speedy-32-inch-odyssey-g7-gaming-monitor-is-an-incredible-usd400-off-an-all-time-low-upgrade-to-a-dual-mode-165-330hz-oled-display-only-usd599",
+        "https://www.techpowerup.com/356218/geekom-to-showcase-a-new-era-of-local-ai-at-ces-2027"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Android",
+          "Linh kiện PC",
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Engadget",
+          "TechPowerUp",
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 5.0
+      }
+    },
+    {
+      "rank": 13,
+      "category": "Linh kiện PC",
+      "rank_in_category": 3,
+      "title_vi": "GPU Trung Quốc Moore Threads S180 lộ điểm hiệu năng dò tia chỉ ngang RTX 5060",
+      "summary_vi": "Dù sở hữu bộ nhớ 96GB và thông số ấn tượng trên giấy tờ, mẫu card đồ họa MTT S180 chỉ đạt kết quả ngang ngửa RTX 5060 trong bài thử nghiệm 3DMark Speed Way có dò tia.",
+      "hot_level": 4,
+      "hot_reason": "Mẫu card đồ họa cao cấp mới của Trung Quốc đang gây tò mò lớn về hiệu năng thực tế.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/gpus/early-moore-threads-s180-rt-performance-falls-short-of-its-paper-potential-new-chinese-flagship-card-trades-blows-with-the-rtx-5060-in-ray-traced-3dmark-speed-way-test",
+      "source_title": "Early Moore Threads S180 RT performance falls short of its paper potential — new Chinese flagship card trades blows with the RTX 5060 in ray-traced 3DMark Speed Way test",
+      "related_urls": [
+        "https://www.techpowerup.com/356255/moore-threads-mtt-s180-3dmark-speedway-test-puts-it-at-rtx-5060-performance-level",
+        "https://wccftech.com/moore-threads-mtt-s180-3dmark-speed-way-rtx-4060-ti/"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC",
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "TechPowerUp",
+          "Tom's Hardware",
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 5.0
+      }
+    },
+    {
+      "rank": 14,
+      "category": "Linh kiện PC",
+      "rank_in_category": 4,
+      "title_vi": "Cộng đồng ép xung mở khóa thành công chạy kép SLI trên card RTX 5090",
+      "summary_vi": "Bằng công cụ tùy biến, giới ép xung đã kích hoạt lại tính năng SLI vốn bị khai tử để kết hợp sức mạnh hai chiếc GeForce RTX 5090 và chiếm vị trí thứ ba bảng xếp hạng 3DMark.",
+      "hot_level": 4,
+      "hot_reason": "Kỹ thuật hồi sinh cấu hình SLI trên GPU đầu bảng NVIDIA thu hút mạnh mẽ giới đam mê phần cứng PC.",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/nvidia-sli-reportedly-unlocked-on-geforce-rtx-50-series-gpus-dual-rtx-5090s-secure-third-place-in-3dmark-hall-of-fame/",
+      "source_title": "NVIDIA SLI Reportedly Unlocked on GeForce RTX 50 Series GPUs, Dual RTX 5090s Secure Third Place in 3DMark Hall of Fame",
+      "related_urls": [
+        "https://www.techpowerup.com/356261/nvidia-sli-makes-unofficial-return-with-dual-geforce-rtx-5090-configuration"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "TechPowerUp",
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 15,
+      "category": "Linh kiện PC",
+      "rank_in_category": 5,
+      "title_vi": "Công cụ mới giúp card NVIDIA dòng GTX 16 và RTX 20 bật Resizable BAR",
+      "summary_vi": "Tiện ích nguồn mở Scorpion cho phép kích hoạt tính năng Resizable BAR trên các dòng card đồ họa kiến trúc Turing qua USB mà không cần nạp lại BIOS, giúp tăng khung hình trong game.",
+      "hot_level": 4,
+      "hot_reason": "Thủ thuật cực kỳ hữu ích giúp tối ưu hiệu năng miễn phí cho lượng lớn người dùng các đời card cũ phổ biến.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/gpus/free-tool-gives-nvidia-rtx-20-series-and-16-series-cards-the-resizable-bar-support-nvidia-never-did-rtx-2070-owner-reports-17-percent-higher-fps-in-dead-space-remake-after-driver-tweaks",
+      "source_title": "Free tool gives Nvidia RTX 20-series and 16-series cards the Resizable BAR support Nvidia never did — RTX 2070 owner reports 17% higher FPS in Dead Space remake after driver tweaks",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 16,
+      "category": "AI",
+      "rank_in_category": 1,
+      "title_vi": "SpaceX bị tố dùng mô hình của Anthropic để huấn luyện AI Grok",
+      "summary_vi": "Báo cáo cho thấy SpaceX đã sử dụng dữ liệu từ các mô hình AI của Anthropic nhằm huấn luyện cho chatbot Grok của xAI.",
+      "hot_level": 5,
+      "hot_reason": "Tin chấn động liên quan đến các bên lớn như xAI, SpaceX và Anthropic với lượng thảo luận rất cao.",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+      "source_title": "SpaceX reportedly used Anthropic's AI models to train Grok",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Engadget"
+        ],
+        "techmeme": true,
+        "hn_points": 413,
+        "trends": [],
+        "score": 8.0
+      }
+    },
+    {
+      "rank": 17,
+      "category": "AI",
+      "rank_in_category": 2,
+      "title_vi": "Giám đốc AI của Meta xin lỗi vì phát ngôn miệt thị con người trong đoạn ghi âm rò rỉ",
+      "summary_vi": "Lãnh đạo bộ phận AI của Meta là Alexandr Wang đã phải lên tiếng xin lỗi sau khi đoạn ghi âm ông dùng từ ngữ xúc phạm trí tuệ con người so với AI bị lan truyền trên mạng.",
+      "hot_level": 5,
+      "hot_reason": "Phát ngôn gây tranh cãi gay gắt từ một trong những nhân vật đứng đầu mảng AI của tập đoàn công nghệ lớn.",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/30/meta-ai-chief-ai-comments/",
+      "source_title": "Meta's AI Chief Apologizes for Calling Humans 'Stupid' and Using Slur",
+      "related_urls": [
+        "https://www.neowin.net/news/meta-ai-chief-apologizes-for-calling-humans-stupid-compared-to-ai/?utm_source=rss",
+        "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/"
+      ],
+      "signals": {
+        "cats_guess": [
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Engadget",
+          "MacRumors",
+          "Neowin"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 5.0
+      }
+    },
+    {
+      "rank": 18,
+      "category": "AI",
+      "rank_in_category": 3,
+      "title_vi": "FBI vào cuộc điều tra vụ tin tặc đánh cắp mã nguồn mô hình AI Gemini của Google",
+      "summary_vi": "Cơ quan điều tra liên bang Mỹ đã chính thức vào cuộc làm rõ vụ việc tin tặc xâm nhập đánh cắp mã nguồn hai mô hình AI Gemini 4 Hydrogen và Carbon vừa phát hành của Google.",
+      "hot_level": 4,
+      "hot_reason": "Diễn biến mới nghiêm trọng khi cơ quan hành pháp can thiệp vào vụ rò rỉ mã nguồn mô hình AI hàng đầu.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source_title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "related_urls": [
+        "https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen",
+        "https://www.androidauthority.com/google-gemini-4-hydrogen-carbon-code-stolen-3750838/",
+        "https://www.macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code/",
+        "https://www.neowin.net/news/beyond-distillation-hackers-directly-steal-googles-gemini-ai-model-code/?utm_source=rss"
+      ],
+      "signals": {
+        "cats_guess": [
+          "AI"
+        ],
+        "seen_before": [
+          "12-30 \"Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen\""
+        ],
+        "outlets": [
+          "Android Authority",
+          "MacRumors",
+          "Neowin",
+          "The Verge",
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 9.0
+      }
+    },
+    {
+      "rank": 19,
+      "category": "AI",
+      "rank_in_category": 4,
+      "title_vi": "Chip AI thế hệ mới của Broadcom lộ công suất tiêu thụ lên tới 3.000W",
+      "summary_vi": "Hãng tản nhiệt Frore Systems đang phát triển phiến làm mát bằng chất lỏng chuyên biệt để giải nhiệt cho dòng vi xử lý AI XPU tiêu thụ mức điện năng khổng lồ 3.000W của Broadcom.",
+      "hot_level": 3,
+      "hot_reason": "Mức công suất chưa từng thấy phản ánh cuộc đua nâng cấp hạ tầng tính toán khốc liệt trong ngành công nghiệp AI.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots",
+      "source_title": "Broadcom's upcoming AI chip packages to consume 3,000W",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 20,
+      "category": "AI",
+      "rank_in_category": 5,
+      "title_vi": "Nghiên cứu mới tuyên bố cắt giảm 90% dung lượng bộ nhớ KV cache cho mô hình AI",
+      "summary_vi": "Giải pháp LastKV đề xuất cho các lớp trong mô hình ngôn ngữ chia sẻ chung một bản sao KV cache, giúp giảm kích thước bộ nhớ đệm từ 36 GiB xuống còn 3,75 GiB trong thử nghiệm.",
+      "hot_level": 3,
+      "hot_reason": "Tiến bộ kỹ thuật quan trọng giúp tối ưu hóa phần cứng chạy các mô hình ngôn ngữ lớn.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-researcher-claims-to-have-completely-solved-the-kv-cache-problem-with-10x-savings-lastkvs-memory-cut-is-conditionally-valid-but-the-post-follows-a-trend-of-hype",
+      "source_title": "AI researcher claims to have ‘completely solved’ the KV cache problem with 10x savings",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    }
+  ]
+}
