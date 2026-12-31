@@ -1,0 +1,544 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T04:53:49.510226+07:00",
+  "items": [
+    {
+      "rank": 1,
+      "category": "Android",
+      "rank_in_category": 1,
+      "title_vi": "Gemini Live sắp có khả năng điều khiển trực tiếp các ứng dụng Android",
+      "summary_vi": "Phân tích mã nguồn ứng dụng Google cho thấy tính năng Gemini Live đang được phát triển để tương tác và thao tác trực tiếp trên màn hình ứng dụng Android khi người dùng trò chuyện. Thay đổi này giúp người dùng không còn phải tự làm theo các hướng dẫn thủ công từ AI.",
+      "hot_level": 4,
+      "hot_reason": "Tính năng AI thao tác trực tiếp vào hệ điều hành Android thu hút sự quan tâm lớn từ người dùng smartphone.",
+      "source": "Android Police",
+      "url": "https://www.androidpolice.com/gemini-live-android-app-control/",
+      "source_title": "Gemini Live may soon control your Android apps mid-conversation",
+      "related_urls": [
+        "https://www.gsmarena.com/gemini_live_may_soon_tap_through_android_apps_for_you-news-76123.php"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Android",
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Android Police",
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 2,
+      "category": "Android",
+      "rank_in_category": 2,
+      "title_vi": "HONOR xác nhận ra mắt smartphone màn hình gập Magic V7 tại MWC 2027",
+      "summary_vi": "HONOR thông báo mẫu điện thoại gập ngang đầu tiên mang tên Magic V7 sẽ chính thức được trình làng tại triển lãm MWC 2027. Thiết bị này chuyển sang tỷ lệ màn hình rộng thay vì dạng thanh dài truyền thống và trang bị công nghệ hình ảnh từ ARRI.",
+      "hot_level": 3,
+      "hot_reason": "Sản phẩm màn hình gập cao cấp tiếp theo của HONOR chính thức được xác nhận thời điểm ra mắt.",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/31/honor-confirms-its-wide-foldable-will-debut-at-mwc-2027/",
+      "source_title": "Honor confirms its wide foldable will debut at MWC 2027",
+      "related_urls": [
+        "https://www.gsmarena.com/honors_first_wide_foldable_will_debut_at_mwc_2027_with_arri_imaging-news-76132.php"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Android"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "9to5Google",
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 3,
+      "category": "Android",
+      "rank_in_category": 3,
+      "title_vi": "Samsung có thể giữ nguyên giá bán dòng Galaxy S27 dù chi phí bộ nhớ leo thang",
+      "summary_vi": "Báo cáo mới chỉ ra Samsung đang cân nhắc giữ nguyên mức giá mở bán cho dòng Galaxy S27 thay vì tăng tiếp. Động thái này diễn ra trong bối cảnh giá chip nhớ và linh kiện DRAM toàn cầu đang tăng vọt.",
+      "hot_level": 3,
+      "hot_reason": "Giá bán của dòng flagship Galaxy S27 luôn là tâm điểm chú ý của đông đảo người dùng Việt Nam.",
+      "source": "Android Police",
+      "url": "https://www.androidpolice.com/samsung-galaxy-s27-price/",
+      "source_title": "Samsung may keep Galaxy S27 prices flat, even with memory costs rising",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Android"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Android Police"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 4,
+      "category": "Android",
+      "rank_in_category": 4,
+      "title_vi": "HONOR âm thầm ra mắt Play 90 Pro với viên pin khủng 8.300 mAh",
+      "summary_vi": "HONOR vừa giới thiệu mẫu smartphone tầm trung Play 90 Pro tại thị trường Trung Quốc với điểm nhấn là viên pin dung lượng lớn 8.300 mAh. Máy mang đến một số cải tiến đáng chú ý về thời lượng pin và cấu hình so với thế hệ tiền nhiệm.",
+      "hot_level": 3,
+      "hot_reason": "Mức dung lượng pin kỷ lục trên smartphone thu hút lượng tìm kiếm và thảo luận lớn từ cộng đồng công nghệ.",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/honor_play_90_pro_makes_a_silent_debut_with_an_8300_mah_battery-news-76129.php",
+      "source_title": "Honor Play 90 Pro makes a silent debut with an 8,300 mAh battery",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Android"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 5,
+      "category": "Android",
+      "rank_in_category": 5,
+      "title_vi": "vivo công bố ngày ra mắt và thông số kỹ thuật chính của vivo T6 Lite",
+      "summary_vi": "vivo vừa xác nhận lịch ra mắt chính thức và hé lộ các thông số cấu hình quan trọng của mẫu máy vivo T6 Lite 5G. Sản phẩm này hướng đến phân khúc phổ thông với các trang bị đáp ứng nhu cầu kết nối 5G cơ bản.",
+      "hot_level": 3,
+      "hot_reason": "Dòng máy phổ thông của vivo có tệp người dùng rộng và lượng quan tâm cao tại Việt Nam.",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/vivo_t6_lites_launch_date_and_key_specs_revealed-news-76128.php",
+      "source_title": "vivo T6 Lite’s launch date and key specs revealed",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Android"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 6,
+      "category": "Windows",
+      "rank_in_category": 1,
+      "title_vi": "Nhà phát triển cài đặt thành công Windows NT 4.0 gốc trên máy chơi game PlayStation 2",
+      "summary_vi": "Bản firmware mã nguồn mở ps2nt mới ra mắt cho phép máy PlayStation 2 khởi động trực tiếp bản Windows NT 4.0 Workstation. Hệ thống giả lập các tập lệnh còn thiếu trên CPU MIPS R5900 để chạy các ứng dụng cơ bản và game như Doom.",
+      "hot_level": 4,
+      "hot_reason": "Dự án mod phần cứng độc lạ đưa Windows chạy trên console huyền thoại thu hút cộng đồng kỹ thuật quốc tế.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/video-games/retro-gaming/windows-nt-4-0-runs-natively-on-playstation-2-with-open-source-ps2nt-firmware-shareware-titles-like-doom-work-after-rebuilding-their-source-code-for-mips-emotionengine-cpu",
+      "source_title": "Windows NT 4.0 runs natively on PlayStation 2 with open-source ps2nt firmware",
+      "related_urls": [
+        "https://www.neowin.net/news/someone-got-windows-nt-running-on-the-playstation-2-check-it-out-here/?utm_source=rss"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Windows",
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Neowin",
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 112,
+        "trends": [],
+        "score": 4.12
+      }
+    },
+    {
+      "rank": 7,
+      "category": "Windows",
+      "rank_in_category": 2,
+      "title_vi": "Engine trình duyệt độc lập Ladybird chính thức phát hành bản thử nghiệm trên Windows",
+      "summary_vi": "Engine trình duyệt hoàn toàn mới Ladybird đã có sẵn bản alpha dành cho người dùng hệ điều hành Windows x64. Đây là một trong những dự án engine web độc lập hiếm hoi không dựa trên Chromium hay WebKit xuất hiện sau nhiều năm.",
+      "hot_level": 4,
+      "hot_reason": "Dự án engine trình duyệt độc lập gây sốt trên Hacker News với hàng nghìn lượt thảo luận.",
+      "source": "Neowin",
+      "url": "https://www.neowin.net/news/ladybirds-independent-browser-engine-is-finally-available-on-windows/?utm_source=rss",
+      "source_title": "Ladybird's independent browser engine is finally available on Windows",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Windows"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Neowin"
+        ],
+        "techmeme": false,
+        "hn_points": 1262,
+        "trends": [],
+        "score": 4.0
+      }
+    },
+    {
+      "rank": 8,
+      "category": "Windows",
+      "rank_in_category": 3,
+      "title_vi": "Microsoft chuẩn bị hiện đại hóa giao diện quản lý Device Manager và Disk Management trên Windows 11",
+      "summary_vi": "Microsoft đang lên kế hoạch làm mới giao diện các công cụ quản trị truyền thống như Device Manager và Disk Management trên Windows 11. Tuy nhiên, hãng cần hoàn thiện nền tảng WinUI trước khi áp dụng triệt để những thay đổi này.",
+      "hot_level": 3,
+      "hot_reason": "Kế hoạch thay đổi các công cụ cốt lõi từ thời Windows cũ nhận được nhiều sự quan tâm từ người dùng PC.",
+      "source": "Windows Latest",
+      "url": "https://www.windowslatest.com/2027/01/01/windows-11-could-get-a-new-look-as-microsoft-prepares-to-modernize-the-console-behind-device-manager-and-disk-management-but-winui-needs-work-first/",
+      "source_title": "Windows 11 could get a new look as Microsoft prepares to modernize the console behind Device Manager and Disk Management, but WinUI needs work first",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Windows"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Windows Latest"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 9,
+      "category": "Windows",
+      "rank_in_category": 4,
+      "title_vi": "Công cụ Second Seat cho phép hai người cùng chơi game độc lập trên một PC Windows 11",
+      "summary_vi": "Dự án mã nguồn mở Second Seat trên GitHub tận dụng cơ chế phiên con của Windows để biến một máy tính Windows 11 thành hai phiên làm việc riêng biệt. Giải pháp này hỗ trợ chia màn hình, bàn phím và chuột riêng biệt để hai người cùng trải nghiệm.",
+      "hot_level": 3,
+      "hot_reason": "Thủ thuật hữu ích cho game thủ và người dùng Windows muốn tối ưu hóa phần cứng mạnh mẽ.",
+      "source": "Windows Central",
+      "url": "https://www.windowscentral.com/gaming/pc-gaming/windows-11-second-seat-gaming-tool",
+      "source_title": "Second Seat lets two people share one Windows gaming PC",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Windows"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Windows Central"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 10,
+      "category": "Windows",
+      "rank_in_category": 5,
+      "title_vi": "Đánh giá cam kết của Microsoft dành cho Windows 11: Hoàn thành 11 trên 15 mục tiêu",
+      "summary_vi": "Báo cáo tổng kết lộ trình K2 của Windows 11 cho thấy Microsoft đã thực hiện được 11 trong số 15 cam kết đã hứa. Những cải tiến đáng chú ý gồm thanh Taskbar có thể di chuyển, cập nhật mượt mà hơn, tìm kiếm nhanh hơn và mức tiêu thụ RAM giảm bớt.",
+      "hot_level": 3,
+      "hot_reason": "Tổng kết trực tiếp trải nghiệm và mức độ cải thiện hiệu năng của hệ điều hành Windows 11.",
+      "source": "Windows Central",
+      "url": "https://www.windowscentral.com/microsoft/windows-11/windows-11-report-card-2026-promises",
+      "source_title": "Windows 11 report card: Microsoft mostly kept its 2026 promises",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Windows",
+          "Linh kiện PC",
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Windows Central"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 11,
+      "category": "Linh kiện PC",
+      "rank_in_category": 1,
+      "title_vi": "Driver mã nguồn mở Nouveau trên Linux đạt 60% hiệu năng so với driver gốc của NVIDIA",
+      "summary_vi": "Bản cập nhật driver mã nguồn mở Nouveau dành cho GPU NVIDIA trên Linux vừa đạt mức hiệu năng tương đương 60% bản driver chính thức. Mức tăng trưởng khoảng 10% sau một năm là tín hiệu rất tích cực cho cộng đồng chơi game trên hệ điều hành nguồn mở.",
+      "hot_level": 3,
+      "hot_reason": "Bước tiến quan trọng giúp người dùng Linux tối ưu hóa card đồ họa NVIDIA mà không cần driver đóng.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/software/linux/open-source-nouveau-linux-driver-reaches-60-percent-of-nvidias-binary-performance-year-on-year-10-percent-speed-bump-is-welcome-news-for-open-source-gamers",
+      "source_title": "Open-source Nouveau Linux driver reaches 60% of Nvidia's binary performance",
+      "related_urls": [
+        "https://www.techpowerup.com/356272/open-source-nvidia-nouveau-drivers-on-linux-reach-60-performance-parity-with-proprietary-counterparts"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "TechPowerUp",
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 12,
+      "category": "Linh kiện PC",
+      "rank_in_category": 2,
+      "title_vi": "Giá hợp đồng RAM DDR5 giảm 9,8% sau thời gian dài tăng phi mã",
+      "summary_vi": "Báo cáo thị trường mới nhất cho thấy giá hợp đồng của chip nhớ DDR5 16Gb đã giảm gần 10%, từ 51 USD xuống còn 46 USD. Đây là đợt hạ nhiệt đầu tiên sau nhiều tháng tăng liên tục cùng với mức giảm hơn 20% của bộ nhớ flash NAND.",
+      "hot_level": 3,
+      "hot_reason": "Biến động giá linh kiện RAM và SSD là chủ đề người ráp máy tính tại Việt Nam luôn theo dõi sát sao.",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/ddr5-contract-price-drops-by-9-8-the-first-ever-drop-in-months/",
+      "source_title": "DDR5 Contract Price Drops By 9.8%, The First-Ever Drop In Months While NAND Drops 20.8% In Two Months After 21 Months Of Consecutive Hikes",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 13,
+      "category": "Linh kiện PC",
+      "rank_in_category": 3,
+      "title_vi": "Rò rỉ kiến trúc AMD RDNA 5 đầu bảng trang bị tối đa 192 đơn vị tính toán CU",
+      "summary_vi": "Thông tin trích xuất từ driver mới cho thấy GPU kiến trúc RDNA 5 cao cấp nhất của AMD có thể sở hữu tới 192 Compute Units. Kiến trúc đồ họa thế hệ mới này được kỳ vọng sẽ tạo ra bước nhảy vọt về sức mạnh cho card đồ họa rời và hệ máy chơi game mới.",
+      "hot_level": 3,
+      "hot_reason": "Thông số rò rỉ về thế hệ GPU tương lai của AMD luôn được cộng đồng đam mê phần cứng quan tâm.",
+      "source": "TechPowerUp",
+      "url": "https://www.techpowerup.com/356292/amd-rdna-5-could-pack-up-to-192-cus-in-flagship-gpu",
+      "source_title": "AMD RDNA 5 Could Pack Up To 192 CUs in Flagship GPU",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "TechPowerUp"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 14,
+      "category": "Linh kiện PC",
+      "rank_in_category": 4,
+      "title_vi": "Bản cập nhật driver giúp Intel Arc B580 tăng tới 55% hiệu năng trên Linux",
+      "summary_vi": "Thông qua các nỗ lực tối ưu phần mềm liên tục, driver đồ họa dành cho mẫu card Intel Arc B580 trên Linux đã cải thiện hiệu năng lên tới 55%. Sự nâng cấp này giúp dòng card đồ họa rời mới của Intel trở nên hấp dẫn hơn trong phân khúc phổ thông.",
+      "hot_level": 3,
+      "hot_reason": "Hiệu năng thực tế tăng mạnh sau cập nhật phần mềm của card đồ họa Intel mới ra mắt.",
+      "source": "TechPowerUp",
+      "url": "https://www.techpowerup.com/356295/intel-arc-b580-linux-driver-improvements-boosted-performance-by-55-in-2026",
+      "source_title": "Intel Arc B580 Linux Driver Improvements Boosted Performance By 55% in 2026",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "TechPowerUp"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 15,
+      "category": "Linh kiện PC",
+      "rank_in_category": 5,
+      "title_vi": "Sapphire từ chối bảo hành RX 9070 XT nếu dùng cáp nguồn 12V-2x6 đi kèm của bộ nguồn",
+      "summary_vi": "Thương hiệu Sapphire vừa đưa ra cảnh báo yêu cầu người dùng card đồ họa RX 9070 XT phải sử dụng đúng đầu chuyển đi kèm trong hộp. Việc cắm trực tiếp cáp nguồn 12V-2x6 từ bộ nguồn máy tính có thể khiến thiết bị bị từ chối quyền bảo hành.",
+      "hot_level": 3,
+      "hot_reason": "Chính sách bảo hành nguồn và chuẩn cắm nguồn mới ảnh hưởng trực tiếp đến người dùng ráp PC.",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/sapphire-rx-9070-xt-12v-2x6-cable-warranty/",
+      "source_title": "Sapphire Informs Customer That Using A PSU’s Official 12V-2×6 Power Cable With His RX 9070 XT Instead Of The GPU’s Bundled Adapter Will Void The Card’s Warranty",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 16,
+      "category": "AI",
+      "rank_in_category": 1,
+      "title_vi": "Anthropic bị kiện tập thể vì công cụ ngầm Umber Finch hoạt động như phần mềm gián điệp",
+      "summary_vi": "Người dùng đăng ký gói Claude vừa đệ đơn kiện tập thể chống lại Anthropic tại Tòa án California vì cài cắm mô-đun Umber Finch trên ứng dụng Claude Desktop. Đơn kiện cáo buộc công cụ này bí mật quét dữ liệu hệ thống người dùng từ ngày 15 đến 27 tháng 12 mà không được đồng ý.",
+      "hot_level": 5,
+      "hot_reason": "Vụ bê bối quét thiết bị người dùng của Anthropic leo thang thành vụ kiện pháp lý chấn động.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
+      "source_title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 594,
+        "trends": [],
+        "score": 5.0
+      }
+    },
+    {
+      "rank": 17,
+      "category": "AI",
+      "rank_in_category": 2,
+      "title_vi": "Grok 5 bước vào giai đoạn thử nghiệm beta với tốc độ phản hồi nhanh hơn 60%",
+      "summary_vi": "Phiên bản beta của mô hình AI Grok 5 đã bắt đầu mở quyền truy cập cho những người đăng ký gói Ultra và các tester được mời. Mô hình thế hệ mới này mang lại tốc độ phản hồi câu trả lời đầu tiên nhanh hơn khoảng 60% so với trước.",
+      "hot_level": 4,
+      "hot_reason": "Thế hệ mô hình AI mới nhất của Elon Musk chính thức ra mắt thử nghiệm và xuất hiện trên Techmeme.",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
+      "source_title": "SpaceX launches Grok 5 beta, here’s who can try it now",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "9to5Mac"
+        ],
+        "techmeme": true,
+        "hn_points": 0,
+        "trends": [],
+        "score": 4.0
+      }
+    },
+    {
+      "rank": 18,
+      "category": "AI",
+      "rank_in_category": 3,
+      "title_vi": "Cơ quan an ninh Mỹ cảnh báo AI phát hiện lỗ hổng mật mã và khuyến nghị chuyển đổi ngay",
+      "summary_vi": "Năm cơ quan liên bang của Mỹ bao gồm NSA, CISA và NIST vừa xác nhận các mô hình AI tiên tiến đã tìm ra điểm yếu trong các chuẩn mã hóa khóa công khai phổ biến. Các trình duyệt như Chrome và Firefox đang chuẩn bị loại bỏ các chứng chỉ P-256 vào tháng 3 năm 2027.",
+      "hot_level": 4,
+      "hot_reason": "Tác động an ninh mạng trực tiếp của các bước tiến AI đối với hệ thống mã hóa bảo mật toàn cầu.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
+      "source_title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 19,
+      "category": "AI",
+      "rank_in_category": 4,
+      "title_vi": "CEO Epic Games nhận định lập trình viên ứng dụng AI sẽ áp đảo các studio truyền thống",
+      "summary_vi": "Tim Sweeney khẳng định những nhà phát triển game sử dụng AI để tăng năng suất gấp 10 lần sẽ nhanh chóng vượt qua cả các studio truyền thống lẫn nội dung rác do AI tự tạo. Ông cho rằng các nhà làm game cũ chỉ còn vài tháng để thích nghi với làn sóng công nghệ mới.",
+      "hot_level": 3,
+      "hot_reason": "Phát ngôn gây bão của người đứng đầu Epic Games về tương lai nhân sự ngành game trong kỷ nguyên AI.",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/epic-games-tim-sweeney-ai-devs-10x-productivity-ai-slop/",
+      "source_title": "Epic Games Boss Expects AI-Equipped Game Developers With 10x+ Productivity Boosts to Outcompete Both Old-School Studios (Who Have Only Months to Adapt) and ‘AI Slop’",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [
+          "epic game (VN, ~100 lượt tìm)"
+        ],
+        "score": 3.0
+      }
+    },
+    {
+      "rank": 20,
+      "category": "AI",
+      "rank_in_category": 5,
+      "title_vi": "Kỹ sư dùng GPT-6.3 Astra và Gemini Neon mở khóa hub USB-C thành dock Nintendo Switch 2",
+      "summary_vi": "Một lập trình viên đã tận dụng các mô hình AI tiên tiến để viết bản vá firmware dung lượng chỉ 1.907 byte cho chiếc hub USB-C của Baseus. Bản mod cho phép thiết bị vượt qua cơ chế kiểm tra dock của Nintendo Switch 2 và xuất hình ảnh 4K 60Hz HDR.",
+      "hot_level": 3,
+      "hot_reason": "Ứng dụng AI thông minh vào việc dịch ngược và tinh chỉnh phần cứng phục vụ máy chơi game.",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/video-games/nintendo/software-engineer-cracks-nintendo-switch-2-dock-check-with-gpt-6-3-astra-and-gemini-neon-1-907-byte-patch-turns-baseus-usb-c-hub-into-a-4k-60hz-hdr-dock",
+      "source_title": "Software engineer cracks Nintendo Switch 2 dock check with GPT-6.3 Astra and Gemini Neon",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    }
+  ]
+}
