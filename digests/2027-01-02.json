@@ -1,0 +1,545 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T04:53:55.237560+07:00",
+  "items": [
+    {
+      "rank": 1,
+      "category": "Android",
+      "rank_in_category": 1,
+      "title_vi": "Google tăng giá toàn bộ dòng Google Pixel 11 lên đến 350 USD",
+      "summary_vi": "Google bất ngờ tăng giá dòng Google Pixel 11 ngay đầu năm 2027 trên diện rộng gồm các thị trường Mỹ, Anh, EU và Ấn Độ. Mức tăng cao nhất lên tới 350 USD tùy phiên bản, khiến bản 512GB tăng từ 1.019 USD lên 1.099 USD.",
+      "hot_level": 5,
+      "hot_reason": "Nhiều trang báo lớn cùng đồng loạt đưa tin về đợt tăng giá bất ngờ của dòng flagship Google",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "source_title": "Google raises Pixel 11 prices by up to $350",
+      "related_urls": [
+        "https://www.gsmarena.com/google_pixel_11_series_prices_go_up_across_the_board-news-76142.php",
+        "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027/"
+      ],
+      "signals": {
+        "cats_guess": [
+          "Android",
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "9to5Google",
+          "GSMArena",
+          "The Verge"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 5.0
+      }
+    },
+    {
+      "rank": 2,
+      "category": "Android",
+      "rank_in_category": 2,
+      "title_vi": "Redmi A8 Pro 5G xác nhận trang bị Snapdragon 4 Gen 5 và pin 7.900 mAh",
+      "summary_vi": "Xiaomi xác nhận mẫu Redmi A8 Pro 5G sẽ ra mắt tại Ấn Độ vào ngày 11 tháng 1 với hai thông số nổi bật là vi xử lý Snapdragon 4 Gen 5 cùng viên pin dung lượng lớn 7.900 mAh.",
+      "hot_level": 3,
+      "hot_reason": "Thương hiệu Redmi rất phổ biến tại Việt Nam và máy sở hữu dung lượng pin khủng 7.900 mAh",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/redmi_a8_pro_5g_gets_its_chipset_and_battery_confirmed_ahead_of_launch-news-76138.php",
+      "source_title": "Redmi A8 Pro 5G gets its chipset and battery confirmed ahead of launch",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Android",
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 3,
+      "category": "Android",
+      "rank_in_category": 3,
+      "title_vi": "Dòng flagship Samsung Galaxy S27 có thể tăng giá 10%",
+      "summary_vi": "Báo cáo mới chỉ ra toàn bộ dòng Samsung Galaxy S27 sắp tới có nguy cơ tăng giá khoảng 10% trên toàn cầu. Trước đó các tin đồn tại Hàn Quốc cũng cảnh báo mức tăng ít nhất 95 USD so với thế hệ trước.",
+      "hot_level": 3,
+      "hot_reason": "Dòng flagship Samsung Galaxy S luôn nhận được sự quan tâm rất lớn từ người dùng công nghệ Việt Nam",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/new_report_points_to_a_10_galaxy_s27_price_hike_across_the_lineup-news-76133.php",
+      "source_title": "New report points to a 10% Galaxy S27 price hike across the lineup",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Android"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 0.0
+      }
+    },
+    {
+      "rank": 4,
+      "category": "Android",
+      "rank_in_category": 4,
+      "title_vi": "Motorola One lộ diện trên cơ quan quản lý TENAA, hé lộ dung lượng pin",
+      "summary_vi": "Sau khi xuất hiện trên trang WPC với sạc không dây Qi 15W, mẫu smartphone Motorola One mới tiếp tục đạt chứng nhận TENAA và CMIIT, để lộ chi tiết về dung lượng pin trước ngày ra mắt.",
+      "hot_level": 3,
+      "hot_reason": "Dòng máy thương hiệu Motorola thu hút người theo dõi tin rò rỉ thiết bị mới trước ngày ra mắt",
+      "source": "GSMArena",
+      "url": "https://www.gsmarena.com/motorola_one_spotted_on_tenaa_and_cmiit_battery_capacity_leaked-news-76137.php",
+      "source_title": "Motorola One spotted on TENAA CMIIT, battery capacity leaked",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Android"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "GSMArena"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 5,
+      "category": "Android",
+      "rank_in_category": 5,
+      "title_vi": "Trải nghiệm giao diện Windows Phone mượt mà trên máy Android không cần root",
+      "summary_vi": "Người dùng có thể mang giao diện Metro UI cùng các ô Live Tiles kinh điển của Windows Phone lên điện thoại Android mà không cần can thiệp quyền root hệ thống. Trải nghiệm thực tế trên OnePlus cho thấy các tính năng như chế độ một tay hoạt động ổn định.",
+      "hot_level": 3,
+      "hot_reason": "Độc giả công nghệ rất hoài niệm về giao diện Windows Phone trên thiết bị di động",
+      "source": "Windows Latest",
+      "url": "https://www.windowslatest.com/2027/01/02/windows-phone-can-run-on-an-android-phone-without-root-and-i-used-it-for-a-full-day-on-my-oneplus-from-live-tiles-to-one-handed-mode/",
+      "source_title": "Windows Phone can run on an Android phone without root, and I used it for a full day on my OnePlus, from Live Tiles to one-handed mode",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Android",
+          "Windows"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Windows Latest"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 6,
+      "category": "Windows",
+      "rank_in_category": 1,
+      "title_vi": "Windows 11 27H2 chuẩn bị yêu cầu bảo mật kháng lượng tử mới",
+      "summary_vi": "Microsoft chuẩn bị đưa chuẩn mã hóa hậu lượng tử PQC vào Windows 11 bản 27H2. Yêu cầu này ban đầu sẽ ở dạng tùy chọn và dự kiến kích hoạt mặc định trên máy tính mới từ năm 2028.",
+      "hot_level": 4,
+      "hot_reason": "Thay đổi lớn về yêu cầu phần cứng và bảo mật hệ thống trên các bản cập nhật Windows 11 tương lai",
+      "source": "Windows Latest",
+      "url": "https://www.windowslatest.com/2027/01/01/windows-11-27h2-adds-a-new-system-requirement-for-quantum-resistant-security-but-its-optional-for-now-and-planned-as-default-on-new-pcs-in-2028/",
+      "source_title": "Windows 11 27H2 adds a new system requirement for quantum-resistant security, but it’s optional for now and planned as default on new PCs in 2028",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Windows"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Windows Latest"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 7,
+      "category": "Windows",
+      "rank_in_category": 2,
+      "title_vi": "Mã độc đào coin ẩn danh dưới tiến trình giả trên Windows 11 suốt 817 ngày",
+      "summary_vi": "Một người dùng Windows 11 phát hiện mã độc đào tiền số đã âm thầm chạy suốt 817 ngày núp bóng tiến trình WindowsService.exe giả mạo. Đáng chú ý, phần mềm độc hại này thậm chí vẫn tồn tại sau khi cài đặt lại hệ điều hành.",
+      "hot_level": 4,
+      "hot_reason": "Cảnh báo bảo mật nghiêm trọng liên quan đến mã độc đào coin tồn tại dai dẳng trên Windows 11",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/windows-11-cryptominer-windowless-cmd-fake-service/",
+      "source_title": "Windows 11 User Discovers Hidden Cryptominer That Ran Unnoticed For 817 Days Behind Fake “WindowsService.exe” Processes; Survived OS Reinstall Too",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Windows"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 8,
+      "category": "Windows",
+      "rank_in_category": 3,
+      "title_vi": "LibreCodec mang codec HEVC và AV1 miễn phí lên thẳng Windows",
+      "summary_vi": "Công cụ LibreCodec bổ sung hỗ trợ định dạng HEVC, AV1 cùng hàng trăm định dạng âm thanh, hình ảnh và video cho Windows hoàn toàn miễn phí. Phần mềm này có thể thay thế trực tiếp các gói codec cộng đồng quen thuộc.",
+      "hot_level": 3,
+      "hot_reason": "Giải pháp miễn phí giải quyết triệt để vấn đề thiếu hụt codec bản quyền HEVC và AV1 trên Windows",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/software/windows/librecodec-adds-free-native-windows-support-for-hevc-and-av1-along-with-hundreds-of-video-image-and-audio-formats-software-can-also-act-as-a-drop-in-replacement-for-community-codec-packs",
+      "source_title": "LibreCodec adds free native Windows support for HEVC and AV1 along with hundreds of video, image, and audio formats",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Windows"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 9,
+      "category": "Windows",
+      "rank_in_category": 4,
+      "title_vi": "AMD phát hành driver chipset mới cho Windows 11 trước thềm ra mắt Zen 6",
+      "summary_vi": "AMD vừa tung bản cập nhật driver chipset Ryzen mới cho Windows 11 và Windows 10. Động thái này nhằm chuẩn bị sẵn sàng cho màn công bố kiến trúc Zen 6 rất được mong đợi tại sự kiện CES 2027.",
+      "hot_level": 3,
+      "hot_reason": "Bản cập nhật driver tối ưu hệ thống quan trọng trước thềm kiến trúc CPU mới ra mắt",
+      "source": "Neowin",
+      "url": "https://www.neowin.net/news/new-amd-ryzen-chipset-driver-for-windows-11-out-before-expected-zen-6-ces-2027-launch/?utm_source=rss",
+      "source_title": "New AMD Ryzen chipset driver for Windows 11 out before expected Zen 6 CES 2027 launch",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Windows",
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Neowin"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 0.0
+      }
+    },
+    {
+      "rank": 10,
+      "category": "Windows",
+      "rank_in_category": 5,
+      "title_vi": "Microsoft khai tử tính năng Communities trong ứng dụng Teams cá nhân",
+      "summary_vi": "Microsoft chuẩn bị loại bỏ tính năng Communities tương tự Discord khỏi phiên bản Teams miễn phí cho người dùng cá nhân. Quyết định này khiến nhiều người dùng băn khoăn về số phận các cộng đồng đang hoạt động.",
+      "hot_level": 3,
+      "hot_reason": "Thay đổi chính sách trực tiếp ảnh hưởng đến người dùng phần mềm Microsoft Teams",
+      "source": "Neowin",
+      "url": "https://www.neowin.net/news/microsoft-is-retiring-communities-in-teams-for-personal-users/?utm_source=rss",
+      "source_title": "Microsoft is retiring Communities in Teams for personal users",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Windows"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Neowin"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 0.0
+      }
+    },
+    {
+      "rank": 11,
+      "category": "Linh kiện PC",
+      "rank_in_category": 1,
+      "title_vi": "Mở khóa thành công GeForce GTX 1650 đạt số nhân ngang RTX 2070",
+      "summary_vi": "Một người dùng đã sử dụng công cụ nv-uefi-unlocker để mở khóa 2.304 nhân CUDA và các nhân Tensor trên chiếc card GeForce GTX 1650 dùng chip TU106 tận dụng. Số nhân này ngang bằng cấu hình của một chiếc RTX 2070 nguyên bản.",
+      "hot_level": 4,
+      "hot_reason": "Thủ thuật phần cứng độc lạ biến card đồ họa giá rẻ thành cấu hình nhân đồ họa tầm trung cao",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/gpus/gtx-1650-owner-unlocks-full-rtx-2070-core-count-from-salvaged-tu106-silicon-on-budget-card-software-tool-takes-card-from-896-to-2-304-cuda-cores-and-wakes-up-dormant-tensor-cores",
+      "source_title": "Budget GTX 1650 unlocked to full RTX 2070 core count via USB tool",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Android",
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Tom's Hardware"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 0.0
+      }
+    },
+    {
+      "rank": 12,
+      "category": "Linh kiện PC",
+      "rank_in_category": 2,
+      "title_vi": "AMD cam kết tiếp tục hỗ trợ socket AM4 trong suốt năm 2027",
+      "summary_vi": "AMD khẳng định sẽ duy trì hỗ trợ cho nền tảng AM4 trong suốt năm 2027 nhằm tăng cường các sản phẩm phân khúc phổ thông. Bước đi này giúp người dùng tiết kiệm chi phí trong bối cảnh giá linh kiện DDR5 vẫn cao.",
+      "hot_level": 4,
+      "hot_reason": "Nền tảng AM4 cực kỳ phổ biến tại Việt Nam và tin vui cho người dùng muốn nâng cấp máy tiết kiệm",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/amd-pledges-to-continue-its-support-for-am4-in-2027-as-it-aims-to-launch-more/",
+      "source_title": "AMD Pledges To Continue Its Support For AM4 In 2027 As It Plans To Strengthen Entry-Level Products",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 13,
+      "category": "Linh kiện PC",
+      "rank_in_category": 3,
+      "title_vi": "Samsung chuẩn bị ngừng sản xuất chip nhớ DDR5 P-Die để chuyển sang Q-Die",
+      "summary_vi": "Biên bản rò rỉ từ Apacer cho biết Samsung chuẩn bị khai tử dòng module bộ nhớ DDR5 P-Die cũ để thay thế hoàn toàn bằng Q-Die mới hơn. Các đợt giao hàng cuối cùng cho P-Die dự kiến kết thúc vào tháng 3 năm 2027.",
+      "hot_level": 3,
+      "hot_reason": "Chuyển dịch dây chuyền RAM DDR5 của Samsung tác động lớn đến thị trường linh kiện PC",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/samsung-is-phasing-out-its-p-die-ddr5-memory-in-favor-of-newer-q-die-modules-with-final-shipments-set-for-march-2027-per-apacer-memo/",
+      "source_title": "Samsung Is Phasing Out Its P-Die DDR5 Memory In Favor Of Newer Q-Die Modules, With Final Shipments Set For March 2027, Per Apacer Memo",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Android",
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 14,
+      "category": "Linh kiện PC",
+      "rank_in_category": 4,
+      "title_vi": "MSI ra mắt màn hình OLED in phun 4K 120Hz đầu tiên trên thế giới giá 599 USD",
+      "summary_vi": "MSI giới thiệu màn hình PRO MAX OLED 271UPJW12 27 inch độ phân giải 4K với tốc độ làm tươi 120Hz dùng tấm nền OLED in phun. Thiết kế bố trí điểm ảnh sọc RGB giúp loại bỏ hoàn toàn hiện tượng viền chữ mờ khó chịu trên OLED truyền thống.",
+      "hot_level": 3,
+      "hot_reason": "Màn hình OLED in phun công nghệ mới với cách sắp xếp điểm ảnh khắc phục lỗi chữ mờ và có giá tốt",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/msi-launches-pro-max-oled-271upjw12-at-599/",
+      "source_title": "MSI PRO MAX OLED 271UPJW12 Is The World’s First 27-inch 4K 120 Hz Inkjet-Printed OLED With RGB Strip Layout, Officially Priced At $599",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Android",
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 15,
+      "category": "Linh kiện PC",
+      "rank_in_category": 5,
+      "title_vi": "Ép xung Nintendo Switch 2 đẩy xung GPU lên 1389 MHz để chơi game 1440p",
+      "summary_vi": "Công cụ Ounce-clk vừa phát hành cho phép ép xung CPU Nintendo Switch 2 lên 1702 MHz và GPU lên 1389 MHz. Thử nghiệm thực tế cho thấy máy có thể chạy mượt Grand Theft Auto IV ở 1440p và Demon’s Souls ở 1080p 60 FPS.",
+      "hot_level": 3,
+      "hot_reason": "Khám phá sức mạnh phần cứng console thế hệ mới thông qua công cụ ép xung thực tế",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/nintendo-switch-2-overclocking-cpu-gpu-grand-theft-auto-1440p-demon-s-souls-1080p-60-fps/",
+      "source_title": "Nintendo Switch 2 Overclocking Pushes CPU to 1702 MHz, GPU to 1389 MHz, Running Grand Theft Auto IV at 1440p and Demon’s Souls at 1080p@60 FPS",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 16,
+      "category": "AI",
+      "rank_in_category": 1,
+      "title_vi": "Plaud bị tấn công mạng làm lộ bản ghi âm và tóm tắt AI của người dùng",
+      "summary_vi": "Công ty thiết bị ghi âm AI Plaud thông báo một sự cố an ninh mạng đã ảnh hưởng đến nhiều không gian làm việc của khách hàng. Tin tặc có thể đã truy cập vào các đoạn ghi âm riêng tư, văn bản chuyển ngữ cùng bản tóm tắt AI.",
+      "hot_level": 5,
+      "hot_reason": "Nhiều tờ báo công nghệ lớn đồng loạt đưa tin và tin có mặt trên Techmeme về sự cố rò rỉ dữ liệu ghi âm AI nhạy cảm",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source_title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "related_urls": [
+        "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+        "https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/"
+      ],
+      "signals": {
+        "cats_guess": [
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "9to5Mac",
+          "Engadget",
+          "The Verge"
+        ],
+        "techmeme": true,
+        "hn_points": 0,
+        "trends": [],
+        "score": 8.0
+      }
+    },
+    {
+      "rank": 17,
+      "category": "AI",
+      "rank_in_category": 2,
+      "title_vi": "Anthropic thừa nhận vô tình gửi dữ liệu chat Claude cho bên thứ ba suốt hai năm",
+      "summary_vi": "Anthropic cho biết đã vô tình gửi tiêu đề các cuộc trò chuyện Claude và dữ liệu vị trí người dùng đến nền tảng phòng chống gian lận Sift trong hơn hai năm. Vụ việc đang làm dấy lên làn sóng lo ngại về quyền riêng tư đối với các mô hình AI đám mây.",
+      "hot_level": 4,
+      "hot_reason": "Tin nóng trên Techmeme và diễn đàn công nghệ về vấn đề vi phạm quyền riêng tư của Anthropic",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source_title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "The Verge"
+        ],
+        "techmeme": true,
+        "hn_points": 48,
+        "trends": [],
+        "score": 4.48
+      }
+    },
+    {
+      "rank": 18,
+      "category": "AI",
+      "rank_in_category": 3,
+      "title_vi": "Bốn GPU NVIDIA từ năm 2017 chạy DeepSeek V4.1 Flash không cần CUDA",
+      "summary_vi": "Dự án mã nguồn mở Dyalith giúp bốn card đồ họa kiến trúc Volta ra mắt năm 2017 của NVIDIA chạy mô hình DeepSeek V4.1 Flash đạt tốc độ tới 284 token mỗi giây. Dự án không cần đến CUDA và hỗ trợ độ dài ngữ cảnh lên tới 10,5 triệu token.",
+      "hot_level": 4,
+      "hot_reason": "Mô hình DeepSeek cực hot kết hợp giải pháp tối ưu chạy AI tốc độ cao không cần CUDA trên phần cứng cũ",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/four-nvidia-gpus-from-2017-run-deepseek-v4-1-flash-at-up-to-284-tokens-per-second-without-cuda-support-10-5-million-token-context/",
+      "source_title": "Four NVIDIA GPUs From 2017 Run DeepSeek V4.1 Flash At Up To 284 Tokens Per Second Without CUDA, Support 10.5 Million-Token Context",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC",
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 19,
+      "category": "AI",
+      "rank_in_category": 4,
+      "title_vi": "SpaceX huấn luyện Grok 5.0 trên 220.000 GPU NVIDIA chỉ trong 11 ngày",
+      "summary_vi": "Nhánh trí tuệ nhân tạo SpaceXSI công bố mô hình Grok 5 đã hoàn thành bộ kiểm tra dẫn đường tên lửa với kết quả vượt trội các mô hình hàng đầu hiện nay. Quá trình huấn luyện diễn ra trên cụm 220.000 GPU NVIDIA chỉ trong vòng 11 ngày.",
+      "hot_level": 4,
+      "hot_reason": "Quy mô huấn luyện siêu khủng bằng cụm GPU NVIDIA của SpaceX và độ chú ý lớn quanh mô hình Grok",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/spacex-says-grok-5-0-saturated-its-rocket-guidance-test-suite-after-training-on-220000-nvidia-gpus-in-just-11-days/",
+      "source_title": "SpaceX Says Grok 5.0 Saturated Its Rocket Guidance Test Suite After Training On 220,000 NVIDIA GPUs In Just 11 Days",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "Linh kiện PC",
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Wccftech"
+        ],
+        "techmeme": false,
+        "hn_points": 0,
+        "trends": [],
+        "score": 1.0
+      }
+    },
+    {
+      "rank": 20,
+      "category": "AI",
+      "rank_in_category": 5,
+      "title_vi": "Bang Virginia ban bố tình trạng khẩn cấp vì các cuộc tấn công mạng dùng AI",
+      "summary_vi": "Thống đốc bang Virginia tại Mỹ vừa tuyên bố tình trạng khẩn cấp trước làn sóng các cuộc tấn công mạng sử dụng AI nhắm vào các cơ quan chính quyền. Hàng loạt chỉ thị mới đã được ban hành khẩn cấp nhằm ngăn chặn mối đe dọa này.",
+      "hot_level": 4,
+      "hot_reason": "Tin nổi bật trên Techmeme cho thấy mức độ nguy hiểm thực tế của các cuộc tấn công mạng ứng dụng AI",
+      "source": "Neowin",
+      "url": "https://www.neowin.net/news/state-of-virginia-announces-state-of-emergency-amid-ai-powered-cyberattacks/?utm_source=rss",
+      "source_title": "State of Virginia announces state of emergency amid AI-powered cyberattacks",
+      "related_urls": [],
+      "signals": {
+        "cats_guess": [
+          "AI"
+        ],
+        "seen_before": [],
+        "outlets": [
+          "Neowin"
+        ],
+        "techmeme": true,
+        "hn_points": 0,
+        "trends": [],
+        "score": 3.0
+      }
+    }
+  ]
+}
